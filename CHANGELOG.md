@@ -7,6 +7,15 @@ workspace/spec framework, and how the two parallel git worktrees (`dappu/resume`
 this Intent workspace clone) were reconciled back into one, see the summary at the bottom of this
 file.
 
+## 2026-12-05
+
+- Portfolio: a third row of **Web Builds** (the Taylor'd Wraps showcase, the ORG rebuild, Psychedelic Policy
+  Reform, FortunaVision, Alexandrina, the Market Athlete and TMade Alex homes, the RhebekahStar preview),
+  each live link checked to answer 200. David Amaringo's card now links its live home, david.iamoneself.com.
+- Portfolio: new sections, **Organizations I Steward on GitHub** (eleven, each with its public site) and
+  **drasticstatic Labs** (the labs and the gift homes).
+- README: the same organizations as a table.
+
 ## 2026-10-26
 
 - Added an **AI Software Factory & SDLC Design** card (2025 to present) to Experience: the multi-agent

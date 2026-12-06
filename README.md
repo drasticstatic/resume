@@ -113,6 +113,28 @@ LLM-powered ritual intelligence system providing:
 - **Audio**: FOH engineering, digital mixing, system design
 - **Software**: JavaScript/TypeScript, React, Node.js, Python
 
+## 🏛️ Organizations I steward on GitHub
+
+I hold an owner seat in eleven GitHub organizations (read from my memberships on 2026-12-05). Each line says what it is, from the organization's own page, and links its public site.
+
+| Organization | What it is | Public site |
+|---|---|---|
+| [theholyearthfoundation](https://github.com/theholyearthfoundation) | The Holy Earth Foundation: A Course in Miracles bridged with plant medicine traditions; runs I Am One Self and the David Amaringo site | [iamoneself.com](https://www.iamoneself.com), [david.iamoneself.com](https://david.iamoneself.com/) |
+| [Octagon-Religious-Research-Group-ORG](https://github.com/Octagon-Religious-Research-Group-ORG) | ORG: a member-governed spiritual and research community planning octagon-shaped temples and research centers | [orgspirituality.org](https://orgspirituality.org/) |
+| [psychedelicsinrecovery](https://github.com/psychedelicsinrecovery) | PIR (Psychedelics In Recovery): a fellowship and nonprofit for people in recovery with an interest in psychedelics | [psychedelicsinrecovery.org](https://www.psychedelicsinrecovery.org) |
+| [psanctuarychurch](https://github.com/psanctuarychurch) | Psanctuary, the Sacred Mushroom Church: its professional face on GitHub | [psanctuary.org](https://www.psanctuary.org) |
+| [psanctuary](https://github.com/psanctuary) | Psanctuary's second organization: experiments in tools the community can own | [psanctuary.github.io](https://psanctuary.github.io) |
+| [taylordwraps](https://github.com/taylordwraps) | Taylor'd Wraps: vinyl wraps, fleet graphics and brand identity in Warminster, PA | [taylordwraps.com](https://taylordwraps.com) |
+| [WILSONSLAWNMAINTENANCE](https://github.com/WILSONSLAWNMAINTENANCE) | Wilson's Lawn Maintenance: lawn care in Glen Rock, PA and York County | [wilsonslawnmaintenance.github.io](https://wilsonslawnmaintenance.github.io/) |
+| [MarketAthlete](https://github.com/MarketAthlete) | Market Athlete: the home of Erkan, a futures trader, streamer and coach; looked after as a gift | [marketathlete.github.io](https://marketathlete.github.io/) |
+| [TMadeAlex](https://github.com/TMadeAlex) | TMade Alex: a futures trader, streamer and host; a home set up as a gift | [tmadealex.github.io](https://tmadealex.github.io/) |
+| [RhebekahStar](https://github.com/RhebekahStar) | Rhebekah Star: a place being kept as a gift; a foundation and a preview, not yet hers | [rhebekahstar.github.io](https://rhebekahstar.github.io/) |
+| [FindYourFeathers](https://github.com/FindYourFeathers) | Find Your Feathers: the GitHub home for Heather's personal healing and transformation site | [public preview](https://drasticstatic.github.io/findyourfeathers-public-preview/) |
+
+The same list, with the builds, is on the [portfolio page](https://drasticstatic.github.io/resume/pages/portfolio.html).
+
+---
+
 ## 🌟 Mission Statement
 
 **My mission is to build systems — spiritual, technological, and communal — that honor human dignity, protect personal sovereignty, and nurture pathways of healing and awakening. I combine precision engineering with zero-knowledge privacy, decentralized governance, and ministerial presence to create tools that empower individuals, strengthen communities, and reflect the sacred interconnectedness of all life.**
