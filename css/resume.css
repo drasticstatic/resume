@@ -3222,3 +3222,55 @@ button[onclick*="connectWallet"] {
         padding: 0 12px;
     }
 }
+
+/* Appended 2026-12-23: the thirteen homes. A home without a share card shows its mark. */
+.steward-thumb--mark {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.steward-thumb--mark img {
+    width: 96px;
+    height: 96px;
+}
+
+.steward-door {
+    font-size: 15px;
+    margin-bottom: 20px;
+    color: var(--text-primary);
+}
+
+/* Small text on the cards: at least 4.5:1 */
+.steward-kind,
+.steward-kind:hover {
+    color: #c4b5fd;
+}
+
+.steward-link--portal {
+    background: linear-gradient(135deg, #7c3aed 0%, #2563eb 100%);
+}
+
+.home-card .project-icon img {
+    display: block;
+    width: 44px;
+    height: 44px;
+}
+
+.home-card {
+    display: flex;
+    flex-direction: column;
+}
+
+.home-card .project-tags {
+    margin-top: auto;
+}
+
+.home-card .project-actions {
+    flex-wrap: wrap;
+}
+
+.home-card .project-actions a {
+    padding: 12px 14px;
+    white-space: nowrap;
+}
