@@ -23,3 +23,23 @@ repository took it.
 | The Entheos Project | `the-entheos-project.svg` | `theentheosproject/brand-assets` · `logo/the-entheos-project-favicon.svg` (the browser-tab mark of its own site, <https://theentheosproject.com/>) | `1b59c59` | 2026-12-23 |
 | Taylor'd Wraps | `taylord-wraps.svg` | `taylordwraps/taylordwraps.github.io` · `assets/favicon.svg` (the site's own browser-tab mark; the logo in `brand-assets` is a script wordmark that cannot be read at 20 px) | `ad24d39` | 2026-12-20 |
 | Wilson's Lawn Maintenance | `wilsons-lawn.svg` | `WILSONSLAWNMAINTENANCE/wilsonslawnmaintenance.github.io` · `assets/favicon.svg` (the site's own browser-tab mark; the crest in `brand-assets` carries lettering that cannot be read at 20 px) | `e187006` | 2026-12-20 |
+
+# Where each home's picture comes from
+
+The pictures on the homepage's cards. Seven homes publish a share card that is current, and their cards load it from the
+home's own address, so it changes when they change it. The other six are stills of the home's live front page, taken here
+on **2026-12-23** in a 1280 px wide window (dark, reduced motion, any welcome window closed first), made 960 px wide, and
+saved as `.webp` with a `.jpg` beside it. A still does not follow the page: when a front page changes, take it again and
+change the day here. **All rights stay with each home**, as with the marks above.
+
+| Home | Files here | Taken from | Taken | Left out of the picture |
+| --- | --- | --- | --- | --- |
+| The Entheos Project | `the-entheos-project-front.webp`, `.jpg` | <https://theentheosproject.github.io/> | 2026-12-23 | the strip at the very top, one line under the title, floating buttons, the page's foot |
+| Find Your Feathers | `find-your-feathers-front.webp`, `.jpg` | <https://findyourfeathers.github.io/> | 2026-12-23 | floating buttons |
+| Psanctuary Church | `psanctuary-church-front.webp`, `.jpg` | <https://psanctuarychurch.github.io/> | 2026-12-23 | the bar at the window's foot, floating buttons, the rest of the page |
+| Rhebekah Star | `rhebekah-star-front.webp`, `.jpg` | <https://rhebekahstar.github.io/> | 2026-12-23 | floating buttons |
+| Taylor'd Wraps | `taylord-wraps-front.webp`, `.jpg` | <https://taylordwraps.github.io/> | 2026-12-23 | floating buttons, the rest of the page |
+| Wilson's Lawn Maintenance | `wilsons-lawn-front.webp`, `.jpg` | <https://wilsonslawnmaintenance.github.io/> | 2026-12-23 | the phone and email links, floating buttons, the rest of the page |
+
+Psanctuary Church does publish a share card (`social-card.jpg`, last changed 2026-10-13), but its front page has changed
+since, so the still is shown. The other five publish none.
