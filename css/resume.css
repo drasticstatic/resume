@@ -3223,16 +3223,160 @@ button[onclick*="connectWallet"] {
     }
 }
 
-/* Appended 2026-12-23: the thirteen homes. A home without a share card shows its mark. */
-.steward-thumb--mark {
-    display: flex;
-    align-items: center;
-    justify-content: center;
+/* Appended 2026-12-23: the thirteen homes, their pictures, and the card for the next one.
+   A share card (--share) leans in a little; a still of a front page (--still) is taller than its
+   frame and slides slowly to its foot. overflow is clip, not hidden, so view() still finds the page. */
+.steward-card,
+.steward-thumb {
+    overflow: clip;
 }
 
-.steward-thumb--mark img {
-    width: 96px;
-    height: 96px;
+.steward-thumb--share,
+.steward-thumb--still {
+    container-type: size;
+}
+
+.steward-thumb img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.steward-card--next {
+    border-style: dashed;
+    border-color: rgba(196, 181, 253, 0.45);
+}
+
+.steward-thumb--next {
+    background: radial-gradient(circle at 50% 80%, rgba(196, 181, 253, 0.16), transparent 60%), var(--primary-bg);
+}
+
+.steward-thumb--next svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+.next-ground,
+.next-frame {
+    fill: none;
+    stroke: #c4b5fd;
+    stroke-width: 0.8;
+    stroke-linecap: round;
+}
+
+.next-light {
+    fill: #fde9b8;
+}
+
+.next-leaf {
+    transform-origin: 47px 55px;
+    transform: scaleX(0.55) skewY(-6deg);
+}
+
+.next-leaf path {
+    fill: #4c3a86;
+    stroke: #c4b5fd;
+    stroke-width: 0.6;
+}
+
+.next-leaf circle {
+    fill: #fde9b8;
+}
+
+.steward-link--next {
+    font-family: inherit;
+    cursor: pointer;
+    border-color: #c4b5fd;
+    background: rgba(139, 92, 246, 0.2);
+}
+
+.home-card--next {
+    border-style: dashed;
+}
+
+.home-card--next .project-icon {
+    color: #c4b5fd;
+}
+
+.home-card--next .project-actions {
+    margin-top: auto;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .steward-thumb--share img {
+        transition: transform 2.5s ease-out;
+    }
+
+    .steward-thumb--still img {
+        transition: transform 1.2s ease-out;
+    }
+
+    .next-leaf {
+        transition: transform 1.2s ease-out;
+    }
+
+    .steward-card:hover .steward-thumb--share img,
+    .steward-card:focus-within .steward-thumb--share img {
+        transform: scale(1.05);
+    }
+
+    .steward-card:hover .steward-thumb--still img,
+    .steward-card:focus-within .steward-thumb--still img {
+        transform: translateY(calc(100cqh - 100%));
+        transition: transform 6s ease-in-out 0.25s;
+    }
+
+    .steward-card:hover .next-leaf,
+    .steward-card:focus-within .next-leaf {
+        transform: scaleX(0.25) skewY(-14deg);
+    }
+
+    @supports (animation-timeline: view()) {
+        /* overflow-x: hidden makes each of these a scroller that never scrolls, and view() would follow
+           it instead of the page. clip cuts the same way and is no scroller. !important: closing a
+           pop-up writes overflow on body. */
+        body:has(.steward-grid),
+        main:has(.steward-grid),
+        .section.stewardship {
+            overflow-x: clip !important;
+            overflow-y: visible !important;
+        }
+
+        .steward-card {
+            animation: steward-settle linear both;
+            animation-timeline: view();
+            animation-range: entry 0% entry 60%;
+        }
+
+        /* No pointer to hover with: the still slides as the page is scrolled instead. */
+        @media (hover: none) {
+            .steward-thumb--still img {
+                animation: steward-pan linear both;
+                animation-timeline: view();
+                animation-range: contain 10% contain 90%;
+            }
+        }
+    }
+}
+
+@keyframes steward-settle {
+    from { opacity: 0.4; translate: 0 24px; }
+    to { opacity: 1; translate: 0 0; }
+}
+
+@keyframes steward-pan {
+    to { transform: translateY(calc(100cqh - 100%)); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .steward-card,
+    .steward-card:hover,
+    .steward-card:focus-within,
+    .steward-link:hover,
+    .steward-link:focus-visible {
+        transform: none;
+    }
 }
 
 .steward-door {
@@ -3273,4 +3417,52 @@ button[onclick*="connectWallet"] {
 .home-card .project-actions a {
     padding: 12px 14px;
     white-space: nowrap;
+}
+
+/* The next-home pop-up */
+.next-home-modal h2 {
+    margin-bottom: 16px;
+    padding-right: 72px;
+}
+
+/* clear of the round close button */
+@media (min-width: 768px) {
+    .next-home-modal h2 {
+        margin-bottom: 40px;
+    }
+}
+
+.next-home-modal h2 + p {
+    margin-bottom: 10px;
+}
+
+.next-home-modal h3 {
+    margin: 24px 0 8px;
+    font-size: 1.15rem;
+    color: #c4b5fd;
+}
+
+.next-home-modal p,
+.next-home-modal li {
+    color: var(--text-primary);
+    line-height: 1.6;
+}
+
+.next-home-modal ul {
+    margin: 0 0 0 1.2em;
+}
+
+.next-home-modal li + li {
+    margin-top: 6px;
+}
+
+.next-home-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.next-home-actions .steward-link {
+    flex: 0 1 auto;
 }

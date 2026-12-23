@@ -9,6 +9,18 @@ file.
 
 ## 2026-12-23
 
+- Homepage: every one of the thirteen homes now has a full picture. Psanctuary Church's was an October share card; it is
+  now a still of the front page as it is today. The Entheos Project, Find Your Feathers, Rhebekah Star, Taylor'd Wraps
+  and Wilson's Lawn Maintenance showed only a small mark; each now shows its front page. Where each still came from, and
+  the day, is in `assets/homes/PROVENANCE.md`.
+- The pictures move a little, by CSS alone: a front page slides slowly down while its card is hovered or focused, a
+  share card leans in, and cards settle into place as they are reached. With reduced motion asked for, they hold still.
+- A last card after the thirteen, on the homepage and the portfolio: **Want to be the next home?** It opens a pop-up
+  that says what a home on GitHub is here, and how to start one.
+- **AstroLog** links for every home whose changelog is live, twelve of thirteen, on the homepage, the portfolio and the
+  README. Find Your Feathers has none yet.
+- The Entheos Project's door on GitHub is open, so its card on the homepage, the portfolio and the README now links
+  the door and the organisation beside the project's own site, like the other twelve. Its words are unchanged.
 - Homepage, portfolio and README: **Homes on GitHub** replaces "Organizations I steward". All thirteen homes, with the
   names, order and words of the profile README; Entheo Community and The Entheos Project are new here.
 - Each home now says how it came to be on GitHub. Where a home came with a site of its own, that site is linked as
