@@ -7,6 +7,18 @@ workspace/spec framework, and how the two parallel git worktrees (`dappu/resume`
 this Intent workspace clone) were reconciled back into one, see the summary at the bottom of this
 file.
 
+## 2026-12-23
+
+- Homepage, portfolio and README: **Homes on GitHub** replaces "Organizations I steward". All thirteen homes, with the
+  names, order and words of the profile README; Entheo Community and The Entheos Project are new here.
+- Each home now says how it came to be on GitHub. Where a home came with a site of its own, that site is linked as
+  theirs, and what was opened is the GitHub door beside it. Elsewhere, a place was set up as a gift.
+- Web Builds and their pop-ups: the previews for ORG, I Am One Self, Find Your Feathers, Rhebekah Star and Taylor'd
+  Wraps are called previews, beside each home's own site where it has one. The I Am One Self pop-up used to send
+  "Visit Live Site" to the foundation's own site; it now opens the preview and names their site as theirs.
+- The trading homes carry "trading carries risk of loss".
+- Each home's mark is in `assets/homes/`, with where it came from in `PROVENANCE.md`.
+
 ## 2026-12-05
 
 - Portfolio: a third row of **Web Builds** (the Taylor'd Wraps showcase, the ORG rebuild, Psychedelic Policy

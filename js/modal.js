@@ -655,10 +655,10 @@ function openProjectModal(projectId) {
                 <div class="project-modal-header">
                     <div class="project-icon-large">🦉</div>
                     <h3>I Am One Self</h3>
-                    <p class="project-role"><strong>Primary Technical Architect & Builder</strong></p>
+                    <p class="project-role"><strong>Builder of the preview</strong></p>
                 </div>
                 <div class="project-description">
-                    <p>The Holy Earth Foundation's online home, bridging A Course in Miracles with Plant Medicine traditions. A 98-question FAQ across 9 categories, Pagefind-powered AI Guide search, retreat booking integration with Retreat Guru and Aya Advisors, and a full dark-mode-aware, animation-rich Next.js SSG build.</p>
+                    <p>A preview of a retreat learning portal, built beside The Holy Earth Foundation's own site, iamoneself.com, which is theirs. It bridges A Course in Miracles with plant medicine traditions. A 98-question FAQ across 9 categories, Pagefind-powered AI Guide search, retreat booking integration with Retreat Guru and Aya Advisors, and a full dark-mode-aware, animation-rich Next.js SSG build.</p>
                 </div>
                 <h4>⚙️ Technical Stack:</h4>
                 <div class="tech-stack-grid">
@@ -669,7 +669,8 @@ function openProjectModal(projectId) {
                     <span class="tech-badge">Pagefind</span>
                 </div>
                 <div class="project-links">
-                    <a href="https://www.iamoneself.com" class="modal-btn modal-btn-primary" target="_blank"><i class="fas fa-rocket"></i> Visit Live Site</a>
+                    <a href="https://drasticstatic.github.io/iamoneself-public-preview/" class="modal-btn modal-btn-primary" target="_blank"><i class="fas fa-rocket"></i> Visit Preview</a>
+                    <a href="https://www.iamoneself.com" class="modal-btn" target="_blank">Their own site</a>
                 </div>
             `
         },
@@ -682,7 +683,7 @@ function openProjectModal(projectId) {
                     <p class="project-role"><strong>Developer</strong></p>
                 </div>
                 <div class="project-description">
-                    <p>A personal healing and transformation site, built with the same Next.js SSG + Tailwind + Framer Motion stack as I Am One Self, tuned for a gentler, more intimate reading experience.</p>
+                    <p>A preview for Heather Randolph's Metaphysical Holistic Healing Practice, Wix to Next.js. Set up as a gift; Heather decides what stays.</p>
                 </div>
                 <h4>⚙️ Technical Stack:</h4>
                 <div class="tech-stack-grid">
@@ -691,7 +692,7 @@ function openProjectModal(projectId) {
                     <span class="tech-badge">Framer Motion</span>
                 </div>
                 <div class="project-links">
-                    <a href="https://drasticstatic.github.io/findyourfeathers-public-preview/" class="modal-btn modal-btn-primary" target="_blank"><i class="fas fa-rocket"></i> Visit Live Site</a>
+                    <a href="https://drasticstatic.github.io/findyourfeathers-public-preview/" class="modal-btn modal-btn-primary" target="_blank"><i class="fas fa-rocket"></i> Visit Preview</a>
                 </div>
             `
         },

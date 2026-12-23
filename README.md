@@ -113,23 +113,25 @@ LLM-powered ritual intelligence system providing:
 - **Audio**: FOH engineering, digital mixing, system design
 - **Software**: JavaScript/TypeScript, React, Node.js, Python
 
-## 🏛️ Organizations I steward on GitHub
+## 🏡 Homes on GitHub
 
-I hold an owner seat in eleven GitHub organizations (read from my memberships on 2026-12-05). Each line says what it is, from the organization's own page, and links its public site.
+Thirteen homes, A to Z, each kept for the people it serves. Where a home came with a site of its own, that site is theirs, and a door on GitHub was opened beside it. Elsewhere, a place on GitHub was set up as a gift. The names, order and words follow [the profile README](https://github.com/drasticstatic).
 
-| Organization | What it is | Public site |
-|---|---|---|
-| [theholyearthfoundation](https://github.com/theholyearthfoundation) | The Holy Earth Foundation: A Course in Miracles bridged with plant medicine traditions; runs I Am One Self and the David Amaringo site | [iamoneself.com](https://www.iamoneself.com), [david.iamoneself.com](https://david.iamoneself.com/) |
-| [Octagon-Religious-Research-Group-ORG](https://github.com/Octagon-Religious-Research-Group-ORG) | ORG: a member-governed spiritual and research community planning octagon-shaped temples and research centers | [orgspirituality.org](https://orgspirituality.org/) |
-| [psychedelicsinrecovery](https://github.com/psychedelicsinrecovery) | PIR (Psychedelics In Recovery): a fellowship and nonprofit for people in recovery with an interest in psychedelics | [psychedelicsinrecovery.org](https://www.psychedelicsinrecovery.org) |
-| [psanctuarychurch](https://github.com/psanctuarychurch) | Psanctuary, the Sacred Mushroom Church: its professional face on GitHub | [psanctuary.org](https://www.psanctuary.org) |
-| [psanctuary](https://github.com/psanctuary) | Psanctuary's second organization: experiments in tools the community can own | [psanctuary.github.io](https://psanctuary.github.io) |
-| [taylordwraps](https://github.com/taylordwraps) | Taylor'd Wraps: vinyl wraps, fleet graphics and brand identity in Warminster, PA | [taylordwraps.com](https://taylordwraps.com) |
-| [WILSONSLAWNMAINTENANCE](https://github.com/WILSONSLAWNMAINTENANCE) | Wilson's Lawn Maintenance: lawn care in Glen Rock, PA and York County | [wilsonslawnmaintenance.github.io](https://wilsonslawnmaintenance.github.io/) |
-| [MarketAthlete](https://github.com/MarketAthlete) | Market Athlete: the home of Erkan, a futures trader, streamer and coach; looked after as a gift | [marketathlete.github.io](https://marketathlete.github.io/) |
-| [TMadeAlex](https://github.com/TMadeAlex) | TMade Alex: a futures trader, streamer and host; a home set up as a gift | [tmadealex.github.io](https://tmadealex.github.io/) |
-| [RhebekahStar](https://github.com/RhebekahStar) | Rhebekah Star: a place being kept as a gift; a foundation and a preview, not yet hers | [rhebekahstar.github.io](https://rhebekahstar.github.io/) |
-| [FindYourFeathers](https://github.com/FindYourFeathers) | Find Your Feathers: the GitHub home for Heather's personal healing and transformation site | [public preview](https://drasticstatic.github.io/findyourfeathers-public-preview/) |
+| Home | In a line | How it came to be on GitHub | Their own site |
+|---|---|---|---|
+| [Entheo Community](https://entheocommunity.github.io/) | A nationwide fellowship of individuals for whom entheogens and nature immersion are part of a spiritual way of life. | Its own home is entheo.community. A door on GitHub was opened beside it, set up by a member. | [entheo.community](https://www.entheo.community/) |
+| The Entheos Project | A friend's project: “Keep the walls. Build the doors.” | Christopher is helping a friend set up this project's home on GitHub. Nothing here speaks for The Entheos Project. | [theentheosproject.com](https://theentheosproject.com) |
+| [Find Your Feathers](https://findyourfeathers.github.io/) | A place being kept for Heather. A foundation, and nothing more yet. | Set up as a gift. Heather decides what stays. | — |
+| [The Holy Earth Foundation](https://theholyearthfoundation.github.io/) | “I am one Self, united with my Creator”: Plants & Miracles, bridging A Course in Miracles with plant medicine traditions. | Its own site is iamoneself.com. A door on GitHub was opened beside it. | [iamoneself.com](https://www.iamoneself.com) |
+| [Market Athlete](https://marketathlete.github.io/) | The house of Erkan, who publishes as Market Athlete: a futures trader who streams live, a trading coach, and someone who trains. *Trading carries risk of loss.* | A house on GitHub, set up as a gift. Erkan decides what stays. | — |
+| [ORG](https://octagon-religious-research-group-org.github.io/) | Where science and spirituality meet: nine doors into orgspirituality.org, ORG's changelog, library and ledger, a map of everything, ways to give, and X.A.N.D.E.R. | Its own site is orgspirituality.org. A door on GitHub was opened beside it. | [orgspirituality.org](https://orgspirituality.org/) |
+| [PIR® — Psychedelics In Recovery™](https://psychedelicsinrecovery.github.io/) | Where PIR works in the open: websites, A.L.E.X. and the helpdesks, the changelog and library, brand assets, and how to lend a hand. | Its own site is psychedelicsinrecovery.org. A door on GitHub was opened beside it. | [psychedelicsinrecovery.org](https://www.psychedelicsinrecovery.org) |
+| [Psanctuary](https://psanctuary.github.io/) | The playful, decentralized side on GitHub: how a decentralized church can work, a public changelog, a library, a map, a way to give, and a pledge of support. | The church's own site is psanctuary.org. This is the playful one of its two doors on GitHub. | [psanctuary.org](https://www.psanctuary.org) |
+| [Psanctuary Church](https://psanctuarychurch.github.io/) | The official home on GitHub: an entry portal, a public changelog, a library of how things are built, a map, and a way to give. | The church's own site is psanctuary.org. A door on GitHub was opened beside it. | [psanctuary.org](https://www.psanctuary.org) |
+| [Rhebekah Star](https://rhebekahstar.github.io/) | A place being kept for Rhebe. A ride is on its way. | Set up as a gift. Rhebe decides what stays. | — |
+| [Taylor'd Wraps](https://taylordwraps.github.io/) | The shop in one line, a check-in for the crew, the reading room and procedures, and a van to paint for fun. | The shop's own site is taylordwraps.com. A door on GitHub was opened beside it. | [taylordwraps.com](https://taylordwraps.com) |
+| [TMade Alex](https://tmadealex.github.io/) | Futures trader, streamer and host of TMade. *Trading carries risk of loss.* | Alex's own site is alexandersaladrigas.com. A home on GitHub was set up beside it as a gift, and Alex decides what stays. | [alexandersaladrigas.com](https://www.alexandersaladrigas.com/) |
+| [Wilson's Lawn Maintenance](https://wilsonslawnmaintenance.github.io/) | How to reach the business, a check-in for the crew, and what your lawn needs this month. | A front door on GitHub, set up as a gift. The owner decides what is said. | — |
 
 The same list, with the builds, is on the [portfolio page](https://drasticstatic.github.io/resume/pages/portfolio.html).
 
