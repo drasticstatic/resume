@@ -9,6 +9,8 @@ file.
 
 ## 2026-12-23
 
+- The Entheos Project's door on GitHub is open, so its card on the homepage, the portfolio and the README now links
+  the door and the organisation beside the project's own site, like the other twelve. Its words are unchanged.
 - Homepage, portfolio and README: **Homes on GitHub** replaces "Organizations I steward". All thirteen homes, with the
   names, order and words of the profile README; Entheo Community and The Entheos Project are new here.
 - Each home now says how it came to be on GitHub. Where a home came with a site of its own, that site is linked as
