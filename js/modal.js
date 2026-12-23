@@ -1149,6 +1149,35 @@ function openDonateModal() {
     }
 }
 
+// "Want to be the next home?": the last card among the homes on GitHub (homepage and portfolio)
+function openNextHomeModal(opener) {
+    if (!window.modalInstance) return;
+
+    // Safari does not focus a button on click; focus it so close() can bring the reader back here
+    opener?.focus({ preventScroll: true });
+
+    const contactPath = window.location.pathname.includes('/pages/') ? 'contact.html' : 'pages/contact.html';
+
+    window.modalInstance.open(`
+        <div class="next-home-modal">
+            <h2>Want to be the next home?</h2>
+            <p>A home here is a place on GitHub for a person or a community. It takes one of two shapes:</p>
+            <ul>
+                <li><strong>A door beside your own site.</strong> Your site stays yours, as it is. A door on GitHub is opened next to it, and points back to it.</li>
+                <li><strong>A place set up as a gift.</strong> If you have no site yet, a first one can be set up for you.</li>
+            </ul>
+            <h3>It is yours</h3>
+            <p>It costs you nothing. Keep it, change it, or have it taken down. What it says about you is for you to decide.</p>
+            <h3>How to start</h3>
+            <p>Send Christopher a word: who the home is for, and your own site if there is one. It goes from there, at your pace.</p>
+            <div class="next-home-actions">
+                <button type="button" class="steward-link steward-link--next" onclick="openContactModal()"><i class="fas fa-comment" aria-hidden="true"></i> Send a word</button>
+                <a class="steward-link" href="${contactPath}"><i class="fas fa-envelope-open-text" aria-hidden="true"></i> Contact page</a>
+            </div>
+        </div>
+    `);
+}
+
 function openContactModal() {
     // Determine correct path based on current page location
     const contactPath = window.location.pathname.includes('/pages/') ? 'contact.html' : 'pages/contact.html';
