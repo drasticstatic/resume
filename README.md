@@ -52,13 +52,20 @@ This portfolio represents the unique journey of Christopher Wilson - a CNC machi
 - **Portfolio** (`pages/portfolio.html`) - Detailed project showcases and technical skills
 - **Blog** (`pages/blog.html`) - Reflections on sacred technology and engineering
 - **Resources** (`pages/resources.html`) - Educational materials and learning paths
-- **Contact** (`pages/contact.html`) - Multiple contact methods and inquiry form
+- **Contact** (`pages/contact.html`) - Multiple contact methods, a way to book a time, and inquiry form
+- **Ways to give** (`give.html`) - The ways to give Christopher publishes, each linked to its own page. The footer opens the same list in a small window (`js/give.js`)
 
 ### Key Features
 - **Responsive Design**: Mobile-first approach with clean, professional aesthetics
 - **Modal System**: Interactive project details and content exploration
 - **Navigation**: Fixed navigation with smooth transitions between pages
+- **The spark** (`js/spark.js`, `css/spark.css`, `assets/spark.svg`): one small ball of static electricity, drawn for this site. It rests in the header by the name and runs down the page's margin to the heading being read. It holds still under reduced motion, and the footer turns it off. Where it comes from: [the About page](https://drasticstatic.github.io/resume/pages/about.html#the-name)
 - **Sacred Technology Focus**: Unique perspective on blockchain and spiritual innovation
+
+### What the site remembers in your browser
+- That you turned the spark off (`resume.spark.off`), until you turn it on again
+- That you disconnected your wallet (`resume.wallet.disconnectRequested`)
+- That you just followed a link to another page here (`resume.spark.left`), until that page opens; it is gone when the tab closes
 
 ## Technical Stack
 
@@ -188,6 +195,7 @@ Christopher is available for:
 | Platform | Link |
 |----------|------|
 | 📧 Email | [drasticstatic@gmail.com](mailto:drasticstatic@gmail.com) |
+| 📅 Book a time | [calendly.com/drasticstatic](https://calendly.com/drasticstatic) |
 | 💼 LinkedIn | [christopherwilsonmrt](https://www.linkedin.com/in/christopherwilsonmrt/) |
 | 🐙 GitHub | [drasticstatic](https://github.com/drasticstatic) |
 | 🌐 Gravatar | [christopherdrasticstatic](https://gravatar.com/christopherdrasticstatic) |
