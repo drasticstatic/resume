@@ -66,8 +66,8 @@ copy it again and change the commit here. **All rights stay with each home**, as
 | Taylor'd Wraps | `banners/taylord-wraps.svg` | `taylordwraps/.github` · `profile/assets/banner-dark.svg` | `2975d0f` | 2026-12-23 |
 | TMade Alex | `banners/tmade-alex.svg` | `TMadeAlex/.github` · `profile/assets/banner.svg` | `65b392e` | 2026-12-23 |
 | Wilson's Lawn Maintenance | `banners/wilsons-lawn.svg` | `WILSONSLAWNMAINTENANCE/.github` · `profile/assets/banner.svg` | `5bca210` | 2026-12-23 |
-| Courtney Rose | `banners/courtney-rose.svg` | `Courtney-McClure/.github` · `profile/assets/banner-dark.svg`, a home not on GitHub yet: copied from the draft on Christopher's Mac | `60e148a` | 2026-12-24 |
-| Eric Osborne | `banners/eric-osborne.svg` | `Eric-Osborne/.github` · `profile/assets/banner-dark.svg`, a home not on GitHub yet: copied from the draft on Christopher's Mac | `3afae53` | 2026-12-24 |
+| Courtney Rose | `banners/courtney-rose.svg` | `Courtney-McClure/.github` · `profile/assets/banner-dark.svg`, a home not on GitHub yet: copied from the draft on Christopher's Mac | `5535228` | 2026-12-24 |
+| Eric Osborne | `banners/eric-osborne.svg` | `Eric-Osborne/.github` · `profile/assets/banner-dark.svg`, a home not on GitHub yet: copied from the draft on Christopher's Mac | `2cc741c` | 2026-12-24 |
 
 The marks of the three homes being set up are placeholders drawn for them, and nobody's logo:
 `courtney-rose-placeholder.svg` (`Courtney-McClure/brand-assets`, `555e0c4`), `eric-osborne-placeholder.svg`

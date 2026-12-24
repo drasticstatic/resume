@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="t d">
-<title id="t">Courtney Rose</title>
+<title id="t">For Courtney Rose, by a friend</title>
 <desc id="d">An open ring of twelve plum strokes, short beside an opening at the right and long at the back. With reduced motion, the finished picture shows at once.</desc>
 <style>
 text{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif}
@@ -14,7 +14,7 @@ text{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif}
 <rect width="1200" height="260" fill="url(#g)"/>
 <circle class="glow" cx="1084" cy="130" r="84" fill="url(#k)" opacity=".16"/>
 <g fill="none" stroke-width="9" stroke-linecap="round"><path class="h1" d="M1035.56 168.25L1052.63 193.80" stroke="#ee9fe0"/><path class="h2" d="M1018.97 175.12L1026.74 214.15" stroke="#ee9fe0"/><path class="h3" d="M1001.03 175.12L991.67 222.13" stroke="#ee9fe0"/><path class="h4" d="M984.44 168.25L954.13 213.62" stroke="#ee9fe0"/><path class="h5" d="M971.75 155.56L922.48 188.48" stroke="#ee9fe0"/><path class="h6" d="M964.88 138.97L904.38 151.01" stroke="#ee9fe0"/><path class="h7" d="M964.88 121.03L904.38 108.99" stroke="#ee9fe0"/><path class="h8" d="M971.75 104.44L922.48 71.52" stroke="#ee9fe0"/><path class="h9" d="M984.44 91.75L954.13 46.38" stroke="#ee9fe0"/><path class="h10" d="M1001.03 84.88L991.67 37.87" stroke="#ee9fe0"/><path class="h11" d="M1018.97 84.88L1026.74 45.85" stroke="#ee9fe0"/><path class="h12" d="M1035.56 91.75L1052.63 66.20" stroke="#ee9fe0"/></g>
-<text x="64" y="84" font-size="16" fill="#ee9fe0">On GitHub</text>
-<text x="62" y="138" font-size="46" font-weight="700" fill="#fcedf9">Courtney Rose</text>
-<text x="64" y="186" font-size="20" fill="#f8d2f1">A home set up by a friend.</text><text x="64" y="213" font-size="20" fill="#f8d2f1">The place to go is myarchitectera.com</text>
+<text x="64" y="84" font-size="16" fill="#ee9fe0">Unofficial home</text>
+<text x="62" y="138" font-size="38" font-weight="700" fill="#fcedf9">For Courtney Rose, by a friend</text>
+<text x="64" y="186" font-size="20" fill="#f8d2f1">Unofficial. The place to go</text><text x="64" y="213" font-size="20" fill="#f8d2f1">is myarchitectera.com</text>
 </svg>
