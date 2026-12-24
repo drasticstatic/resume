@@ -383,6 +383,7 @@ button.tl-tag:hover { border-color: var(--neon-cyan); color: #fff; }
     .yr { padding: 18px 16px; margin-bottom: 40px; }
     .yr-axis { margin-left: 0; }
     .yr-axis li { padding-left: 4px; font-size: 12px; }
+    .yr-axis li:nth-last-child(2) { display: none; }
     .yr-axis li:last-child { padding: 0 4px 0 0; border-left: 0; border-right: 1px solid rgba(255, 255, 255, 0.3); transform: translateX(-100%); }
     .yr-row { grid-template-columns: minmax(0, 1fr); }
     .yr-row + .yr-row { margin-top: 6px; }
