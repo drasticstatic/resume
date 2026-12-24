@@ -43,9 +43,25 @@ Audio            Front of house engineering, digital mixing, system design
 THE SIXTEEN HOMES ON GITHUB
 ---------------------------
 
-Courtney Rose (being set up; not open yet)
-  Being set up by Christopher as a friend, before Courtney was asked; not open yet. Courtney has not agreed to anything, and it is Courtney's to change, take over or close.
+[ People, each with a site of their own ]
+Their own sites come first. What stands on GitHub is set beside them by a friend.
+
+Courtney Rose (building in progress)
+  Their own site: https://myarchitectera.com/
+  Courtney's own site comes first. A friend, Christopher, built a home on GitHub alongside it before Courtney was asked: building in progress, and unofficial. Courtney has not agreed to anything, and it is Courtney's, or gone, on a word.
   Organisation: https://github.com/Courtney-McClure
+
+Eric Osborne (building in progress)
+  Their own site: https://ericsosborne.com/
+  Eric's own site comes first. A friend, Christopher, built a home on GitHub alongside it before Eric was asked: building in progress, and unofficial. Eric has not agreed to anything, and it is Eric's, or gone, on a word.
+  Organisation: https://github.com/Eric-Osborne
+
+Douglas P Nelson (an older rebuild; shown with the homes, not one of the sixteen)
+  Their own site: https://www.dpnelson.com/
+  Douglas's own site comes first. Christopher rebuilt it from WordPress to Vite as a tribute to a friend; the rebuild is a preview, not Douglas's own site.
+  The rebuild: https://drasticstatic.github.io/dpnelson-public-preview/
+
+[ The open homes ]
 
 Entheo Community
   A door on GitHub beside the community's own site; set up by a member.
@@ -58,10 +74,6 @@ The Entheos Project
   Door on GitHub: https://theentheosproject.github.io/
   Their own site: https://theentheosproject.com
   Organisation: https://github.com/theentheosproject
-
-Eric Osborne (being set up; not open yet)
-  Being set up by Christopher as a friend, before Eric was asked; not open yet. Eric has not agreed to anything, and it is Eric's to change, take over or close.
-  Organisation: https://github.com/Eric-Osborne
 
 Find Your Feathers
   A place kept for Heather, set up on GitHub as a gift. Heather decides what stays.
@@ -120,14 +132,17 @@ TMade Alex
   Their own site: https://www.alexandersaladrigas.com/
   Organisation: https://github.com/TMadeAlex
 
-Vector Core Holdings (being set up; not open yet)
-  Being set up; not open yet. It is the company's to open or to refuse.
-  Organisation: https://github.com/vectorcoreholdings
-
 Wilson's Lawn Maintenance
   A front door on GitHub, set up as a gift. The owner decides what is said.
   Door on GitHub: https://wilsonslawnmaintenance.github.io/
   Organisation: https://github.com/WILSONSLAWNMAINTENANCE
+
+[ Development sandbox ]
+
+Vector Core Holdings (building in progress)
+  A development sandbox, building in progress. It has no public repositories; a demo site is public. It is the company's to open or to refuse.
+  Demo site: Spotlight Local, https://spotlight-local.xyz/
+  Organisation: https://github.com/vectorcoreholdings
 
 HOW TO REACH HIM
 ----------------

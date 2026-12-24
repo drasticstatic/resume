@@ -1,0 +1,80 @@
+/* People, each with a front door of their own (homepage and portfolio), and the development sandbox.
+   Each portrait stands in the drawing made for that person's home: Courtney Rose's in the open ring of twelve strokes,
+   Eric Osborne's where the pages of the open book meet. The drawing arrives once, as the reader reaches it. */
+.people { margin: 72px 0; }
+.people-title { margin: 0 0 10px; font-size: clamp(26px, 3.4vw, 36px); font-weight: 600; line-height: 1.2; color: #fff; text-wrap: balance; }
+.people-lead { margin: 0 0 36px; font-size: 18px; color: #d0d0da; }
+.people + .people-title { margin-bottom: 28px; }
+
+.people-pair { list-style: none; display: grid; gap: 28px; margin: 0; padding: 0; }
+@media (min-width: 900px) { .people-pair { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+.person { --hue: #c4b5fd; background: #15131d; border-radius: 28px; overflow: clip; }
+.person--courtney { --hue: #ee9fe0; background: linear-gradient(#2a1428, #15131d 62%); }
+.person--eric { --hue: #a9b0f7; background: linear-gradient(#151a3d, #15131d 62%); }
+
+.person-figure { margin: 0; padding: 32px 20px 0; }
+.person-frame { display: grid; place-items: center; height: clamp(260px, 32vw, 400px); }
+.person-art { --r: 1; position: relative; width: min(100%, calc(clamp(260px, 32vw, 400px) * var(--r))); aspect-ratio: var(--r); }
+.person--eric .person-art { --r: 5 / 3; }
+.person-art svg { display: block; width: 100%; height: 100%; fill: none; stroke: var(--hue); stroke-linecap: round; }
+.person-ring { stroke-width: 4.4; }
+.person-pages { stroke-width: 3; }
+.person-pages g { stroke-dasharray: 0.001 0.17; }
+.person-art picture { position: absolute; inset: 0; margin: auto; aspect-ratio: 1; height: fit-content; overflow: clip; }
+.person-art img { display: block; width: 100%; height: 100%; object-fit: cover; }
+/* cropped to a circle, as myarchitectera.com shows it, and close on the face */
+.person--courtney picture { width: 51.6%; border-radius: 50%; }
+.person--courtney img, .person-close img { position: absolute; top: 0; left: -30%; width: 165%; max-width: none; height: auto; }
+.person--eric picture { width: 42%; border-radius: 6px; box-shadow: 0 14px 44px rgba(3, 4, 20, 0.7); }
+.person figcaption { margin-top: 20px; text-align: center; font-size: 14px; color: #c2bfd0; }
+
+.person-body { padding: 24px clamp(20px, 3vw, 40px) 36px; }
+.person-name { margin: 0 0 10px; font-size: clamp(28px, 3vw, 38px); font-weight: 700; line-height: 1.15; color: #fff; }
+.person-words { margin: 14px 0 0; }
+.person-words p { margin: 0; font-size: clamp(20px, 2vw, 25px); line-height: 1.4; color: var(--hue); text-wrap: balance; }
+.person-from { margin: 6px 0 0; font-size: 14px; color: #c2bfd0; }
+.person-door {
+    display: inline-flex; align-items: center; gap: 10px; min-height: 52px; margin: 24px 0; padding: 10px 28px;
+    font-size: 19px; font-weight: 700; color: #14101f; background: var(--hue); border-radius: 999px; transition: background 0.2s;
+}
+.person-door:hover { background: #fff; color: #14101f; }
+.person :is(.person-door, .person-more a, figcaption a):focus-visible { outline: 3px solid #00ffff; outline-offset: 3px; }
+.person-true { margin: 0; max-width: 62ch; font-size: 16px; line-height: 1.6; color: #dcdae6; }
+.person-true strong { color: #fff; }
+.person-more { display: flex; flex-wrap: wrap; gap: 4px 24px; margin: 10px 0 0; font-size: 16px; }
+.person-more a { display: inline-flex; align-items: center; min-height: 44px; }
+.person :is(.person-more, figcaption) a, .person-credit a { font-size: inherit; color: #d9d2ff; text-decoration: underline; text-underline-offset: 3px; }
+
+.person--douglas { margin-top: 28px; }
+.person-banner { display: block; width: 100%; height: auto; }
+.person--douglas .person-door { margin: 20px 0 6px; }
+
+/* on the portfolio page */
+.homes-group { margin: 48px 0 24px; font-size: 26px; font-weight: 600; color: #fff; }
+.person-card > picture { position: relative; display: block; width: 168px; height: 168px; margin: 0 auto 20px; overflow: clip; border-radius: 50%; }
+.person-card > picture:not(.person-close) img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.person-card--banner > img { display: block; width: 100%; height: 168px; margin: 0 0 20px; object-fit: contain; }
+.person-card .person-credit { font-size: 14px; }
+/* a face keeps its own colours: the site's card pulse turns hues */
+.project-card.person-card, .person, .person * { animation: none; filter: none; }
+
+.sandbox { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 24px; margin-top: 56px; padding: 24px 28px; background: #15131d; border-radius: 20px; }
+.sandbox > div:nth-child(2) { flex: 1 1 340px; }
+.sandbox-name { margin: 0 0 6px; font-size: 20px; font-weight: 600; color: #fff; }
+.sandbox p { margin: 0; font-size: 16px; color: #dcdae6; }
+
+@media (prefers-reduced-motion: no-preference) {
+    @supports (animation-timeline: view()) {
+        .person-frame { view-timeline: --portrait; }
+        .person .person-art svg > path { stroke-dasharray: 1; animation: person-stroke linear both; animation-timeline: --portrait; animation-range: entry 25% contain 5%; }
+        .person .person-art svg > g { animation: person-dots linear both; animation-timeline: --portrait; animation-range: entry 45% contain 5%; }
+    }
+}
+@keyframes person-stroke { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+@keyframes person-dots { from { opacity: 0; } to { opacity: 1; } }
+
+/* The site's drifting lines pass behind these, never across a face. For that the sections around them must
+   not be layers of their own. */
+main:has(.people, .person-card), .section.stewardship, #homes-on-github { z-index: auto; content-visibility: visible; }
+.people, .person-card { position: relative; z-index: 3 !important; } /* the drifting threads are 1 and 2 */

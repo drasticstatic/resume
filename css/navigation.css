@@ -66,7 +66,7 @@
 .donate-btn-top::after {
     content: 'Donate';
     font-weight: 500;
-    color: #ff0080;
+    color: #ff5cad;
 }
 
 .lost-btn-top {
@@ -74,13 +74,13 @@
 }
 
 .lost-btn-top i {
-    color: #8a2be2;
+    color: #c08bff;
 }
 
 .lost-btn-top::after {
     content: 'Lost?';
     font-weight: 500;
-    color: #8a2be2;
+    color: #c08bff;
 }
 
 .lost-btn-top:hover {
@@ -247,7 +247,7 @@
 
 /* Unified button styling */
 .cta-button, .spark-button, .grow-button, .submit-btn, .subscribe-btn, .read-more {
-    background: var(--gradient-primary);
+    background: linear-gradient(135deg, #7c3aed 0%, #2563eb 100%); /* white on it reads at 5:1; on --gradient-primary it did not */
     border: none;
     padding: 16px 32px;
     border-radius: 12px;
@@ -584,10 +584,10 @@
 /* Desktop nav link colors - matching hamburger scheme */
 /* 1=Home (cyan), 2=About (pink), 3=Portfolio (green), 4=Blog (gold), 5=Resources (orange), 6=Contact (blue), 7=Donate (pink) */
 .desktop-nav li:nth-child(1) .nav-link { color: #00ffff !important; animation: psychedelicCyan 4s ease-in-out infinite, breathing 6s ease-in-out infinite; }
-.desktop-nav li:nth-child(2) .nav-link { color: #ff0080 !important; animation: psychedelicPink 4s ease-in-out infinite, breathing 6s ease-in-out infinite; }
+.desktop-nav li:nth-child(2) .nav-link { color: #ff5cad !important; animation: psychedelicPink 4s ease-in-out infinite, breathing 6s ease-in-out infinite; }
 .desktop-nav li:nth-child(3) .nav-link { color: #00ff88 !important; animation: psychedelicGreen 4s ease-in-out infinite, breathing 6s ease-in-out infinite; }
 .desktop-nav li:nth-child(4) .nav-link { color: #ffd700 !important; animation: psychedelicGold 4.5s ease-in-out infinite, breathing 6s ease-in-out infinite; }
-.desktop-nav li:nth-child(5) .nav-link { color: #ff6600 !important; animation: psychedelicOrange 4s ease-in-out infinite, breathing 6s ease-in-out infinite; }
+.desktop-nav li:nth-child(5) .nav-link { color: #ff9440 !important; animation: psychedelicOrange 4s ease-in-out infinite, breathing 6s ease-in-out infinite; }
 .desktop-nav li:nth-child(6) .nav-link { color: #00bfff !important; animation: psychedelicBlue 4.5s ease-in-out infinite, breathing 6s ease-in-out infinite; }
 .desktop-nav li:nth-child(7) .nav-link { color: #ff0080 !important; animation: psychedelicPink 4s ease-in-out infinite, breathing 6s ease-in-out infinite; }
 
@@ -1324,3 +1324,10 @@
 }
 
 /* Updated: 2025-01-15 - Social buttons rainbow arc, profile photo positioning, resume modal */
+
+/* A window between a phone and a desk: the menu ran off the right edge. The words stay, the drawings beside them go. */
+@media (min-width: 769px) and (max-width: 1100px) {
+    .navigation .desktop-nav .nav-link i { display: none; }
+    .navigation .desktop-nav { gap: 4px; }
+    .navigation .desktop-nav .nav-link { padding-left: 7px; padding-right: 7px; font-size: 15px; }
+}

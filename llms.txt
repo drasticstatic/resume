@@ -14,10 +14,16 @@ Start with the dossier: it holds the work history, the homes and the ways to rea
 
 ## The sixteen homes on GitHub
 
-- [Courtney Rose](https://github.com/Courtney-McClure): Being set up by Christopher as a friend, before Courtney was asked; not open yet. Courtney has not agreed to anything, and it is Courtney's to change, take over or close.
+### People, each with a site of their own
+
+- [Courtney Rose](https://myarchitectera.com/): Courtney's own site comes first. A friend, Christopher, built a home on GitHub alongside it before Courtney was asked: building in progress, and unofficial. Courtney has not agreed to anything, and it is Courtney's, or gone, on a word. [On GitHub](https://github.com/Courtney-McClure).
+- [Eric Osborne](https://ericsosborne.com/): Eric's own site comes first. A friend, Christopher, built a home on GitHub alongside it before Eric was asked: building in progress, and unofficial. Eric has not agreed to anything, and it is Eric's, or gone, on a word. [On GitHub](https://github.com/Eric-Osborne).
+- [Douglas P Nelson](https://www.dpnelson.com/): Douglas's own site comes first. Christopher rebuilt it from WordPress to Vite as a tribute to a friend; the rebuild is a preview, not Douglas's own site. [The rebuild](https://drasticstatic.github.io/dpnelson-public-preview/).
+
+### The open homes
+
 - [Entheo Community](https://entheocommunity.github.io/): A door on GitHub beside the community's own site; set up by a member.
 - [The Entheos Project](https://theentheosproject.github.io/): Christopher is helping a friend set up this project's home on GitHub. Nothing here speaks for The Entheos Project.
-- [Eric Osborne](https://github.com/Eric-Osborne): Being set up by Christopher as a friend, before Eric was asked; not open yet. Eric has not agreed to anything, and it is Eric's to change, take over or close.
 - [Find Your Feathers](https://findyourfeathers.github.io/): A place kept for Heather, set up on GitHub as a gift. Heather decides what stays.
 - [The Holy Earth Foundation](https://theholyearthfoundation.github.io/): Christopher opened a door on GitHub beside the foundation's own site.
 - [Market Athlete](https://marketathlete.github.io/): A house on GitHub for Erkan, who publishes as Market Athlete; set up as a gift. Erkan decides what stays. Trading carries risk of loss.
@@ -28,8 +34,11 @@ Start with the dossier: it holds the work history, the homes and the ways to rea
 - [Rhebekah Star](https://rhebekahstar.github.io/): A place kept for Rhebe, set up on GitHub as a gift. Rhebe decides what stays.
 - [Taylor'd Wraps](https://taylordwraps.github.io/): Christopher opened a door on GitHub beside the shop's own site.
 - [TMade Alex](https://tmadealex.github.io/): A home on GitHub, set up as a gift beside Alex's own site. Alex decides what stays. Trading carries risk of loss.
-- [Vector Core Holdings](https://github.com/vectorcoreholdings): Being set up; not open yet. It is the company's to open or to refuse.
 - [Wilson's Lawn Maintenance](https://wilsonslawnmaintenance.github.io/): A front door on GitHub, set up as a gift. The owner decides what is said.
+
+### Development sandbox
+
+- [Vector Core Holdings](https://github.com/vectorcoreholdings): A development sandbox, building in progress. It has no public repositories; a demo site is public. It is the company's to open or to refuse. Demo site: [Spotlight Local](https://spotlight-local.xyz/).
 
 ## How to reach him
 

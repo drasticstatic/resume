@@ -24,6 +24,7 @@
     <link href="../css/effects.css" rel="stylesheet">
     <link href="../css/hero-fixes.css" rel="stylesheet">
     <link href="../css/spark.css" rel="stylesheet">
+    <link href="../css/people.css" rel="stylesheet">
     <link href="../css/power.css" rel="stylesheet">
     <link href="../css/give.css" rel="stylesheet">
 </head>
@@ -430,21 +431,6 @@
                 </div>
 
                 <div class="project-card">
-                    <div class="project-icon">👋</div>
-                    <h3>dpnelson.com Rebuild</h3>
-                    <p>Migrating Douglas P Nelson's IFS coaching practice from WordPress to a high-performance Vite + React rebuild with full content fidelity.</p>
-                    <div class="project-tags">
-                        <span class="tag" onclick="openGlossary('react')">React</span>
-                        <span class="tag">Vite</span>
-                    </div>
-                    <div class="project-actions">
-                        <button onclick="openProjectModal('dpnelson')">Details</button>
-                        <a href="https://drasticstatic.github.io/dpnelson-public-preview/" target="_blank">Live Site</a>
-                        <a href="https://github.com/drasticstatic/dpnelson-public-preview" target="_blank"><i class="fab fa-github"></i> Code</a>
-                    </div>
-                </div>
-
-                <div class="project-card">
                     <div class="project-icon">🌱</div>
                     <h3>Wilson's Lawn Maintenance — AI Assist</h3>
                     <p>An AI-assisted lawn care business site with a live voice agent for customer inquiries, built on Vite + React + shadcn/ui.</p>
@@ -561,21 +547,55 @@
         <!-- Homes on GitHub (2026-12-23; was "Organizations I Steward", 2026-12-05). The words of the thirteen open ones follow the profile README. -->
         <section class="section all-projects" id="homes-on-github">
             <h2>🏡 Homes on GitHub</h2>
-            <p class="skills-subtitle">Sixteen homes, A to Z. Where a home came with a site of its own, that site is theirs, and a door on GitHub was opened beside it. Elsewhere, a place on GitHub was set up as a gift. Two of the sixteen, for Courtney Rose and Eric Osborne, are being set up by a friend before they were asked, and are theirs to change, take over or close. Neither has agreed to anything. One more, for Vector Core Holdings, is being set up and not open yet, and is the company's to open or to refuse.</p>
+            <p class="skills-subtitle">Sixteen homes. Where a home came with a site of its own, that site is theirs, and a door on GitHub was opened beside it. Elsewhere, a place on GitHub was set up as a gift. Courtney Rose and Eric Osborne have sites of their own; a friend built a home alongside each, unofficial and in progress, before they were asked. Neither has agreed to anything, and each is theirs, or gone, on a word. Vector Core Holdings is a development sandbox. Each home speaks for itself; the hope here is only to help people find one another.</p>
 
-            <div class="projects-grid">
-                <div class="project-card home-card">
-                    <div class="project-icon" aria-hidden="true"><i class="fas fa-door-closed"></i></div>
+            <h3 class="homes-group">People, each with a front door of their own</h3>
+            <div class="projects-grid" data-still>
+                <div class="project-card home-card person-card">
+                    <picture class="person-close"><source srcset="../assets/homes/people/courtney-rose.webp" type="image/webp"><img src="../assets/homes/people/courtney-rose.jpg" width="640" height="960" loading="lazy" alt="Courtney Rose, laughing, in a plaid jacket over a denim shirt."></picture>
                     <h3>Courtney Rose</h3>
-                    <p>A home on GitHub is being set up for Courtney by a friend, Christopher (drasticstatic on GitHub), before Courtney was asked. Nothing is public there yet.</p>
-                    <p>It is Courtney's to change, take over or close.</p>
+                    <p>Courtney's own site comes first. A friend, Christopher (drasticstatic on GitHub), built a home on GitHub alongside it before Courtney was asked. It is unofficial. Courtney has not agreed to anything, and it is Courtney's, or gone, on a word.</p>
+                    <p class="person-credit">Photograph from <a href="https://myarchitectera.com/" target="_blank" rel="noopener">myarchitectera.com</a>. All rights Courtney Rose's.</p>
                     <div class="project-tags">
-                        <span class="tag">Being set up</span>
+                        <span class="tag">Building in progress</span>
                     </div>
                     <div class="project-actions">
+                        <a href="https://myarchitectera.com/" target="_blank" rel="noopener">My Architect Era</a>
                         <a href="https://github.com/Courtney-McClure" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
                     </div>
                 </div>
+                <div class="project-card home-card person-card">
+                    <picture><source srcset="../assets/homes/people/eric-osborne.webp" type="image/webp"><img src="../assets/homes/people/eric-osborne.jpg" width="720" height="720" loading="lazy" alt="Eric Osborne, smiling, in front of a tree, holding the book The Psychedelic Reformation."></picture>
+                    <h3>Eric Osborne</h3>
+                    <p>Eric's own site comes first. A friend, Christopher (drasticstatic on GitHub), built a home on GitHub alongside it before Eric was asked. It is unofficial. Eric has not agreed to anything, and it is Eric's, or gone, on a word.</p>
+                    <p class="person-credit">Photograph from <a href="https://ericsosborne.com/sign-up-book-page" target="_blank" rel="noopener">ericsosborne.com</a>. All rights Eric Osborne's.</p>
+                    <div class="project-tags">
+                        <span class="tag">Building in progress</span>
+                    </div>
+                    <div class="project-actions">
+                        <a href="https://ericsosborne.com/" target="_blank" rel="noopener">ericsosborne.com</a>
+                        <a href="https://github.com/Eric-Osborne" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
+                    </div>
+                </div>
+                <div class="project-card home-card person-card person-card--banner">
+                    <img src="../assets/homes/banners/douglas-p-nelson.svg" width="1200" height="260" loading="lazy" alt="Banner of the rebuild: Douglas P Nelson Coaching, four stops along a climbing road.">
+                    <h3>Douglas P Nelson</h3>
+                    <p>Douglas's own site comes first. An older rebuild of it, from WordPress to Vite, was made as a tribute to a friend. The rebuild is a preview, not Douglas's own site.</p>
+                    <div class="project-tags">
+                        <span class="tag" onclick="openGlossary('react')">React</span>
+                        <span class="tag">Vite</span>
+                    </div>
+                    <div class="project-actions">
+                        <a href="https://www.dpnelson.com/" target="_blank" rel="noopener">dpnelson.com</a>
+                        <button onclick="openProjectModal('dpnelson')">Details</button>
+                        <a href="https://drasticstatic.github.io/dpnelson-public-preview/" target="_blank" rel="noopener">The rebuild</a>
+                        <a href="https://github.com/drasticstatic/dpnelson-public-preview" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
+                    </div>
+                </div>
+            </div>
+
+            <h3 class="homes-group">The thirteen open homes</h3>
+            <div class="projects-grid">
                 <div class="project-card home-card">
                     <div class="project-icon"><img src="../assets/homes/entheo-community.png" width="44" height="44" loading="lazy" alt=""></div>
                     <h3>Entheo Community</h3>
@@ -604,18 +624,6 @@
                         <a href="https://theentheosproject.github.io/" target="_blank" rel="noopener">GitHub door</a>
                         <a href="https://github.com/theentheosproject" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
                         <a href="https://theentheosproject.github.io/changelog-astro-public/changelog/" target="_blank" rel="noopener">AstroLog</a>
-                    </div>
-                </div>
-                <div class="project-card home-card">
-                    <div class="project-icon" aria-hidden="true"><i class="fas fa-door-closed"></i></div>
-                    <h3>Eric Osborne</h3>
-                    <p>A home on GitHub is being set up for Eric by a friend, Christopher (drasticstatic on GitHub), before Eric was asked. Nothing is public there yet.</p>
-                    <p>It is Eric's to change, take over or close.</p>
-                    <div class="project-tags">
-                        <span class="tag">Being set up</span>
-                    </div>
-                    <div class="project-actions">
-                        <a href="https://github.com/Eric-Osborne" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
                     </div>
                 </div>
                 <div class="project-card home-card">
@@ -769,18 +777,6 @@
                     </div>
                 </div>
                 <div class="project-card home-card">
-                    <div class="project-icon" aria-hidden="true"><i class="fas fa-door-closed"></i></div>
-                    <h3>Vector Core Holdings</h3>
-                    <p>A home on GitHub is being set up under this name. It is not open yet.</p>
-                    <p>The door is the company's to open or to refuse.</p>
-                    <div class="project-tags">
-                        <span class="tag">Being set up</span>
-                    </div>
-                    <div class="project-actions">
-                        <a href="https://github.com/vectorcoreholdings" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
-                    </div>
-                </div>
-                <div class="project-card home-card">
                     <div class="project-icon"><img src="../assets/homes/wilsons-lawn.svg" width="44" height="44" loading="lazy" alt=""></div>
                     <h3>Wilson's Lawn Maintenance</h3>
                     <p>How to reach the business, a check-in for the crew, and what your lawn needs this month.</p>
@@ -800,6 +796,22 @@
                     <p>For a person or a community who would like a place on GitHub, beside a site of their own or as a first one.</p>
                     <div class="project-actions">
                         <button type="button" aria-haspopup="dialog" onclick="openNextHomeModal(this)">How a home begins</button>
+                    </div>
+                </div>
+            </div>
+
+            <h3 class="homes-group">Development sandbox</h3>
+            <div class="projects-grid">
+                <div class="project-card home-card">
+                    <div class="project-icon"><img src="../assets/homes/vector-core-holdings-placeholder.svg" width="44" height="44" loading="lazy" alt=""></div>
+                    <h3>Vector Core Holdings</h3>
+                    <p>No public repositories; a demo site is open to look at.</p>
+                    <p>The door is the company's to open or to refuse.</p>
+                    <div class="project-tags">
+                        <span class="tag">Building in progress</span>
+                    </div>
+                    <div class="project-actions">
+                        <a href="https://spotlight-local.xyz/" target="_blank" rel="noopener">Demo: Spotlight Local</a>
                     </div>
                 </div>
             </div>
