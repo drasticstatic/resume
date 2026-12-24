@@ -64,6 +64,10 @@
     pointer-events: none;
 }
 
+/* a home with no banner yet: a door, kept closed */
+.reel-door { display: block; height: 78%; margin: auto; }
+.reel-mark-door { width: 28px; height: 28px; }
+
 .reel-caption {
     margin: 0;
     padding: 14px 20px 16px;

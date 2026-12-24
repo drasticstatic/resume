@@ -4,8 +4,9 @@
 // another page, it sets out from that page's place in the menu.
 //
 // It is drawn on one small canvas, for a moment at a time: between crackles nothing is redrawn, and nothing at all while
-// the tab is hidden. With reduced motion asked for it rests in the header, drawn once, and stays there. It is never in
-// the way of a click or the keyboard. "Turn the spark off" in the footer is remembered in this browser.
+// the tab is hidden. With reduced motion asked for it rests in the header, drawn once, and stays there. On its way and
+// beside a heading it is never in the way of a click or the keyboard. Its place in the header is a button: the hidden
+// way into power-user mode (js/power.js). "Turn the spark off" in the footer is remembered in this browser.
 (function () {
     const nav = document.querySelector('.nav-left');
     if (!nav || !document.createElement('canvas').getContext) return;
@@ -113,6 +114,13 @@
     let frame = 0;
     let nextBurst = 0;
 
+    // In power-user mode nothing jumps from one drawing to the next: the same arcs, moving smoothly.
+    const inPower = () => document.documentElement.classList.contains('power');
+    function flowing(now) {
+        let k = 0;
+        return () => { k++; return 0.5 + 0.5 * Math.sin(now * (0.0008 + (k % 7) * 0.00013) + k * 2.399); };
+    }
+
     // Crackle for a moment, about sixteen drawings a second, then hold the last one until the next burst.
     function crackle(ms, discharge) {
         cancelAnimationFrame(frame);
@@ -124,7 +132,7 @@
             const t = now - from;
             if (now - last > 60) {
                 last = now;
-                draw(discharge ? Math.max(0, 1 - t / 450) : 0.15, Math.random);
+                draw(discharge ? Math.max(0, 1 - t / 450) : 0.15, inPower() ? flowing(now) : Math.random);
             }
             if (t < ms) frame = requestAnimationFrame(tick);
             else nextBurst = setTimeout(() => crackle(450, false), 2600 + Math.random() * 2600);
@@ -138,9 +146,13 @@
 
     /* ---------- where it can be ---------- */
 
-    const home = document.createElement('span');
+    const home = document.createElement('button');
+    home.type = 'button';
     home.className = 'spark-home';
-    home.setAttribute('aria-hidden', 'true');
+    home.setAttribute('aria-label', 'Power-user mode');
+    home.setAttribute('aria-pressed', String(inPower()));
+    home.addEventListener('click', () => window.powerMode?.toggle(home));
+    window.addEventListener('resume:power', (e) => home.setAttribute('aria-pressed', String(e.detail)));
 
     const layer = document.createElement('div');
     layer.className = 'spark-layer';
@@ -166,7 +178,7 @@
         const figure = heading.dataset.spark && document.getElementById(heading.dataset.spark);
         if (figure) {
             const box = figure.getBoundingClientRect();
-            return box.width ? { x: box.left + box.width / 2, y: box.top + box.height / 2 + scrollY, size: box.width, figure } : null;
+            return box.width ? { x: box.left + box.width / 2, y: box.top + box.height / 2 + scrollY, size: 44, figure } : null;
         }
         const words = document.createRange();
         words.selectNodeContents(heading);
@@ -199,16 +211,17 @@
 
     function goHome() {
         at = null;
-        lightFigure(null);
+        meet(null);
         canvas.style.left = canvas.style.top = '';
         resize(home.clientWidth || 40);
         home.append(canvas);
         rest();
     }
 
-    function lightFigure(figure) {
-        document.querySelectorAll('.spark-figure.is-live').forEach((f) => f.classList.remove('is-live'));
-        figure?.classList.add('is-live');
+    // On About it goes into the large spark, which answers with a discharge of its own (js/name-spark.js).
+    function meet(figure) {
+        canvas.classList.toggle('is-met', !!figure);
+        figure?.dispatchEvent(new Event('spark-arrives'));
     }
 
     /* ---------- the run ---------- */
@@ -276,7 +289,7 @@
         if (!at) from.edge = document.querySelector('.navigation').getBoundingClientRect().bottom + scrollY + 6;
         canvas.classList.add('is-away');
         await wait(90);
-        lightFigure(null);
+        meet(null);
         await run(from, spot);
         moving = false;
         canvas.classList.remove('is-away');
@@ -284,8 +297,8 @@
         at = heading;
         const now = spotFor(heading) || spot; // the page may have moved meanwhile
         sit(now);
-        lightFigure(now.figure);
-        crackle(1500, true);
+        if (now.figure) meet(now.figure);
+        else crackle(1500, true);
         setTimeout(follow, 700); // headings that slide into place as they appear
         choose();
     }
@@ -343,7 +356,7 @@
         clearTimeout(soon);
         watchers.forEach(([set, w]) => { w.disconnect(); set.clear(); });
         reflow.disconnect();
-        lightFigure(null);
+        meet(null);
         at = null;
         thread.style.display = 'none';
         canvas.remove();
@@ -359,6 +372,7 @@
             alive ? sleep() : wake();
             write('localStorage', OFF_KEY, alive ? null : 'true');
             label();
+            window.dispatchEvent(new CustomEvent('resume:spark', { detail: alive }));
         });
     }
 

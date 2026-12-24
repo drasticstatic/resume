@@ -1,0 +1,118 @@
+/* Power-user mode (js/power.js): the site over a sound figure. All of it hangs on html.power, so the plain site is
+   untouched. The figure's light has a ceiling (relative luminance 0.1); the text colours here are chosen against it. */
+
+/* the way in, on About */
+.power-way-in { margin: 0; font-size: 16px; color: #c9c9d6; }
+.power-way-in span { display: block; margin-top: 10px; }
+
+.power-enter,
+.power-bar button {
+    min-height: 44px;
+    padding: 10px 22px;
+    font: inherit;
+    font-size: 17px;
+    font-weight: 600;
+    color: #0b0430;
+    background: #ffe14d;
+    border: 0;
+    border-radius: 999px;
+    cursor: pointer;
+}
+
+.power-enter:hover,
+.power-bar button:hover { background: #fff; }
+.power-enter:focus-visible,
+.power-bar button:focus-visible { outline: 3px solid #00ffff; outline-offset: 3px; }
+
+.power-field { position: fixed; inset: 0; z-index: -1; width: 100%; height: 100%; pointer-events: none; }
+
+.power-bar {
+    position: fixed;
+    bottom: 16px;
+    left: 50%;
+    z-index: 998;
+    display: flex;
+    align-items: center;
+    gap: 8px 18px;
+    width: max-content;
+    max-width: calc(100% - 24px);
+    padding: 8px;
+    background: #0d0533;
+    border-radius: 999px;
+    box-shadow: 0 0 0 1px #7c5cff, 0 8px 40px rgba(5, 1, 25, 0.8);
+    transform: translateX(-50%);
+}
+
+.power-bar p { margin: 0; padding-left: 16px; font-size: 16px; line-height: 1.4; color: #fff; }
+.power-bar p:empty { display: none; }
+.power-bar button { flex: none; }
+
+@media (max-width: 640px) {
+    .power-bar { flex-direction: column; border-radius: 26px; padding: 10px; }
+    .power-bar p { padding: 4px 8px 0; text-align: center; }
+}
+
+/* ---------- the site in the mode ---------- */
+
+html.power {
+    --primary-bg: #07021c;
+    --text-secondary: #e2e0f2;
+    --border-color: #6a4fd8;
+    background: #07021c;
+}
+
+/* where the moving figure cannot be drawn */
+html.power-still { background: #07021c radial-gradient(circle at 50% 45%, #2b0f7a, #12064a 40%, #07021c 75%) fixed; }
+
+html.power body { background: none; }
+
+/* the figure takes the place of the plain site's own moving backgrounds */
+html.power :is(.shader-bg, .pulse-beam, .hero-background, .electric-mycelium, .ethereal-offering-text, .hero-svg-instance, .glossary-term-float),
+html.power :is(.hero-section, .about-hero, .portfolio-hero, .blog-hero, .contact-hero, .resources-hero, .glossary-hero) > div:not([class]),
+html.power body > :is(#network-canvas, .mycelial-network, .particle-container, .footer-hypha, .green-hypha, .tech-cursor-dot, .tech-cursor-ring, div:not([class]):not([id])) { display: none !important; }
+
+/* what was an opaque ground lets the figure through */
+html.power :is(.section.about, .stewardship, .skills, .section.contact, .cta-section) { background: rgba(7, 2, 28, 0.45); }
+html.power .footer { background: rgba(7, 2, 28, 0.82); }
+html.power :is(.hero-section, .about-hero, .portfolio-hero, .blog-hero, .contact-hero, .resources-hero, .glossary-hero)::after { display: none; }
+
+/* nothing on the page pulses or blinks beside it */
+html.power :is(main, .hero-section, .navigation, .footer, .top-left-actions, .top-right-actions),
+html.power :is(main, .hero-section, .navigation, .footer, .top-left-actions, .top-right-actions)::before,
+html.power :is(main, .hero-section, .navigation, .footer, .top-left-actions, .top-right-actions)::after,
+html.power :is(main, .hero-section, .navigation, .footer, .top-left-actions, .top-right-actions) *,
+html.power :is(main, .hero-section, .navigation, .footer, .top-left-actions, .top-right-actions) *::before,
+html.power :is(main, .hero-section, .navigation, .footer, .top-left-actions, .top-right-actions) *::after { animation: none !important; }
+html.power .social-circle { opacity: 1; }
+
+/* the large titles: pale light with the spark's colours in it */
+html.power :is(h1, h1 .rainbow-text, .hero-subtitle, .highlight-glow) {
+    background: linear-gradient(95deg, #cbbcff, #b8ecff 28%, #c4ffe6 46%, #fff0a8 66%, #ffc6e6 90%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: none;
+}
+
+/* long reading stands on a darker pane, so the lines behind it do not run through the words */
+html.power :is(.story-content, .name-told, .name-entry, .mission-statement, .value-item, .achievement-item) {
+    background: rgba(7, 2, 28, 0.74);
+    border-radius: 28px;
+}
+html.power :is(.name-told, .name-entry) { padding: 28px 32px 14px; }
+html.power .desk-view { background: rgba(7, 2, 28, 0.88); }
+
+/* the plain site's colours that are too dark or too close here, lifted until every word reads (4.5:1, large 3:1) */
+html.power :is(.nav-link, .magnetize-btn, .planet-icon, .planet-label, .skill-tag, .category-btn, .post-category, .lost-btn, .glossary-content code, .subtitle-glow) {
+    color: #e9ddff !important;
+    -webkit-text-fill-color: currentcolor;
+}
+html.power .magnetize-btn * { color: inherit !important; }
+html.power .navigation .nav-menu li a.nav-link { color: #e9ddff !important; }
+html.power .navigation .nav-menu li a.nav-link.active { color: #ffe14d !important; }
+html.power .steward-testimonials { color: #e2e0f2; }
+html.power :is(.cta-button, .card-button--site, .subscribe-btn, .submit-btn) { color: #fff !important; background: #5531d6 !important; }
+
+@media (max-width: 640px) { html.power :is(.name-told, .name-entry) { padding: 22px 16px 8px; } }
+
+@media print { .power-field, .power-bar { display: none; } }

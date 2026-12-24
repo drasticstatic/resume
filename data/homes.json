@@ -1,0 +1,182 @@
+{
+  "about": "The sixteen homes, A to Z: the one source for the reel on the homepage, dossier.txt and llms.txt. After a change here run: node scripts/build-homes.mjs. A home whose banner or mark is null is a gap still to fill: put the file in assets/homes/banners/ (or assets/homes/), its path here, and where it came from in assets/homes/PROVENANCE.md.",
+  "homes": [
+    {
+      "name": "Courtney Rose",
+      "org": "Courtney-McClure",
+      "status": "being set up",
+      "door": null,
+      "ownSite": null,
+      "banner": "assets/homes/banners/courtney-rose.svg",
+      "mark": "assets/homes/courtney-rose-placeholder.svg",
+      "caption": "An open ring of twelve plum strokes. Being set up by a friend; not open yet. Courtney has not agreed to anything.",
+      "did": "Being set up by Christopher as a friend, before Courtney was asked; not open yet. Courtney has not agreed to anything, and it is Courtney's to change, take over or close."
+    },
+    {
+      "name": "Entheo Community",
+      "org": "EntheoCommunity",
+      "status": "open",
+      "door": "https://entheocommunity.github.io/",
+      "ownSite": "https://www.entheo.community/",
+      "banner": "assets/homes/banners/entheo-community.svg",
+      "mark": "assets/homes/entheo-community.png",
+      "caption": "The community's own mark, twelve green petals around a six-pointed star, comes together from puzzle pieces beside its name.",
+      "did": "A door on GitHub beside the community's own site; set up by a member."
+    },
+    {
+      "name": "The Entheos Project",
+      "org": "theentheosproject",
+      "status": "open",
+      "door": "https://theentheosproject.github.io/",
+      "ownSite": "https://theentheosproject.com",
+      "banner": "assets/homes/banners/the-entheos-project.svg",
+      "mark": "assets/homes/the-entheos-project.svg",
+      "caption": "A twelve-pointed figure of gold lines turns once and comes to rest beside the words Keep the walls. Build the doors.",
+      "did": "Christopher is helping a friend set up this project's home on GitHub. Nothing here speaks for The Entheos Project."
+    },
+    {
+      "name": "Eric Osborne",
+      "org": "Eric-Osborne",
+      "status": "being set up",
+      "door": null,
+      "ownSite": null,
+      "banner": "assets/homes/banners/eric-osborne.svg",
+      "mark": "assets/homes/eric-osborne-placeholder.svg",
+      "caption": "An open book drawn in lines, twelve on each page. Being set up by a friend; not open yet. Eric has not agreed to anything.",
+      "did": "Being set up by Christopher as a friend, before Eric was asked; not open yet. Eric has not agreed to anything, and it is Eric's to change, take over or close."
+    },
+    {
+      "name": "Find Your Feathers",
+      "org": "FindYourFeathers",
+      "status": "open",
+      "door": "https://findyourfeathers.github.io/",
+      "ownSite": null,
+      "banner": "assets/homes/banners/find-your-feathers.svg",
+      "mark": "assets/homes/find-your-feathers-on-dark.svg",
+      "caption": "A beam of light enters a prism and leaves as twelve feathers, each its own colour.",
+      "did": "A place kept for Heather, set up on GitHub as a gift. Heather decides what stays."
+    },
+    {
+      "name": "The Holy Earth Foundation",
+      "org": "theholyearthfoundation",
+      "status": "open",
+      "door": "https://theholyearthfoundation.github.io/",
+      "ownSite": "https://www.iamoneself.com",
+      "banner": "assets/homes/banners/the-holy-earth-foundation.svg",
+      "mark": "assets/homes/the-holy-earth-foundation.png",
+      "caption": "A golden heart in a forest before dawn, framed by a vine of sky blue and gold that grows around the edge.",
+      "did": "Christopher opened a door on GitHub beside the foundation's own site."
+    },
+    {
+      "name": "Market Athlete",
+      "org": "MarketAthlete",
+      "status": "open",
+      "door": "https://marketathlete.github.io/",
+      "ownSite": null,
+      "banner": "assets/homes/banners/market-athlete.svg",
+      "mark": "assets/homes/market-athlete.svg",
+      "caption": "The floor plan of a house is drawn in chalk, its doors swing open, and three fires are lit in turn.",
+      "did": "A house on GitHub for Erkan, who publishes as Market Athlete; set up as a gift. Erkan decides what stays. Trading carries risk of loss."
+    },
+    {
+      "name": "ORG",
+      "org": "Octagon-Religious-Research-Group-ORG",
+      "status": "open",
+      "door": "https://octagon-religious-research-group-org.github.io/",
+      "ownSite": "https://orgspirituality.org/",
+      "banner": "assets/homes/banners/org.svg",
+      "mark": "assets/homes/org.png",
+      "caption": "ORG's octagon at night, and the words Where science and spirituality meet.",
+      "did": "Christopher opened a door on GitHub beside ORG's own site."
+    },
+    {
+      "name": "PIR®",
+      "org": "psychedelicsinrecovery",
+      "status": "open",
+      "door": "https://psychedelicsinrecovery.github.io/",
+      "ownSite": "https://www.psychedelicsinrecovery.org",
+      "banner": "assets/homes/banners/pir.svg",
+      "mark": "assets/homes/pir-white.png",
+      "caption": "A night sky breathes toward daybreak while constellations draw themselves in: the PIR eye, the Three Legacies and a circle of twelve.",
+      "did": "A door on GitHub, opened beside PIR's own site."
+    },
+    {
+      "name": "Psanctuary",
+      "org": "psanctuary",
+      "status": "open",
+      "door": "https://psanctuary.github.io/",
+      "ownSite": "https://www.psanctuary.org",
+      "banner": "assets/homes/banners/psanctuary.svg",
+      "mark": "assets/homes/psanctuary-on-dark.svg",
+      "caption": "A spore print in many colours turns slowly in a grove, and lights travel the threads of mycelium beneath it.",
+      "did": "The playful one of the church's two doors on GitHub, opened beside the church's own site."
+    },
+    {
+      "name": "Psanctuary Church",
+      "org": "psanctuarychurch",
+      "status": "open",
+      "door": "https://psanctuarychurch.github.io/",
+      "ownSite": "https://www.psanctuary.org",
+      "banner": "assets/homes/banners/psanctuary-church.svg",
+      "mark": "assets/homes/psanctuary-church-on-dark.svg",
+      "caption": "A violet spore print with a gold ring, seen as a rose window in a pointed arch, with two candles beside it.",
+      "did": "A door on GitHub, opened beside the church's own site."
+    },
+    {
+      "name": "Rhebekah Star",
+      "org": "RhebekahStar",
+      "status": "open",
+      "door": "https://rhebekahstar.github.io/",
+      "ownSite": null,
+      "banner": "assets/homes/banners/rhebekah-star.svg",
+      "mark": "assets/homes/rhebekahstar-night.svg",
+      "caption": "A road at night: twelve lamps come on one by one, and stars come out above where the road ends.",
+      "did": "A place kept for Rhebe, set up on GitHub as a gift. Rhebe decides what stays."
+    },
+    {
+      "name": "Taylor'd Wraps",
+      "org": "taylordwraps",
+      "status": "open",
+      "door": "https://taylordwraps.github.io/",
+      "ownSite": "https://taylordwraps.com",
+      "banner": "assets/homes/banners/taylord-wraps.svg",
+      "mark": "assets/homes/taylord-wraps.svg",
+      "caption": "The shop's name on a dark ground, with a sheen passing across it like a squeegee over vinyl.",
+      "did": "Christopher opened a door on GitHub beside the shop's own site.",
+      "waiting": "A new banner waits for its merge in taylordwraps/.github, under the same file name; copy it again then."
+    },
+    {
+      "name": "TMade Alex",
+      "org": "TMadeAlex",
+      "status": "open",
+      "door": "https://tmadealex.github.io/",
+      "ownSite": "https://www.alexandersaladrigas.com/",
+      "banner": "assets/homes/banners/tmade-alex.svg",
+      "mark": "assets/homes/tmade-alex-on-dark.svg",
+      "caption": "A photographer's contact sheet: twelve frames are exposed one by one, a few drawn candles in each.",
+      "did": "A home on GitHub, set up as a gift beside Alex's own site. Alex decides what stays. Trading carries risk of loss."
+    },
+    {
+      "name": "Vector Core Holdings",
+      "org": "vectorcoreholdings",
+      "status": "being set up",
+      "door": null,
+      "ownSite": null,
+      "banner": null,
+      "mark": "assets/homes/vector-core-holdings-placeholder.svg",
+      "caption": "Being set up; not open yet. Its banner waits for the company.",
+      "did": "Being set up; not open yet. It is the company's to open or to refuse."
+    },
+    {
+      "name": "Wilson's Lawn Maintenance",
+      "org": "WILSONSLAWNMAINTENANCE",
+      "status": "open",
+      "door": "https://wilsonslawnmaintenance.github.io/",
+      "ownSite": null,
+      "banner": "assets/homes/banners/wilsons-lawn.svg",
+      "mark": "assets/homes/wilsons-lawn.svg",
+      "caption": "The sun comes up over a hedge, and a mower cuts the lawn in stripes, back and forth, then parks.",
+      "did": "A front door on GitHub, set up as a gift. The owner decides what is said."
+    }
+  ]
+}

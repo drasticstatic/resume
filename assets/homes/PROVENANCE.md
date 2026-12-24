@@ -66,5 +66,13 @@ copy it again and change the commit here. **All rights stay with each home**, as
 | Taylor'd Wraps | `banners/taylord-wraps.svg` | `taylordwraps/.github` · `profile/assets/banner-dark.svg` | `2975d0f` | 2026-12-23 |
 | TMade Alex | `banners/tmade-alex.svg` | `TMadeAlex/.github` · `profile/assets/banner.svg` | `65b392e` | 2026-12-23 |
 | Wilson's Lawn Maintenance | `banners/wilsons-lawn.svg` | `WILSONSLAWNMAINTENANCE/.github` · `profile/assets/banner.svg` | `5bca210` | 2026-12-23 |
+| Courtney Rose | `banners/courtney-rose.svg` | `Courtney-McClure/.github` · `profile/assets/banner-dark.svg`, a home not on GitHub yet: copied from the draft on Christopher's Mac | `5535228` | 2026-12-24 |
+| Eric Osborne | `banners/eric-osborne.svg` | `Eric-Osborne/.github` · `profile/assets/banner-dark.svg`, a home not on GitHub yet: copied from the draft on Christopher's Mac | `2cc741c` | 2026-12-24 |
 
-Courtney Rose, Eric Osborne and Vector Core Holdings have no picture, mark or banner here: nothing is in their homes yet.
+The marks of the three homes being set up are placeholders drawn for them, and nobody's logo:
+`courtney-rose-placeholder.svg` (`Courtney-McClure/brand-assets`, `555e0c4`), `eric-osborne-placeholder.svg`
+(`Eric-Osborne/brand-assets`, `b91c011`) and `vector-core-holdings-placeholder.svg` (`vectorcoreholdings/brand-assets`,
+`fc9a2fe`). Vector Core Holdings has no banner here yet, and the reel shows a closed door.
+
+All sixteen homes are listed in [`data/homes.json`](../../data/homes.json), which the reel is written from. When a banner
+comes or changes, copy the file, change its row here and its path there, and run `node scripts/build-homes.mjs`.

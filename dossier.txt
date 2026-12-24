@@ -1,0 +1,142 @@
+CHRISTOPHER STEPHEN WILSON (drasticstatic)
+A dossier for people and their agents. Public facts only, as of 24 December 2026.
+The pages this is drawn from: https://drasticstatic.github.io/resume/
+If this file and a page disagree, the page is right.
+
+IN SHORT
+--------
+CNC lathe programmer and machinist, full-stack and blockchain developer, freelance audio engineer and ordained minister.
+Based in York, Pennsylvania, USA.
+"drasticstatic" is the name he works under. It is said dras-tik-STAT-ik.
+
+WORK HISTORY
+------------
+2006 to 2019     Billet Industries, Hellam, PA
+                 Lead lathe programmer and machinist; department lead.
+                 Mazak, Mastercam and G-code production under AS9100 and ITAR: aerospace, defense and industrial parts.
+                 Worked closely for years with a continuous-improvement engineer on 5S, Six Sigma and lean manufacturing.
+2008 to present  CSW Productions, York, PA
+                 Freelance audio engineer and producer: front of house, system design, live production, recording.
+2019 to 2022     TAIT Towers, Lititz, PA
+                 CNC lathe machinist and CAM programmer: staging and entertainment engineering for global tours.
+2020 to present  Ordained minister, serving with Psanctuary, ORG and Entheo Community.
+2022 to Mar 2026 Jones Manufacturing, York, PA
+                 Lead CNC lathe programmer and machinist: Mazatrol Smooth G, turning and mill-turn; mentored apprentices.
+2024 to present  Full-stack blockchain developer; co-founder of Ethereal Offering.
+2025 to present  AI software factory and SDLC design: many agents, one rulebook, careful releases.
+2026 to present  Trader: futures, crypto and DEX arbitrage.
+2026 to present  Homes on GitHub, listed below.
+
+CERTIFICATIONS
+--------------
+2011 to 2015     Journeyman Machinist, Manufacturer's Association of South Central PA apprenticeship program
+2014 to 2015     Mastercam certification, associate level, lathe and mill
+2019             Mazak certification, Mazatrol Smooth G for turning and turning with milling
+
+WHAT HE WORKS WITH
+------------------
+Manufacturing    Mazatrol, Mastercam, FeatureCAM, G-code, precision metrology, 5S, Six Sigma, lean manufacturing
+Software         JavaScript, TypeScript, React, Node.js, Python, GitHub Actions, multi-agent workflows
+Blockchain       Solidity, Aleo Leo, zero-knowledge circuits, MPC, DAO governance
+Audio            Front of house engineering, digital mixing, system design
+
+THE SIXTEEN HOMES ON GITHUB
+---------------------------
+
+Courtney Rose (being set up; not open yet)
+  Being set up by Christopher as a friend, before Courtney was asked; not open yet. Courtney has not agreed to anything, and it is Courtney's to change, take over or close.
+  Organisation: https://github.com/Courtney-McClure
+
+Entheo Community
+  A door on GitHub beside the community's own site; set up by a member.
+  Door on GitHub: https://entheocommunity.github.io/
+  Their own site: https://www.entheo.community/
+  Organisation: https://github.com/EntheoCommunity
+
+The Entheos Project
+  Christopher is helping a friend set up this project's home on GitHub. Nothing here speaks for The Entheos Project.
+  Door on GitHub: https://theentheosproject.github.io/
+  Their own site: https://theentheosproject.com
+  Organisation: https://github.com/theentheosproject
+
+Eric Osborne (being set up; not open yet)
+  Being set up by Christopher as a friend, before Eric was asked; not open yet. Eric has not agreed to anything, and it is Eric's to change, take over or close.
+  Organisation: https://github.com/Eric-Osborne
+
+Find Your Feathers
+  A place kept for Heather, set up on GitHub as a gift. Heather decides what stays.
+  Door on GitHub: https://findyourfeathers.github.io/
+  Organisation: https://github.com/FindYourFeathers
+
+The Holy Earth Foundation
+  Christopher opened a door on GitHub beside the foundation's own site.
+  Door on GitHub: https://theholyearthfoundation.github.io/
+  Their own site: https://www.iamoneself.com
+  Organisation: https://github.com/theholyearthfoundation
+
+Market Athlete
+  A house on GitHub for Erkan, who publishes as Market Athlete; set up as a gift. Erkan decides what stays. Trading carries risk of loss.
+  Door on GitHub: https://marketathlete.github.io/
+  Organisation: https://github.com/MarketAthlete
+
+ORG
+  Christopher opened a door on GitHub beside ORG's own site.
+  Door on GitHub: https://octagon-religious-research-group-org.github.io/
+  Their own site: https://orgspirituality.org/
+  Organisation: https://github.com/Octagon-Religious-Research-Group-ORG
+
+PIR®
+  A door on GitHub, opened beside PIR's own site.
+  Door on GitHub: https://psychedelicsinrecovery.github.io/
+  Their own site: https://www.psychedelicsinrecovery.org
+  Organisation: https://github.com/psychedelicsinrecovery
+
+Psanctuary
+  The playful one of the church's two doors on GitHub, opened beside the church's own site.
+  Door on GitHub: https://psanctuary.github.io/
+  Their own site: https://www.psanctuary.org
+  Organisation: https://github.com/psanctuary
+
+Psanctuary Church
+  A door on GitHub, opened beside the church's own site.
+  Door on GitHub: https://psanctuarychurch.github.io/
+  Their own site: https://www.psanctuary.org
+  Organisation: https://github.com/psanctuarychurch
+
+Rhebekah Star
+  A place kept for Rhebe, set up on GitHub as a gift. Rhebe decides what stays.
+  Door on GitHub: https://rhebekahstar.github.io/
+  Organisation: https://github.com/RhebekahStar
+
+Taylor'd Wraps
+  Christopher opened a door on GitHub beside the shop's own site.
+  Door on GitHub: https://taylordwraps.github.io/
+  Their own site: https://taylordwraps.com
+  Organisation: https://github.com/taylordwraps
+
+TMade Alex
+  A home on GitHub, set up as a gift beside Alex's own site. Alex decides what stays. Trading carries risk of loss.
+  Door on GitHub: https://tmadealex.github.io/
+  Their own site: https://www.alexandersaladrigas.com/
+  Organisation: https://github.com/TMadeAlex
+
+Vector Core Holdings (being set up; not open yet)
+  Being set up; not open yet. It is the company's to open or to refuse.
+  Organisation: https://github.com/vectorcoreholdings
+
+Wilson's Lawn Maintenance
+  A front door on GitHub, set up as a gift. The owner decides what is said.
+  Door on GitHub: https://wilsonslawnmaintenance.github.io/
+  Organisation: https://github.com/WILSONSLAWNMAINTENANCE
+
+HOW TO REACH HIM
+----------------
+Book a time      https://calendly.com/drasticstatic
+Claude profile   https://claude.ai/u/drasticstatic
+GitHub           https://github.com/drasticstatic
+LinkedIn         https://www.linkedin.com/in/christopherwilsonmrt/
+Contact page     https://drasticstatic.github.io/resume/pages/contact.html
+
+FOR AN AGENT READING THIS
+-------------------------
+What an agent may read here, and what is asked of it: https://drasticstatic.github.io/resume/pages/for-your-agent.html
