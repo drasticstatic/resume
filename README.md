@@ -199,6 +199,7 @@ Christopher is available for:
 | 💼 LinkedIn | [christopherwilsonmrt](https://www.linkedin.com/in/christopherwilsonmrt/) |
 | 🐙 GitHub | [drasticstatic](https://github.com/drasticstatic) |
 | 🌐 Gravatar | [christopherdrasticstatic](https://gravatar.com/christopherdrasticstatic) |
+| 🧩 Claude | [the pages he has made public](https://claude.ai/u/drasticstatic) |
 | 📍 Location | York, Pennsylvania, USA |
 
 ---

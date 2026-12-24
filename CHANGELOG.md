@@ -18,6 +18,8 @@ file.
   this site already published. The footer's "Donate" button is now "Ways to give"; the Donate button at the top left
   still opens the wallet window.
 - **Book a time** (Calendly) on the contact page, in the "Start a Conversation" window, the footer and the README.
+- His **Claude profile**, with the pages he has made public, in the footer of every page, on the contact page, in the "Start a
+  Conversation" window and in the README.
 - The years: Billet Industries 2006 to 2019 and TAIT Towers 2019 to 2022, as in `Resume.pdf`. They read 2006 to 2016 and
   2016 to 2022 on the About page (timeline and chart) and in the README.
 - Courtney Rose's and Eric Osborne's cards now say that a home is being set up for each by a friend, before they were

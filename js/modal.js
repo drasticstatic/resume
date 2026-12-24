@@ -1247,6 +1247,9 @@ function openContactModal() {
                     <a href="https://gravatar.com/christopherdrasticstatic" target="_blank" class="conv-btn" style="padding: 15px 25px; background: linear-gradient(135deg, rgba(255, 165, 0, 0.2), rgba(139, 92, 246, 0.2)); border: 2px solid rgba(255, 165, 0, 0.5); border-radius: 12px; color: #ffa500; text-decoration: none; transition: all 0.3s ease; font-size: 1rem;">
                         <i class="fas fa-user-circle"></i> Gravatar
                     </a>
+                    <a href="https://claude.ai/u/drasticstatic" target="_blank" rel="noopener" class="conv-btn" style="padding: 15px 25px; background: linear-gradient(135deg, rgba(47, 208, 255, 0.2), rgba(139, 92, 246, 0.2)); border: 2px solid rgba(47, 208, 255, 0.5); border-radius: 12px; color: #2fd0ff; text-decoration: none; transition: all 0.3s ease; font-size: 1rem;">
+                        <i class="fas fa-shapes"></i> Claude
+                    </a>
                 </div>
 
                 <p style="color: rgba(255,255,255,0.7); font-size: 0.9rem;"><i class="fas fa-map-marker-alt"></i> York, Pennsylvania, USA</p>
