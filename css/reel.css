@@ -1,0 +1,178 @@
+/* The homes in motion (homepage, 2026-12-23): one banner in view at a time. js/reel.js plays and pauses. */
+.reel {
+    position: relative;
+    z-index: 2;
+    max-width: 1160px;
+    margin: 0 auto 56px;
+}
+
+.reel-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 4px 20px;
+    margin-bottom: 14px;
+}
+
+.reel-title {
+    font-size: 24px;
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+.reel-note {
+    margin: 0;
+    font-size: 16px;
+    color: #c9c9d1;
+}
+
+.reel-strip {
+    display: flex;
+    margin: 0;
+    padding: 0;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    list-style: none;
+    background: #0d0d12;
+    border: 1px solid var(--border-color);
+    border-radius: 16px;
+}
+
+.reel-strip::-webkit-scrollbar { display: none; }
+
+.reel-slide {
+    flex: 0 0 100%;
+    min-width: 0;
+    scroll-snap-align: start;
+    scroll-snap-stop: always;
+}
+
+/* 1280 x 400 is the taller of the two shapes the homes use; the other (1200 x 260) sits in the middle of it */
+.reel-stage {
+    display: flex;
+    align-items: center;
+    aspect-ratio: 1280 / 400;
+}
+
+.reel-stage object,
+.reel-stage img {
+    display: block;
+    width: 100%;
+    height: auto;
+    pointer-events: none;
+}
+
+.reel-caption {
+    margin: 0;
+    padding: 14px 20px 16px;
+    font-size: 16px;
+    line-height: 1.5;
+    color: #d8d8de;
+    border-top: 1px solid var(--border-color);
+}
+
+.reel-caption strong { margin-right: 6px; color: #fff; }
+
+.reel-controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    margin-top: 14px;
+}
+
+.reel-controls[hidden],
+.reel-marks[hidden] { display: none; }
+
+.reel-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-width: 44px;
+    height: 44px;
+    padding: 0 14px;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 500;
+    color: #fff;
+    cursor: pointer;
+    background: rgba(139, 92, 246, 0.2);
+    border: 1px solid #8b5cf6;
+    border-radius: 8px;
+}
+
+.reel-btn:hover { background: rgba(139, 92, 246, 0.4); color: #fff; }
+
+.reel-btn:focus-visible,
+.reel-mark:focus-visible,
+.reel-strip:focus-visible {
+    outline: 3px solid var(--neon-cyan);
+    outline-offset: 3px;
+}
+
+.reel-count {
+    min-width: 5em;
+    text-align: center;
+    font-size: 15px;
+    color: #d8d8de;
+    font-variant-numeric: tabular-nums;
+}
+
+.reel-github { background: transparent; border-color: var(--border-color); }
+.reel-still { display: none; font-size: 15px; color: #c9c9d1; }
+
+.reel-marks {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 14px 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.reel-mark {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    cursor: pointer;
+    background: #15151b;
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+}
+
+.reel-mark img { width: 28px; height: 28px; object-fit: contain; }
+.reel-mark:hover { border-color: #c4b5fd; }
+
+.reel-mark[aria-current="true"] {
+    border-color: var(--neon-cyan);
+    box-shadow: 0 0 0 1px var(--neon-cyan);
+}
+
+@media (max-width: 640px) {
+    .reel-caption { min-height: 8.5em; padding: 12px 14px; font-size: 15px; }
+}
+
+/* a door kept closed */
+.steward-card--kept { border-style: dashed; }
+
+.kept-leaf path {
+    fill: #2f2752;
+    stroke: #c4b5fd;
+    stroke-width: 0.6;
+}
+
+.kept-leaf circle { fill: #fde9b8; }
+
+@media (prefers-reduced-motion: reduce) {
+    .reel-btn--motion { display: none; }
+    .reel-still { display: inline; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .reel-strip { scroll-behavior: smooth; }
+}

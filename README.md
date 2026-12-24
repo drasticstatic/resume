@@ -100,7 +100,7 @@ LLM-powered ritual intelligence system providing:
 ### Current Roles
 - **Lead CNC Lathe Programmer** - Jones Manufacturing (2022-Present)
 - **Co-Founder** - Ethereal Offering (2024-Present)
-- **Ordained Minister** - Psanctuary Community
+- **Ordained Minister** - Recovery and healing communities, Psanctuary among them (2020-Present)
 - **Freelance Audio Engineer** - CSW Productions (2008-Present)
 
 ### Previous Experience
@@ -115,12 +115,14 @@ LLM-powered ritual intelligence system providing:
 
 ## 🏡 Homes on GitHub
 
-Thirteen homes, A to Z, each kept for the people it serves. Where a home came with a site of its own, that site is theirs, and a door on GitHub was opened beside it. Elsewhere, a place on GitHub was set up as a gift. The names, order and words follow [the profile README](https://github.com/drasticstatic).
+Sixteen homes, A to Z. Where a home came with a site of its own, that site is theirs, and a door on GitHub was opened beside it. Elsewhere, a place on GitHub was set up as a gift. Three of the sixteen are only doors set aside: nothing is in them yet, and they are theirs to open or to refuse. The words of the thirteen open ones follow [the profile README](https://github.com/drasticstatic).
 
 | Home | In a line | How it came to be on GitHub | Their own site | AstroLog |
 |---|---|---|---|---|
+| [Courtney Rose](https://github.com/Courtney-McClure) | A door on GitHub has been set aside under this name. Nothing is there yet. | The door is Courtney's to open or to refuse. | — | — |
 | [Entheo Community](https://entheocommunity.github.io/) | A nationwide fellowship of individuals for whom entheogens and nature immersion are part of a spiritual way of life. | Its own home is entheo.community. A door on GitHub was opened beside it, set up by a member. | [entheo.community](https://www.entheo.community/) | [AstroLog](https://entheocommunity.github.io/changelog-astro-public/changelog/) |
 | [The Entheos Project](https://theentheosproject.github.io/) | A friend's project: “Keep the walls. Build the doors.” | Christopher is helping a friend set up this project's home on GitHub. Nothing here speaks for The Entheos Project. | [theentheosproject.com](https://theentheosproject.com) | [AstroLog](https://theentheosproject.github.io/changelog-astro-public/changelog/) |
+| [Eric Osborne](https://github.com/Eric-Osborne) | A door on GitHub has been set aside under this name. Nothing is there yet. | The door is Eric's to open or to refuse. | — | — |
 | [Find Your Feathers](https://findyourfeathers.github.io/) | A place being kept for Heather. A foundation, and nothing more yet. | Set up as a gift. Heather decides what stays. | — | — |
 | [The Holy Earth Foundation](https://theholyearthfoundation.github.io/) | “I am one Self, united with my Creator”: Plants & Miracles, bridging A Course in Miracles with plant medicine traditions. | Its own site is iamoneself.com. A door on GitHub was opened beside it. | [iamoneself.com](https://www.iamoneself.com) | [AstroLog](https://theholyearthfoundation.github.io/changelog-astro-public/changelog/) |
 | [Market Athlete](https://marketathlete.github.io/) | The house of Erkan, who publishes as Market Athlete: a futures trader who streams live, a trading coach, and someone who trains. *Trading carries risk of loss.* | A house on GitHub, set up as a gift. Erkan decides what stays. | — | [AstroLog](https://marketathlete.github.io/changelog-astro-public/changelog/) |
@@ -131,6 +133,7 @@ Thirteen homes, A to Z, each kept for the people it serves. Where a home came wi
 | [Rhebekah Star](https://rhebekahstar.github.io/) | A place being kept for Rhebe. A ride is on its way. | Set up as a gift. Rhebe decides what stays. | — | [AstroLog](https://rhebekahstar.github.io/changelog-astro-public/changelog/) |
 | [Taylor'd Wraps](https://taylordwraps.github.io/) | The shop in one line, a check-in for the crew, the reading room and procedures, and a van to paint for fun. | The shop's own site is taylordwraps.com. A door on GitHub was opened beside it. | [taylordwraps.com](https://taylordwraps.com) | [AstroLog](https://taylordwraps.github.io/changelog-astro-public/changelog/) |
 | [TMade Alex](https://tmadealex.github.io/) | Futures trader, streamer and host of TMade. *Trading carries risk of loss.* | Alex's own site is alexandersaladrigas.com. A home on GitHub was set up beside it as a gift, and Alex decides what stays. | [alexandersaladrigas.com](https://www.alexandersaladrigas.com/) | [AstroLog](https://tmadealex.github.io/changelog-astro-public/changelog/) |
+| [Vector Core Holdings](https://github.com/vectorcoreholdings) | A door on GitHub has been set aside under this name. Nothing is there yet. | The door is the company's to open or to refuse. | — | — |
 | [Wilson's Lawn Maintenance](https://wilsonslawnmaintenance.github.io/) | How to reach the business, a check-in for the crew, and what your lawn needs this month. | A front door on GitHub, set up as a gift. The owner decides what is said. | — | [AstroLog](https://wilsonslawnmaintenance.github.io/changelog-astro-public/changelog/) |
 
 The same list, with the builds, is on the [portfolio page](https://drasticstatic.github.io/resume/pages/portfolio.html).

@@ -43,3 +43,28 @@ change the day here. **All rights stay with each home**, as with the marks above
 
 Psanctuary Church does publish a share card (`social-card.jpg`, last changed 2026-10-13), but its front page has changed
 since, so the still is shown. The other five publish none.
+
+# Where each home's motion banner comes from
+
+The banners in "The homes in motion" on the homepage. Each is the first banner of the home's own GitHub profile page (the
+version for dark pages where there are two), copied unchanged on **2026-12-23** from the home's public `.github`
+repository. They hold CSS animation and no scripts. A copy does not follow its original: when a home changes its banner,
+copy it again and change the commit here. **All rights stay with each home**, as with the marks and pictures above.
+
+| Home | File here | Copied from (repository · path) | Commit | Copied |
+| --- | --- | --- | --- | --- |
+| Entheo Community | `banners/entheo-community.svg` | `EntheoCommunity/.github` · `profile/assets/banner-dark.svg` | `99cc451` | 2026-12-23 |
+| The Entheos Project | `banners/the-entheos-project.svg` | `theentheosproject/.github` · `profile/assets/banner-dark.svg` | `9ea7c4b` | 2026-12-23 |
+| Find Your Feathers | `banners/find-your-feathers.svg` | `FindYourFeathers/.github` · `profile/assets/banner.svg` | `9bd4ae3` | 2026-12-23 |
+| The Holy Earth Foundation | `banners/the-holy-earth-foundation.svg` | `theholyearthfoundation/.github` · `profile/assets/banner-dark.svg` | `3e0cb7c` | 2026-12-23 |
+| Market Athlete | `banners/market-athlete.svg` | `MarketAthlete/.github` · `profile/assets/banner.svg` | `2dc4bae` | 2026-12-23 |
+| ORG | `banners/org.svg` | `Octagon-Religious-Research-Group-ORG/.github` · `profile/assets/banner-night.svg` | `41a9c6f` | 2026-12-23 |
+| PIR® | `banners/pir.svg` | `psychedelicsinrecovery/.github` · `profile/assets/banner-dark.svg` | `f5d2bd8` | 2026-12-23 |
+| Psanctuary | `banners/psanctuary.svg` | `psanctuary/.github` · `profile/assets/banner-spore.svg` | `61b26ca` | 2026-12-23 |
+| Psanctuary Church | `banners/psanctuary-church.svg` | `psanctuarychurch/.github` · `profile/assets/banner-spore.svg` | `63558b1` | 2026-12-23 |
+| Rhebekah Star | `banners/rhebekah-star.svg` | `RhebekahStar/.github` · `profile/assets/banner.svg` | `da39e1a` | 2026-12-23 |
+| Taylor'd Wraps | `banners/taylord-wraps.svg` | `taylordwraps/.github` · `profile/assets/banner-dark.svg` | `2975d0f` | 2026-12-23 |
+| TMade Alex | `banners/tmade-alex.svg` | `TMadeAlex/.github` · `profile/assets/banner.svg` | `65b392e` | 2026-12-23 |
+| Wilson's Lawn Maintenance | `banners/wilsons-lawn.svg` | `WILSONSLAWNMAINTENANCE/.github` · `profile/assets/banner.svg` | `5bca210` | 2026-12-23 |
+
+Courtney Rose, Eric Osborne and Vector Core Holdings have no picture, mark or banner here: nothing is in their homes yet.
