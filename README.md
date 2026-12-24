@@ -104,8 +104,8 @@ LLM-powered ritual intelligence system providing:
 - **Freelance Audio Engineer** - CSW Productions (2008-Present)
 
 ### Previous Experience
-- **CNC Machinist & CAM Programmer** - TAIT Towers (2016-2022)
-- **Lead Lathe Programmer** - Billet Industries (2006-2016)
+- **CNC Machinist & CAM Programmer** - TAIT Towers (2019-2022)
+- **Lead Lathe Programmer** - Billet Industries (2006-2019)
 
 ### Technical Expertise
 - **Blockchain**: Aleo Leo, Solidity, MPC systems, DAO governance
