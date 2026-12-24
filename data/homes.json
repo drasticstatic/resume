@@ -7,9 +7,9 @@
       "status": "being set up",
       "door": null,
       "ownSite": null,
-      "banner": null,
-      "mark": null,
-      "caption": "Being set up; not open yet. Courtney has not agreed to anything.",
+      "banner": "assets/homes/banners/courtney-rose.svg",
+      "mark": "assets/homes/courtney-rose-placeholder.svg",
+      "caption": "An open ring of twelve plum strokes. Being set up by a friend; not open yet. Courtney has not agreed to anything.",
       "did": "Being set up by Christopher as a friend, before Courtney was asked; not open yet. Courtney has not agreed to anything, and it is Courtney's to change, take over or close."
     },
     {
@@ -40,9 +40,9 @@
       "status": "being set up",
       "door": null,
       "ownSite": null,
-      "banner": null,
-      "mark": null,
-      "caption": "Being set up; not open yet. Eric has not agreed to anything.",
+      "banner": "assets/homes/banners/eric-osborne.svg",
+      "mark": "assets/homes/eric-osborne-placeholder.svg",
+      "caption": "An open book drawn in lines, twelve on each page. Being set up by a friend; not open yet. Eric has not agreed to anything.",
       "did": "Being set up by Christopher as a friend, before Eric was asked; not open yet. Eric has not agreed to anything, and it is Eric's to change, take over or close."
     },
     {
@@ -142,7 +142,8 @@
       "banner": "assets/homes/banners/taylord-wraps.svg",
       "mark": "assets/homes/taylord-wraps.svg",
       "caption": "The shop's name on a dark ground, with a sheen passing across it like a squeegee over vinyl.",
-      "did": "Christopher opened a door on GitHub beside the shop's own site."
+      "did": "Christopher opened a door on GitHub beside the shop's own site.",
+      "waiting": "A new banner waits for its merge in taylordwraps/.github, under the same file name; copy it again then."
     },
     {
       "name": "TMade Alex",
@@ -162,8 +163,8 @@
       "door": null,
       "ownSite": null,
       "banner": null,
-      "mark": null,
-      "caption": "Being set up; not open yet.",
+      "mark": "assets/homes/vector-core-holdings-placeholder.svg",
+      "caption": "Being set up; not open yet. Its banner waits for the company.",
       "did": "Being set up; not open yet. It is the company's to open or to refuse."
     },
     {

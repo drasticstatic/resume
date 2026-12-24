@@ -51,7 +51,7 @@
         current = slides.indexOf(slide);
         count.textContent = `${current + 1} of ${slides.length}`;
         github.href = `https://github.com/${slide.dataset.org}`;
-        github.setAttribute('aria-label', slide.dataset.banner
+        github.setAttribute('aria-label', slide.dataset.open
             ? `${slide.dataset.name}: see it on GitHub (opens in a new tab)`
             : `${slide.dataset.name}: see it on GitHub, nothing public yet (opens in a new tab)`);
         marks.forEach((m, i) => (i === current ? m.setAttribute('aria-current', 'true') : m.removeAttribute('aria-current')));

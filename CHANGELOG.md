@@ -16,7 +16,7 @@ file.
   button on About. Escape, the spark, or "Back to the plain site" leaves it. It never starts by itself, lasts for the
   browser session only, cannot flash (its light has a ceiling), and is a still figure under reduced motion.
 - **The homes in motion** shows all sixteen homes, written from one file, `data/homes.json`, by `scripts/build-homes.mjs`.
-  The three being set up show a closed door until they have a banner and a mark.
+  Courtney Rose's and Eric Osborne's show the draft banners made for them; Vector Core Holdings shows a closed door.
 - **For your agent**: a page, a plain-text `dossier.txt`, `llms.txt`, and structured data (JSON-LD) on the homepage and About.
 - Jones Manufacturing closes in March 2026. Billet Industries names the department-lead years of 5S, Six Sigma and lean
   manufacturing. The Ordained Minister entry names Psanctuary, ORG and Entheo Community.

@@ -22,7 +22,7 @@ homes.forEach((h) => [h.banner, h.mark].filter(Boolean).forEach((f) => existsSyn
 const door = (cls) => `<svg class="${cls}" viewBox="0 0 120 63" aria-hidden="true" focusable="false"><path class="next-ground" d="M8 55.5H112"/><path class="next-frame" d="M46 55.5V11h28v44.5"/><g class="kept-leaf"><path d="M47 55V12h26v43z"/><circle cx="68.5" cy="35" r="1.3"/></g></svg>`;
 const doorMark = '<svg class="reel-mark-door" viewBox="42 7 36 52" width="28" height="28" aria-hidden="true" focusable="false"><path class="next-frame" d="M46 55.5V11h28v44.5"/><g class="kept-leaf"><path d="M47 55V12h26v43z"/><circle cx="68.5" cy="35" r="1.3"/></g></svg>';
 
-const slides = homes.map((h) => `                    <li class="reel-slide"${h.banner ? ` data-banner="./${h.banner}"` : ''} data-org="${h.org}" data-name="${esc(h.name)}">
+const slides = homes.map((h) => `                    <li class="reel-slide"${h.banner ? ` data-banner="./${h.banner}"` : ''}${h.status === 'open' ? ' data-open="true"' : ''} data-org="${h.org}" data-name="${esc(h.name)}">
                         <div class="reel-stage">${h.banner ? `<noscript><img src="./${h.banner}" loading="lazy" alt=""></noscript>` : door('reel-door')}</div>
                         <p class="reel-caption"><strong>${esc(h.name)}</strong> ${esc(h.caption)}</p>
                     </li>`).join('\n');
@@ -60,5 +60,6 @@ between('dossier.txt', 'THE SIXTEEN HOMES ON GITHUB\n---------------------------
 between('llms.txt', '## The sixteen homes on GitHub\n\n', '\n\n## How to reach him\n', links);
 
 homes.filter((h) => !h.banner || !h.mark).forEach((h) => console.log(`gap: ${h.name}: ${[!h.banner && 'banner', !h.mark && 'mark'].filter(Boolean).join(' and ')} still to come`));
+homes.filter((h) => h.waiting).forEach((h) => console.log(`waiting: ${h.name}: ${h.waiting}`));
 problems.forEach((p) => console.error('problem: ' + p));
 process.exit(problems.length ? 1 : 0);

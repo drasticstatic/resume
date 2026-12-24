@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="t d">
+<title id="t">Courtney Rose</title>
+<desc id="d">An open ring of twelve plum strokes, short beside an opening at the right and long at the back. With reduced motion, the finished picture shows at once.</desc>
+<style>
+text{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif}
+/* Motion only for readers who have not asked for less. Outside this block everything is in its finished state. */
+@media (prefers-reduced-motion: no-preference) {
+.h1{stroke-dasharray:60;animation:h1 2.4s linear both}.h2{stroke-dasharray:60;animation:h2 2.4s linear both}.h3{stroke-dasharray:60;animation:h3 2.4s linear both}.h4{stroke-dasharray:60;animation:h4 2.4s linear both}.h5{stroke-dasharray:60;animation:h5 2.4s linear both}.h6{stroke-dasharray:60;animation:h6 2.4s linear both}.h7{stroke-dasharray:60;animation:h7 2.4s linear both}.h8{stroke-dasharray:60;animation:h8 2.4s linear both}.h9{stroke-dasharray:60;animation:h9 2.4s linear both}.h10{stroke-dasharray:60;animation:h10 2.4s linear both}.h11{stroke-dasharray:60;animation:h11 2.4s linear both}.h12{stroke-dasharray:60;animation:h12 2.4s linear both} .glow{animation:glow 9s steps(54) infinite}
+}
+@keyframes h1{0%,0.0%{stroke-dashoffset:60}24.0%,to{stroke-dashoffset:0}}@keyframes h2{0%,6.5%{stroke-dashoffset:60}30.5%,to{stroke-dashoffset:0}}@keyframes h3{0%,13.0%{stroke-dashoffset:60}37.0%,to{stroke-dashoffset:0}}@keyframes h4{0%,19.5%{stroke-dashoffset:60}43.5%,to{stroke-dashoffset:0}}@keyframes h5{0%,26.0%{stroke-dashoffset:60}50.0%,to{stroke-dashoffset:0}}@keyframes h6{0%,32.5%{stroke-dashoffset:60}56.5%,to{stroke-dashoffset:0}}@keyframes h7{0%,39.0%{stroke-dashoffset:60}63.0%,to{stroke-dashoffset:0}}@keyframes h8{0%,45.5%{stroke-dashoffset:60}69.5%,to{stroke-dashoffset:0}}@keyframes h9{0%,52.0%{stroke-dashoffset:60}76.0%,to{stroke-dashoffset:0}}@keyframes h10{0%,58.5%{stroke-dashoffset:60}82.5%,to{stroke-dashoffset:0}}@keyframes h11{0%,65.0%{stroke-dashoffset:60}89.0%,to{stroke-dashoffset:0}}@keyframes h12{0%,71.5%{stroke-dashoffset:60}95.5%,to{stroke-dashoffset:0}}@keyframes glow{0%,to{opacity:.10}50%{opacity:.34}}
+</style>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#330a2c"/><stop offset="1" stop-color="#12030f"/></linearGradient>
+<radialGradient id="k"><stop offset="0" stop-color="#ee9fe0"/><stop offset="1" stop-color="#ee9fe0" stop-opacity="0"/></radialGradient></defs>
+<rect width="1200" height="260" fill="url(#g)"/>
+<circle class="glow" cx="1084" cy="130" r="84" fill="url(#k)" opacity=".16"/>
+<g fill="none" stroke-width="9" stroke-linecap="round"><path class="h1" d="M1035.56 168.25L1052.63 193.80" stroke="#ee9fe0"/><path class="h2" d="M1018.97 175.12L1026.74 214.15" stroke="#ee9fe0"/><path class="h3" d="M1001.03 175.12L991.67 222.13" stroke="#ee9fe0"/><path class="h4" d="M984.44 168.25L954.13 213.62" stroke="#ee9fe0"/><path class="h5" d="M971.75 155.56L922.48 188.48" stroke="#ee9fe0"/><path class="h6" d="M964.88 138.97L904.38 151.01" stroke="#ee9fe0"/><path class="h7" d="M964.88 121.03L904.38 108.99" stroke="#ee9fe0"/><path class="h8" d="M971.75 104.44L922.48 71.52" stroke="#ee9fe0"/><path class="h9" d="M984.44 91.75L954.13 46.38" stroke="#ee9fe0"/><path class="h10" d="M1001.03 84.88L991.67 37.87" stroke="#ee9fe0"/><path class="h11" d="M1018.97 84.88L1026.74 45.85" stroke="#ee9fe0"/><path class="h12" d="M1035.56 91.75L1052.63 66.20" stroke="#ee9fe0"/></g>
+<text x="64" y="84" font-size="16" fill="#ee9fe0">On GitHub</text>
+<text x="62" y="138" font-size="46" font-weight="700" fill="#fcedf9">Courtney Rose</text>
+<text x="64" y="186" font-size="20" fill="#f8d2f1">A home set up by a friend.</text><text x="64" y="213" font-size="20" fill="#f8d2f1">The place to go is myarchitectera.com</text>
+</svg>
