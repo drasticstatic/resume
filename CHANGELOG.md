@@ -9,6 +9,16 @@ file.
 
 ## 2026-12-23
 
+- Homepage: **The homes in motion**. The thirteen open homes' own banners, one at a time: each is loaded when it is reached,
+  plays while it is in view and pauses when it is not, with "Play it again" and "Pause". With reduced motion asked for,
+  they hold still. Where each file came from is in `assets/homes/PROVENANCE.md`.
+- The timelines on the homepage and the About page are rebuilt in one stylesheet, `css/timeline.css`. On a phone the
+  cards used to run off the side and the words sat on top of each other. Cards now open by keyboard and without JavaScript.
+- More in them, from what this site already says: certifications, first builds, essays, and how many homes were listed when.
+  The About page gains "The years, side by side", and entries for the AI software factory and Homes on GitHub.
+- Sixteen homes, on the homepage, the portfolio and the README. Courtney Rose, Eric Osborne and Vector Core Holdings are
+  doors set aside on GitHub: nothing is in them yet, and they are theirs to open or to refuse.
+- The Ordained Minister card on the homepage is no longer tied to one community.
 - Homepage: every one of the thirteen homes now has a full picture. Psanctuary Church's was an October share card; it is
   now a still of the front page as it is today. The Entheos Project, Find Your Feathers, Rhebekah Star, Taylor'd Wraps
   and Wilson's Lawn Maintenance showed only a small mark; each now shows its front page. Where each still came from, and

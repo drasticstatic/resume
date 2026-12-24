@@ -28,6 +28,8 @@
     <link href="css/navigation.css" rel="stylesheet">
     <link href="css/effects.css" rel="stylesheet">
     <link href="css/hero-fixes.css" rel="stylesheet">
+    <link href="css/timeline.css" rel="stylesheet">
+    <link href="css/reel.css" rel="stylesheet">
 </head>
 
 <body>
@@ -155,7 +157,7 @@
                 </div>
                 <div class="achievement-item">
                     <h4>⛪ Ordained Minister</h4>
-                    <p>Spiritual guidance within Psanctuary community</p>
+                    <p>Spiritual guidance, contemplative practice and integration support in recovery and healing communities</p>
                 </div>
                 <div class="achievement-item">
                     <h4>🌐 Web3 Developer</h4>
@@ -260,7 +262,7 @@
             </div>
         </section>
 
-        <!-- STEWARDSHIP: added 2026-10-22; the thirteen homes since 2026-12-23, names and order as in the profile README.
+        <!-- STEWARDSHIP: added 2026-10-22; the sixteen homes since 2026-12-23. The words of the thirteen open ones follow the profile README.
              Pictures: a home's own og:image share card where it is current, else a still of its live front page
              (assets/homes/PROVENANCE.md). They move by CSS alone, and hold still under prefers-reduced-motion. -->
 
@@ -274,10 +276,112 @@
             </div>
 
             <p class="stewardship-intro full-width-text">
-                Thirteen homes, A to Z, each kept for the people it serves. Where a home came with a site of its own, that site is theirs, and a door on GitHub was opened beside it. Elsewhere, a place on GitHub was set up as a gift. Each home speaks for itself; the hope here is only to help people find one another. One policy initiative stands at the end of the row.
+                Sixteen homes, A to Z. Where a home came with a site of its own, that site is theirs, and a door on GitHub was opened beside it. Elsewhere, a place on GitHub was set up as a gift. Three of the sixteen are only doors set aside: nothing is in them yet, and they are theirs to open or to refuse. Each home speaks for itself; the hope here is only to help people find one another. One policy initiative stands at the end of the row.
             </p>
 
+            <!-- The homes' own motion banners (2026-12-23). js/reel.js plays only the one in view; where each file
+                 came from is in assets/homes/PROVENANCE.md. The three doors set aside have no banner. -->
+            <div class="reel" id="homes-in-motion" role="group" aria-labelledby="reel-title">
+                <div class="reel-head">
+                    <h3 class="reel-title" id="reel-title">The homes in motion</h3>
+                    <p class="reel-note">Each open home has a banner of its own on GitHub. Swipe, or pick a mark.</p>
+                </div>
+                <ul class="reel-strip" tabindex="0" role="list" aria-label="Banners, one at a time">
+                    <li class="reel-slide" data-banner="./assets/homes/banners/entheo-community.svg" data-org="EntheoCommunity" data-name="Entheo Community">
+                        <div class="reel-stage"><noscript><img src="./assets/homes/banners/entheo-community.svg" loading="lazy" alt=""></noscript></div>
+                        <p class="reel-caption"><strong>Entheo Community</strong> The community's own mark, twelve green petals around a six-pointed star, comes together from puzzle pieces beside its name.</p>
+                    </li>
+                    <li class="reel-slide" data-banner="./assets/homes/banners/the-entheos-project.svg" data-org="theentheosproject" data-name="The Entheos Project">
+                        <div class="reel-stage"><noscript><img src="./assets/homes/banners/the-entheos-project.svg" loading="lazy" alt=""></noscript></div>
+                        <p class="reel-caption"><strong>The Entheos Project</strong> A twelve-pointed figure of gold lines turns once and comes to rest beside the words Keep the walls. Build the doors.</p>
+                    </li>
+                    <li class="reel-slide" data-banner="./assets/homes/banners/find-your-feathers.svg" data-org="FindYourFeathers" data-name="Find Your Feathers">
+                        <div class="reel-stage"><noscript><img src="./assets/homes/banners/find-your-feathers.svg" loading="lazy" alt=""></noscript></div>
+                        <p class="reel-caption"><strong>Find Your Feathers</strong> A beam of light enters a prism and leaves as twelve feathers, each its own colour.</p>
+                    </li>
+                    <li class="reel-slide" data-banner="./assets/homes/banners/the-holy-earth-foundation.svg" data-org="theholyearthfoundation" data-name="The Holy Earth Foundation">
+                        <div class="reel-stage"><noscript><img src="./assets/homes/banners/the-holy-earth-foundation.svg" loading="lazy" alt=""></noscript></div>
+                        <p class="reel-caption"><strong>The Holy Earth Foundation</strong> A golden heart in a forest before dawn, framed by a vine of sky blue and gold that grows around the edge.</p>
+                    </li>
+                    <li class="reel-slide" data-banner="./assets/homes/banners/market-athlete.svg" data-org="MarketAthlete" data-name="Market Athlete">
+                        <div class="reel-stage"><noscript><img src="./assets/homes/banners/market-athlete.svg" loading="lazy" alt=""></noscript></div>
+                        <p class="reel-caption"><strong>Market Athlete</strong> The floor plan of a house is drawn in chalk, its doors swing open, and three fires are lit in turn.</p>
+                    </li>
+                    <li class="reel-slide" data-banner="./assets/homes/banners/org.svg" data-org="Octagon-Religious-Research-Group-ORG" data-name="ORG">
+                        <div class="reel-stage"><noscript><img src="./assets/homes/banners/org.svg" loading="lazy" alt=""></noscript></div>
+                        <p class="reel-caption"><strong>ORG</strong> ORG's octagon at night, and the words Where science and spirituality meet.</p>
+                    </li>
+                    <li class="reel-slide" data-banner="./assets/homes/banners/pir.svg" data-org="psychedelicsinrecovery" data-name="PIR®">
+                        <div class="reel-stage"><noscript><img src="./assets/homes/banners/pir.svg" loading="lazy" alt=""></noscript></div>
+                        <p class="reel-caption"><strong>PIR®</strong> A night sky breathes toward daybreak while constellations draw themselves in: the PIR eye, the Three Legacies and a circle of twelve.</p>
+                    </li>
+                    <li class="reel-slide" data-banner="./assets/homes/banners/psanctuary.svg" data-org="psanctuary" data-name="Psanctuary">
+                        <div class="reel-stage"><noscript><img src="./assets/homes/banners/psanctuary.svg" loading="lazy" alt=""></noscript></div>
+                        <p class="reel-caption"><strong>Psanctuary</strong> A spore print in many colours turns slowly in a grove, and lights travel the threads of mycelium beneath it.</p>
+                    </li>
+                    <li class="reel-slide" data-banner="./assets/homes/banners/psanctuary-church.svg" data-org="psanctuarychurch" data-name="Psanctuary Church">
+                        <div class="reel-stage"><noscript><img src="./assets/homes/banners/psanctuary-church.svg" loading="lazy" alt=""></noscript></div>
+                        <p class="reel-caption"><strong>Psanctuary Church</strong> A violet spore print with a gold ring, seen as a rose window in a pointed arch, with two candles beside it.</p>
+                    </li>
+                    <li class="reel-slide" data-banner="./assets/homes/banners/rhebekah-star.svg" data-org="RhebekahStar" data-name="Rhebekah Star">
+                        <div class="reel-stage"><noscript><img src="./assets/homes/banners/rhebekah-star.svg" loading="lazy" alt=""></noscript></div>
+                        <p class="reel-caption"><strong>Rhebekah Star</strong> A road at night: twelve lamps come on one by one, and stars come out above where the road ends.</p>
+                    </li>
+                    <li class="reel-slide" data-banner="./assets/homes/banners/taylord-wraps.svg" data-org="taylordwraps" data-name="Taylor'd Wraps">
+                        <div class="reel-stage"><noscript><img src="./assets/homes/banners/taylord-wraps.svg" loading="lazy" alt=""></noscript></div>
+                        <p class="reel-caption"><strong>Taylor'd Wraps</strong> The shop's name on a dark ground, with a sheen passing across it like a squeegee over vinyl.</p>
+                    </li>
+                    <li class="reel-slide" data-banner="./assets/homes/banners/tmade-alex.svg" data-org="TMadeAlex" data-name="TMade Alex">
+                        <div class="reel-stage"><noscript><img src="./assets/homes/banners/tmade-alex.svg" loading="lazy" alt=""></noscript></div>
+                        <p class="reel-caption"><strong>TMade Alex</strong> A photographer's contact sheet: twelve frames are exposed one by one, a few drawn candles in each.</p>
+                    </li>
+                    <li class="reel-slide" data-banner="./assets/homes/banners/wilsons-lawn.svg" data-org="WILSONSLAWNMAINTENANCE" data-name="Wilson's Lawn Maintenance">
+                        <div class="reel-stage"><noscript><img src="./assets/homes/banners/wilsons-lawn.svg" loading="lazy" alt=""></noscript></div>
+                        <p class="reel-caption"><strong>Wilson's Lawn Maintenance</strong> The sun comes up over a hedge, and a mower cuts the lawn in stripes, back and forth, then parks.</p>
+                    </li>
+                </ul>
+                <div class="reel-controls" hidden>
+                    <button type="button" class="reel-btn" data-reel="prev" aria-label="Previous banner"><i class="fas fa-chevron-left" aria-hidden="true"></i></button>
+                    <span class="reel-count" aria-live="polite">1 of 13</span>
+                    <button type="button" class="reel-btn" data-reel="next" aria-label="Next banner"><i class="fas fa-chevron-right" aria-hidden="true"></i></button>
+                    <button type="button" class="reel-btn reel-btn--motion" data-reel="again"><i class="fas fa-redo" aria-hidden="true"></i> Play it again</button>
+                    <button type="button" class="reel-btn reel-btn--motion" data-reel="pause"><i class="fas fa-pause" aria-hidden="true"></i> <span>Pause</span></button>
+                    <a class="reel-btn reel-github" href="https://github.com/EntheoCommunity" target="_blank" rel="noopener"><i class="fab fa-github" aria-hidden="true"></i> See it on GitHub</a>
+                    <span class="reel-still">Held still, as your device asks.</span>
+                </div>
+                <ul class="reel-marks" role="list" hidden>
+                    <li><button type="button" class="reel-mark" data-to="0" aria-label="Show the banner of Entheo Community" title="Entheo Community"><img src="./assets/homes/entheo-community.png" width="28" height="28" loading="lazy" alt=""></button></li>
+                    <li><button type="button" class="reel-mark" data-to="1" aria-label="Show the banner of The Entheos Project" title="The Entheos Project"><img src="./assets/homes/the-entheos-project.svg" width="28" height="28" loading="lazy" alt=""></button></li>
+                    <li><button type="button" class="reel-mark" data-to="2" aria-label="Show the banner of Find Your Feathers" title="Find Your Feathers"><img src="./assets/homes/find-your-feathers-on-dark.svg" width="28" height="28" loading="lazy" alt=""></button></li>
+                    <li><button type="button" class="reel-mark" data-to="3" aria-label="Show the banner of The Holy Earth Foundation" title="The Holy Earth Foundation"><img src="./assets/homes/the-holy-earth-foundation.png" width="28" height="28" loading="lazy" alt=""></button></li>
+                    <li><button type="button" class="reel-mark" data-to="4" aria-label="Show the banner of Market Athlete" title="Market Athlete"><img src="./assets/homes/market-athlete.svg" width="28" height="28" loading="lazy" alt=""></button></li>
+                    <li><button type="button" class="reel-mark" data-to="5" aria-label="Show the banner of ORG" title="ORG"><img src="./assets/homes/org.png" width="28" height="28" loading="lazy" alt=""></button></li>
+                    <li><button type="button" class="reel-mark" data-to="6" aria-label="Show the banner of PIR®" title="PIR®"><img src="./assets/homes/pir-white.png" width="28" height="28" loading="lazy" alt=""></button></li>
+                    <li><button type="button" class="reel-mark" data-to="7" aria-label="Show the banner of Psanctuary" title="Psanctuary"><img src="./assets/homes/psanctuary-on-dark.svg" width="28" height="28" loading="lazy" alt=""></button></li>
+                    <li><button type="button" class="reel-mark" data-to="8" aria-label="Show the banner of Psanctuary Church" title="Psanctuary Church"><img src="./assets/homes/psanctuary-church-on-dark.svg" width="28" height="28" loading="lazy" alt=""></button></li>
+                    <li><button type="button" class="reel-mark" data-to="9" aria-label="Show the banner of Rhebekah Star" title="Rhebekah Star"><img src="./assets/homes/rhebekahstar-night.svg" width="28" height="28" loading="lazy" alt=""></button></li>
+                    <li><button type="button" class="reel-mark" data-to="10" aria-label="Show the banner of Taylor'd Wraps" title="Taylor'd Wraps"><img src="./assets/homes/taylord-wraps.svg" width="28" height="28" loading="lazy" alt=""></button></li>
+                    <li><button type="button" class="reel-mark" data-to="11" aria-label="Show the banner of TMade Alex" title="TMade Alex"><img src="./assets/homes/tmade-alex-on-dark.svg" width="28" height="28" loading="lazy" alt=""></button></li>
+                    <li><button type="button" class="reel-mark" data-to="12" aria-label="Show the banner of Wilson's Lawn Maintenance" title="Wilson's Lawn Maintenance"><img src="./assets/homes/wilsons-lawn.svg" width="28" height="28" loading="lazy" alt=""></button></li>
+                </ul>
+            </div>
+
             <ul class="steward-grid" role="list">
+                <li class="steward-card steward-card--kept">
+                    <div class="steward-thumb steward-thumb--next" aria-hidden="true">
+                        <svg viewBox="0 0 120 63" focusable="false"><path class="next-ground" d="M8 55.5H112"/><path class="next-frame" d="M46 55.5V11h28v44.5"/><g class="kept-leaf"><path d="M47 55V12h26v43z"/><circle cx="68.5" cy="35" r="1.3"/></g></svg>
+                    </div>
+                    <div class="steward-body">
+                        <span class="tag steward-kind">Door set aside</span>
+                        <h3 class="steward-name">Courtney Rose</h3>
+                        <p class="steward-desc">A door on GitHub has been set aside under this name. Nothing is there yet.</p>
+                        <p class="steward-door">The door is Courtney's to open or to refuse.</p>
+                        <div class="steward-links">
+                            <a class="steward-link steward-link--github" href="https://github.com/Courtney-McClure" target="_blank" rel="noopener" aria-label="Courtney Rose on GitHub, empty for now (opens in a new tab)"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
+                        </div>
+                    </div>
+                </li>
+
                 <li class="steward-card">
                     <div class="steward-thumb steward-thumb--share"><img src="https://entheocommunity.github.io/social-card.jpg" width="1200" height="630" loading="lazy" decoding="async" alt="Entheo Community share card: twelve green petals around a six-pointed star inside a red ring, on pale mint."></div>
                     <div class="steward-body">
@@ -306,6 +410,21 @@
                             <a class="steward-link steward-link--portal" href="https://theentheosproject.github.io/" target="_blank" rel="noopener" aria-label="The Entheos Project, front door on GitHub Pages (opens in a new tab)"><i class="fas fa-door-open" aria-hidden="true"></i> GitHub door</a>
                             <a class="steward-link steward-link--github" href="https://github.com/theentheosproject" target="_blank" rel="noopener" aria-label="The Entheos Project on GitHub (opens in a new tab)"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
                             <a class="steward-link steward-link--log" href="https://theentheosproject.github.io/changelog-astro-public/changelog/" target="_blank" rel="noopener" aria-label="The Entheos Project AstroLog changelog (opens in a new tab)"><i class="fas fa-scroll" aria-hidden="true"></i> AstroLog</a>
+                        </div>
+                    </div>
+                </li>
+
+                <li class="steward-card steward-card--kept">
+                    <div class="steward-thumb steward-thumb--next" aria-hidden="true">
+                        <svg viewBox="0 0 120 63" focusable="false"><path class="next-ground" d="M8 55.5H112"/><path class="next-frame" d="M46 55.5V11h28v44.5"/><g class="kept-leaf"><path d="M47 55V12h26v43z"/><circle cx="68.5" cy="35" r="1.3"/></g></svg>
+                    </div>
+                    <div class="steward-body">
+                        <span class="tag steward-kind">Door set aside</span>
+                        <h3 class="steward-name">Eric Osborne</h3>
+                        <p class="steward-desc">A door on GitHub has been set aside under this name. Nothing is there yet.</p>
+                        <p class="steward-door">The door is Eric's to open or to refuse.</p>
+                        <div class="steward-links">
+                            <a class="steward-link steward-link--github" href="https://github.com/Eric-Osborne" target="_blank" rel="noopener" aria-label="Eric Osborne on GitHub, empty for now (opens in a new tab)"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
                         </div>
                     </div>
                 </li>
@@ -466,6 +585,21 @@
                     </div>
                 </li>
 
+                <li class="steward-card steward-card--kept">
+                    <div class="steward-thumb steward-thumb--next" aria-hidden="true">
+                        <svg viewBox="0 0 120 63" focusable="false"><path class="next-ground" d="M8 55.5H112"/><path class="next-frame" d="M46 55.5V11h28v44.5"/><g class="kept-leaf"><path d="M47 55V12h26v43z"/><circle cx="68.5" cy="35" r="1.3"/></g></svg>
+                    </div>
+                    <div class="steward-body">
+                        <span class="tag steward-kind">Door set aside</span>
+                        <h3 class="steward-name">Vector Core Holdings</h3>
+                        <p class="steward-desc">A door on GitHub has been set aside under this name. Nothing is there yet.</p>
+                        <p class="steward-door">The door is the company's to open or to refuse.</p>
+                        <div class="steward-links">
+                            <a class="steward-link steward-link--github" href="https://github.com/vectorcoreholdings" target="_blank" rel="noopener" aria-label="Vector Core Holdings on GitHub, empty for now (opens in a new tab)"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
+                        </div>
+                    </div>
+                </li>
+
                 <li class="steward-card">
                     <div class="steward-thumb steward-thumb--still"><picture><source srcset="./assets/homes/wilsons-lawn-front.webp" type="image/webp"><img src="./assets/homes/wilsons-lawn-front.jpg" width="960" height="739" loading="lazy" decoding="async" alt="The front door of Wilson's Lawn Maintenance on GitHub: a striped green lawn with trees and a sun, and the words Keeping it green in Glen Rock and York County."></picture></div>
                     <div class="steward-body">
@@ -526,131 +660,204 @@
 
             <h2 class="experience-title">Experience<span class="subtitle-glow neon-text">⚡</span><span class="subtitle-glow cosmic-text">From Microns to Merkle Trees</span></h2>
 
-            <div class="experience-timeline">
-                <div class="timeline-line"></div>
-                <div class="timeline-item">
-                    <div class="timeline-marker"></div>
-                    <div class="timeline-content experience-card expandable-card">
-                        <div class="card-header" onclick="toggleCard(this)">
-                            <h3 class="card-title">
-                                <i class="fas fa-cogs"></i> Precision Manufacturing
-                            </h3>
-                            <p class="card-years">18+ Years</p>
-                            <i class="fas fa-chevron-down expand-icon"></i>
+            <ol class="tl" role="list" aria-label="Experience">
+                <li class="tl-item" id="x-machining">
+                    <div class="tl-when">
+                        <p class="tl-years">18+ Years</p>
+                        <p class="tl-aside">Since 2006</p>
+                    </div>
+                    <span class="tl-node" aria-hidden="true"></span>
+                    <details class="tl-card">
+                        <summary>
+                            <span class="tl-head">
+                                <span class="tl-title" role="heading" aria-level="3"><i class="fas fa-cogs" aria-hidden="true"></i> Precision Manufacturing</span>
+                                <span class="tl-sub">Billet Industries, TAIT Towers, Jones Manufacturing</span>
+                            </span>
+                            <i class="fas fa-chevron-down tl-chevron" aria-hidden="true"></i>
+                        </summary>
+                        <div class="tl-body">
+                            <ul class="tl-list">
+                                <li>CNC Lathe Programming: Mazatrol, G-code, Mastercam, FeatureCAM</li>
+                                <li>Precision Tolerances: ±0.0001" aerospace &amp; defense standards</li>
+                                <li>Multi-axis machining, mill-turn operations, live tooling</li>
+                                <li>AS9100/ITAR certified environments</li>
+                            </ul>
+                            <p class="tl-label">Certifications</p>
+                            <dl class="tl-dates">
+                                <div><dt>2011–2015</dt><dd>Journeyman Machinist, Manufacturer's Association of South Central PA apprenticeship program</dd></div>
+                                <div><dt>2014–2015</dt><dd>Mastercam certification, associate level, for lathe &amp; mill</dd></div>
+                                <div><dt>2019</dt><dd>Mazak certification, Mazatrol Smooth G for turning and turning with milling</dd></div>
+                            </dl>
+                            <p class="tl-links"><a class="tl-link" href="pages/about.html#j-billet"><i class="fas fa-arrow-right" aria-hidden="true"></i> The three shops, year by year</a></p>
                         </div>
-                        <div class="card-content">
-                            <ul class="card-list">
-                                <li class="card-list-item">CNC Lathe Programming: Mazatrol, G-code, Mastercam, FeatureCAM</li>
-                                <li class="card-list-item">Precision Tolerances: ±0.0001" aerospace & defense standards</li>
-                                <li class="card-list-item">Multi-axis machining, mill-turn operations, live tooling</li>
-                                <li class="card-list-item">AS9100/ITAR certified environments</li>
+                    </details>
+                </li>
+
+                <li class="tl-item" id="x-audio">
+                    <div class="tl-when">
+                        <p class="tl-years">20+ Years</p>
+                        <p class="tl-aside">CSW Productions since 2008</p>
+                    </div>
+                    <span class="tl-node" aria-hidden="true"></span>
+                    <details class="tl-card">
+                        <summary>
+                            <span class="tl-head">
+                                <span class="tl-title" role="heading" aria-level="3"><i class="fas fa-music" aria-hidden="true"></i> Audio Engineering</span>
+                                <span class="tl-sub">CSW Productions, York, PA</span>
+                            </span>
+                            <i class="fas fa-chevron-down tl-chevron" aria-hidden="true"></i>
+                        </summary>
+                        <div class="tl-body">
+                            <ul class="tl-list">
+                                <li>FOH Engineering &amp; Live Sound Mixing</li>
+                                <li>System Design &amp; Installation</li>
+                                <li>Multi-track Recording &amp; Production</li>
+                                <li>Festivals, concerts, churches, theater, orchestral</li>
+                            </ul>
+                            <p class="tl-links"><a class="tl-link" href="pages/about.html#j-audio"><i class="fas fa-arrow-right" aria-hidden="true"></i> More on the About page</a></p>
+                        </div>
+                    </details>
+                </li>
+
+                <li class="tl-item" id="x-blockchain">
+                    <div class="tl-when">
+                        <p class="tl-years">2024–Present</p>
+                    </div>
+                    <span class="tl-node" aria-hidden="true"></span>
+                    <details class="tl-card">
+                        <summary>
+                            <span class="tl-head">
+                                <span class="tl-title" role="heading" aria-level="3"><i class="fas fa-cubes" aria-hidden="true"></i> Blockchain Development</span>
+                                <span class="tl-sub">Smart contracts, zero-knowledge, governance</span>
+                            </span>
+                            <i class="fas fa-chevron-down tl-chevron" aria-hidden="true"></i>
+                        </summary>
+                        <div class="tl-body">
+                            <ul class="tl-list">
+                                <li>Solidity Smart Contracts &amp; Hardhat Development</li>
+                                <li>Aleo Leo: Zero-Knowledge Circuits &amp; Privacy Systems</li>
+                                <li>DAO Governance &amp; Soulbound Token Architecture</li>
+                                <li>Multi-chain deployment: Ethereum, Mantle, Cronos</li>
+                            </ul>
+                            <p class="tl-label">First builds</p>
+                            <dl class="tl-dates">
+                                <div><dt>2024</dt><dd>Ethereal Offering, co-founded</dd></div>
+                                <div><dt>2024</dt><dd>Anonymous ZK + MPC Voting Platform</dd></div>
+                                <div><dt>2024</dt><dd>DEX Arbitrage Scanner &amp; Treasury Agent</dd></div>
+                            </dl>
+                            <p class="tl-links"><a class="tl-link" href="pages/portfolio.html"><i class="fas fa-arrow-right" aria-hidden="true"></i> The full build log</a></p>
+                        </div>
+                    </details>
+                </li>
+
+                <li class="tl-item" id="x-ai">
+                    <div class="tl-when">
+                        <p class="tl-years">2024–Present</p>
+                    </div>
+                    <span class="tl-node" aria-hidden="true"></span>
+                    <details class="tl-card">
+                        <summary>
+                            <span class="tl-head">
+                                <span class="tl-title" role="heading" aria-level="3"><i class="fas fa-brain" aria-hidden="true"></i> AI &amp; LLM Integration</span>
+                                <span class="tl-sub">Oracle of Fruit, agents, everyday workflows</span>
+                            </span>
+                            <i class="fas fa-chevron-down tl-chevron" aria-hidden="true"></i>
+                        </summary>
+                        <div class="tl-body">
+                            <ul class="tl-list">
+                                <li>LLM-powered Ritual Intelligence (Oracle of Fruit)</li>
+                                <li>Mycelial Agent Architecture &amp; Pattern Recognition</li>
+                                <li>AI-assisted Development Workflows</li>
+                                <li>Prompt Engineering &amp; Context Optimization</li>
+                            </ul>
+                            <p class="tl-label">Along the way</p>
+                            <dl class="tl-dates">
+                                <div><dt>2024</dt><dd>Mycelium Agent, the Oracle of Fruit, first built</dd></div>
+                                <div><dt>Nov 2024</dt><dd>“The Oracle of Fruit”, the story of it, on the blog</dd></div>
+                            </dl>
+                            <p class="tl-links"><a class="tl-link" href="pages/blog.html"><i class="fas fa-arrow-right" aria-hidden="true"></i> Read the blog</a></p>
+                        </div>
+                    </details>
+                </li>
+
+                <li class="tl-item" id="x-factory">
+                    <div class="tl-when">
+                        <p class="tl-years">2025–Present</p>
+                    </div>
+                    <span class="tl-node" aria-hidden="true"></span>
+                    <details class="tl-card">
+                        <summary>
+                            <span class="tl-head">
+                                <span class="tl-title" role="heading" aria-level="3"><i class="fas fa-industry" aria-hidden="true"></i> AI Software Factory &amp; SDLC Design</span>
+                                <span class="tl-sub">Many agents, one rulebook, careful releases</span>
+                            </span>
+                            <i class="fas fa-chevron-down tl-chevron" aria-hidden="true"></i>
+                        </summary>
+                        <div class="tl-body">
+                            <ul class="tl-list">
+                                <li>Multi-agent software factory: Claude Code, Codex and Cosmos working from one shared AGENTS.md rulebook across GitHub organizations</li>
+                                <li>CI/CD lanes in GitHub Actions: rehearsal sites, one-click promotes, deploy keys, and secret scanning on every commit</li>
+                                <li>Supply-chain care: Dependabot updates tested against a baseline and merged one at a time with a live-site check after each</li>
+                                <li>Cross-system context: code maps, written handoffs between AI sessions, proposals rendered to PDF for the people they affect</li>
+                                <li>UX feedback loops: WCAG and axe audits at zero failures, five-language welcomes, frame-time budgets for motion</li>
+                                <li>Gentle web3 onboarding: a practice wallet and practice gift that teach signing and giving with nothing real at stake</li>
                             </ul>
                         </div>
+                    </details>
+                </li>
+
+                <li class="tl-item" id="x-sacred">
+                    <div class="tl-when">
+                        <p class="tl-years">Ongoing</p>
+                        <p class="tl-aside">Ordained ministry since 2020</p>
                     </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-marker"></div>
-                    <div class="timeline-content experience-card expandable-card">
-                        <div class="card-header" onclick="toggleCard(this)">
-                            <h3 class="card-title">
-                                <i class="fas fa-music"></i> Audio Engineering
-                            </h3>
-                            <p class="card-years">20+ Years</p>
-                            <i class="fas fa-chevron-down expand-icon"></i>
-                        </div>
-                        <div class="card-content">
-                            <ul class="card-list">
-                                <li class="card-list-item">FOH Engineering & Live Sound Mixing</li>
-                                <li class="card-list-item">System Design & Installation</li>
-                                <li class="card-list-item">Multi-track Recording & Production</li>
-                                <li class="card-list-item">Festivals, concerts, churches, theater, orchestral</li>
+                    <span class="tl-node" aria-hidden="true"></span>
+                    <details class="tl-card">
+                        <summary>
+                            <span class="tl-head">
+                                <span class="tl-title" role="heading" aria-level="3"><i class="fas fa-pray" aria-hidden="true"></i> Sacred Technology</span>
+                                <span class="tl-sub">Ministry, contemplative practice, community healing</span>
+                            </span>
+                            <i class="fas fa-chevron-down tl-chevron" aria-hidden="true"></i>
+                        </summary>
+                        <div class="tl-body">
+                            <ul class="tl-list">
+                                <li>Ordained Minister: Spiritual guidance &amp; integration support</li>
+                                <li>Contemplative Practice: Bridging ancient wisdom with modern tech</li>
+                                <li>Community Healing: Recovery-informed approaches</li>
+                                <li>Mycelial Thinking: Decentralized, interconnected systems</li>
                             </ul>
+                            <p class="tl-links"><a class="tl-link" href="pages/about.html#j-ministry"><i class="fas fa-arrow-right" aria-hidden="true"></i> The ministry, on the About page</a></p>
                         </div>
+                    </details>
+                </li>
+
+                <li class="tl-item" id="x-homes">
+                    <div class="tl-when">
+                        <p class="tl-years">2026–Present</p>
                     </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-marker"></div>
-                    <div class="timeline-content experience-card expandable-card">
-                        <div class="card-header" onclick="toggleCard(this)">
-                            <h3 class="card-title">
-                                <i class="fas fa-cubes"></i> Blockchain Development
-                            </h3>
-                            <p class="card-years">2024-Present</p>
-                            <i class="fas fa-chevron-down expand-icon"></i>
+                    <span class="tl-node" aria-hidden="true"></span>
+                    <details class="tl-card">
+                        <summary>
+                            <span class="tl-head">
+                                <span class="tl-title" role="heading" aria-level="3"><i class="fas fa-door-open" aria-hidden="true"></i> Homes on GitHub</span>
+                                <span class="tl-sub">Doors opened beside communities' own sites, and places set up as gifts</span>
+                            </span>
+                            <i class="fas fa-chevron-down tl-chevron" aria-hidden="true"></i>
+                        </summary>
+                        <div class="tl-body">
+                            <p>Each home speaks for itself and belongs to the people it serves.</p>
+                            <p class="tl-label">As this site recorded it</p>
+                            <dl class="tl-dates">
+                                <div><dt>22 Oct 2026</dt><dd>Five organizations first listed on this page</dd></div>
+                                <div><dt>5 Dec 2026</dt><dd>Eleven, with their public sites</dd></div>
+                                <div><dt>23 Dec 2026</dt><dd>Sixteen: thirteen open, and three doors set aside with nothing in them yet</dd></div>
+                            </dl>
+                            <p class="tl-links"><a class="tl-link" href="#stewardship"><i class="fas fa-arrow-right" aria-hidden="true"></i> See the sixteen</a></p>
                         </div>
-                        <div class="card-content">
-                            <ul class="card-list">
-                                <li class="card-list-item">Solidity Smart Contracts & Hardhat Development</li>
-                                <li class="card-list-item">Aleo Leo: Zero-Knowledge Circuits & Privacy Systems</li>
-                                <li class="card-list-item">DAO Governance & Soulbound Token Architecture</li>
-                                <li class="card-list-item">Multi-chain deployment: Ethereum, Mantle, Cronos</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-marker"></div>
-                    <div class="timeline-content experience-card expandable-card">
-                        <div class="card-header" onclick="toggleCard(this)">
-                            <h3 class="card-title">
-                                <i class="fas fa-brain"></i> AI & LLM Integration
-                            </h3>
-                            <p class="card-years">2024-Present</p>
-                            <i class="fas fa-chevron-down expand-icon"></i>
-                        </div>
-                        <div class="card-content">
-                            <ul class="card-list">
-                                <li class="card-list-item">LLM-powered Ritual Intelligence (Oracle of Fruit)</li>
-                                <li class="card-list-item">Mycelial Agent Architecture & Pattern Recognition</li>
-                                <li class="card-list-item">AI-assisted Development Workflows</li>
-                                <li class="card-list-item">Prompt Engineering & Context Optimization</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-marker"></div>
-                    <div class="timeline-content experience-card expandable-card">
-                        <div class="card-header" onclick="toggleCard(this)">
-                            <h3 class="card-title">
-                                <i class="fas fa-industry"></i> AI Software Factory & SDLC Design
-                            </h3>
-                            <p class="card-years">2025-Present</p>
-                            <i class="fas fa-chevron-down expand-icon"></i>
-                        </div>
-                        <div class="card-content">
-                            <ul class="card-list">
-                                <li class="card-list-item">Multi-agent software factory: Claude Code, Codex and Cosmos working from one shared AGENTS.md rulebook across five GitHub organizations</li>
-                                <li class="card-list-item">CI/CD lanes in GitHub Actions: rehearsal sites, one-click promotes, deploy keys, and secret scanning on every commit</li>
-                                <li class="card-list-item">Supply-chain care: Dependabot updates tested against a baseline and merged one at a time with a live-site check after each</li>
-                                <li class="card-list-item">Cross-system context: code maps, written handoffs between AI sessions, proposals rendered to PDF for the people they affect</li>
-                                <li class="card-list-item">UX feedback loops: WCAG and axe audits at zero failures, five-language welcomes, frame-time budgets for motion</li>
-                                <li class="card-list-item">Gentle web3 onboarding: a practice wallet and practice gift that teach signing and giving with nothing real at stake</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-marker"></div>
-                    <div class="timeline-content experience-card expandable-card">
-                        <div class="card-header" onclick="toggleCard(this)">
-                            <h3 class="card-title">
-                                <i class="fas fa-pray"></i> Sacred Technology
-                            </h3>
-                            <p class="card-years">Ongoing</p>
-                            <i class="fas fa-chevron-down expand-icon"></i>
-                        </div>
-                        <div class="card-content">
-                            <ul class="card-list">
-                                <li class="card-list-item">Ordained Minister: Spiritual guidance & integration support</li>
-                                <li class="card-list-item">Contemplative Practice: Bridging ancient wisdom with modern tech</li>
-                                <li class="card-list-item">Community Healing: Recovery-informed approaches</li>
-                                <li class="card-list-item">Mycelial Thinking: Decentralized, interconnected systems</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-            </div>
+                    </details>
+                </li>
+            </ol>
         </section>
 
         <!-- SKILLS -->
@@ -938,6 +1145,8 @@
     <script src="js/hero-svg.js"></script>
     <script src="js/wallet-connect.js"></script>
     <script src="js/network-3d.js"></script>
+    <script src="js/timeline.js"></script>
+    <script src="js/reel.js"></script>
 
     <script>
         // Initialize Lucide icons
