@@ -9,6 +9,18 @@ file.
 
 ## 2026-12-24
 
+- About, **Where the name comes from**: deeper, in Christopher's own words, centred, with the large spark over it. The spark
+  reaches for the pointer, a finger or the arrow keys, jumps on a click, Enter or Space, calms when it is left alone and
+  then stops. Under it, **How the desk sees him**, written by Alfred and marked as such.
+- **Power-user mode**: the whole site over a slowly breathing sound figure. The way in is the spark in the header, or the
+  button on About. Escape, the spark, or "Back to the plain site" leaves it. It never starts by itself, lasts for the
+  browser session only, cannot flash (its light has a ceiling), and is a still figure under reduced motion.
+- **The homes in motion** shows all sixteen homes, written from one file, `data/homes.json`, by `scripts/build-homes.mjs`.
+  The three being set up show a closed door until they have a banner and a mark.
+- **For your agent**: a page, a plain-text `dossier.txt`, `llms.txt`, and structured data (JSON-LD) on the homepage and About.
+- Jones Manufacturing closes in March 2026. Billet Industries names the department-lead years of 5S, Six Sigma and lean
+  manufacturing. The Ordained Minister entry names Psanctuary, ORG and Entheo Community.
+- Vector Core Holdings now reads "being set up; not open yet", as the other two do.
 - **The spark.** One small ball of static electricity on every page, an original drawing. It rests in the header by the
   name; when a heading comes into reading distance it runs there along a thread down the margin and settles with a small
   discharge. After a link to another page it sets out from that page's place in the menu. Under reduced motion it is
