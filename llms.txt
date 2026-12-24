@@ -1,0 +1,38 @@
+# Christopher Stephen Wilson (drasticstatic)
+
+> The résumé and portfolio of a CNC lathe programmer and machinist, full-stack and blockchain developer, freelance audio engineer and ordained minister in York, Pennsylvania. Public facts only.
+
+Start with the dossier: it holds the work history, the homes and the ways to reach him in one plain-text file. If a file and a page disagree, the page is right. Each home below speaks for itself; nothing here speaks for it.
+
+## The résumé
+
+- [Dossier](https://drasticstatic.github.io/resume/dossier.txt): everything in plain text, one file
+- [For your agent](https://drasticstatic.github.io/resume/pages/for-your-agent.html): what an agent may read here, and what is asked of it
+- [About](https://drasticstatic.github.io/resume/pages/about.html): the professional journey year by year, and where the name comes from
+- [Portfolio](https://drasticstatic.github.io/resume/pages/portfolio.html): projects and web builds
+- [Homes as data](https://drasticstatic.github.io/resume/data/homes.json): the sixteen homes as JSON
+
+## The sixteen homes on GitHub
+
+- [Courtney Rose](https://github.com/Courtney-McClure): Being set up by Christopher as a friend, before Courtney was asked; not open yet. Courtney has not agreed to anything, and it is Courtney's to change, take over or close.
+- [Entheo Community](https://entheocommunity.github.io/): A door on GitHub beside the community's own site; set up by a member.
+- [The Entheos Project](https://theentheosproject.github.io/): Christopher is helping a friend set up this project's home on GitHub. Nothing here speaks for The Entheos Project.
+- [Eric Osborne](https://github.com/Eric-Osborne): Being set up by Christopher as a friend, before Eric was asked; not open yet. Eric has not agreed to anything, and it is Eric's to change, take over or close.
+- [Find Your Feathers](https://findyourfeathers.github.io/): A place kept for Heather, set up on GitHub as a gift. Heather decides what stays.
+- [The Holy Earth Foundation](https://theholyearthfoundation.github.io/): Christopher opened a door on GitHub beside the foundation's own site.
+- [Market Athlete](https://marketathlete.github.io/): A house on GitHub for Erkan, who publishes as Market Athlete; set up as a gift. Erkan decides what stays. Trading carries risk of loss.
+- [ORG](https://octagon-religious-research-group-org.github.io/): Christopher opened a door on GitHub beside ORG's own site.
+- [PIR®](https://psychedelicsinrecovery.github.io/): A door on GitHub, opened beside PIR's own site.
+- [Psanctuary](https://psanctuary.github.io/): The playful one of the church's two doors on GitHub, opened beside the church's own site.
+- [Psanctuary Church](https://psanctuarychurch.github.io/): A door on GitHub, opened beside the church's own site.
+- [Rhebekah Star](https://rhebekahstar.github.io/): A place kept for Rhebe, set up on GitHub as a gift. Rhebe decides what stays.
+- [Taylor'd Wraps](https://taylordwraps.github.io/): Christopher opened a door on GitHub beside the shop's own site.
+- [TMade Alex](https://tmadealex.github.io/): A home on GitHub, set up as a gift beside Alex's own site. Alex decides what stays. Trading carries risk of loss.
+- [Vector Core Holdings](https://github.com/vectorcoreholdings): Being set up; not open yet. It is the company's to open or to refuse.
+- [Wilson's Lawn Maintenance](https://wilsonslawnmaintenance.github.io/): A front door on GitHub, set up as a gift. The owner decides what is said.
+
+## How to reach him
+
+- [Book a time](https://calendly.com/drasticstatic)
+- [Claude profile](https://claude.ai/u/drasticstatic): the pages he has made public
+- [GitHub](https://github.com/drasticstatic)

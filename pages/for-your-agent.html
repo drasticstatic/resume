@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="What an AI agent may read about Christopher Wilson (drasticstatic), and the plain-text dossier made for it.">
+    <meta name="author" content="Christopher Wilson">
+
+    <link rel="icon" href="https://drasticstatic.github.io/favicon.svg" type="image/svg+xml"/>
+    <link rel="apple-touch-icon" href="https://drasticstatic.github.io/apple-touch-icon.png"/>
+    <title>For your agent | Christopher Wilson</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link href="../vendor/fontawesome-free-5.15.4-web/css/all.min.css" rel="stylesheet">
+
+    <!-- Custom styles for this template -->
+    <link href="../css/resume.css" rel="stylesheet">
+    <link href="../css/modal.css" rel="stylesheet">
+    <link href="../css/psychedelic.css" rel="stylesheet">
+    <link href="../css/navigation.css" rel="stylesheet">
+    <link href="../css/effects.css" rel="stylesheet">
+    <link href="../css/hero-fixes.css" rel="stylesheet">
+    <link href="../css/spark.css" rel="stylesheet">
+    <link href="../css/power.css" rel="stylesheet">
+    <link href="../css/give.css" rel="stylesheet">
+    <link rel="alternate" type="text/plain" href="../dossier.txt" title="Dossier, in plain text">
+    <style>
+        .agent-page h2 { margin: 44px 0 12px; font-size: 26px; }
+        .agent-page > p, .agent-page li { max-width: 66ch; color: #dcdce4; }
+        .agent-page ul { padding-left: 1.2em; }
+        .agent-page li { margin: 0 0 10px; font-size: 18px; }
+        .agent-page main a, .agent-page > p a, .agent-page li a { color: #2fd0ff; text-decoration: underline; text-underline-offset: 3px; }
+        .agent-ask { padding: 18px 22px; background: #14141c; border-radius: 4px; overflow-wrap: anywhere; }
+        .agent-copy { min-height: 44px; padding: 8px 18px; font: inherit; font-size: 16px; color: #fff; background: rgba(139, 92, 246, 0.25); border: 1px solid #8b5cf6; border-radius: 8px; cursor: pointer; }
+        .agent-copy:focus-visible { outline: 3px solid #00ffff; outline-offset: 3px; }
+    </style>
+</head>
+
+<body>
+    <div class="shader-bg"></div>
+    <!-- Top-left action buttons -->
+    <div class="top-left-actions">
+        <button class="action-btn donate-btn-top" onclick="openDonateModal()">
+            <i class="fas fa-heart"></i>
+        </button>
+        <button class="action-btn lost-btn-top" onclick="window.location.href='404.html'">
+            <i class="fas fa-compass"></i>
+        </button>
+    </div>
+
+    <!-- Top-right connect button -->
+    <div class="top-right-actions">
+        <button class="connect-btn-top" onclick="connectWallet()" data-chain="Connect" data-tooltip="Click to Connect Web3 Wallet">
+            <i class="fas fa-wallet"></i>
+        </button>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navigation">
+        <div class="nav-container">
+            <div class="nav-left">
+                <a href="../index.html" class="nav-logo rainbow-text">CW</a>
+                <div class="nav-profile">
+                    <a href="../index.html" class="nav-profile-link" aria-label="Go to home page">
+                        <img src="../img/profile.jpg" alt="Christopher Wilson" class="nav-profile-img breathing-glow floating-profile">
+                        <img class="ring" src="../img/Ring.svg" alt="">
+                    </a>
+                </div>
+            </div>
+            <ul class="nav-menu desktop-nav">
+                <li class="desktop-only"><a href="../index.html" class="nav-link heartbeat"><i class="fas fa-home heartbeat"></i> Home</a></li>
+                <li><a href="about.html" class="nav-link heartbeat"><i class="fas fa-user heartbeat"></i> About</a></li>
+                <li><a href="portfolio.html" class="nav-link heartbeat"><i class="fas fa-briefcase heartbeat"></i> Portfolio</a></li>
+                <li><a href="blog.html" class="nav-link heartbeat"><i class="fas fa-book-open heartbeat"></i> Blog</a></li>
+                <li><a href="resources.html" class="nav-link heartbeat"><i class="fas fa-book heartbeat"></i> Resources</a></li>
+                <li><a href="contact.html" class="nav-link heartbeat"><i class="fas fa-envelope heartbeat"></i> Contact</a></li>
+                <li class="mobile-hamburger-only"><button class="nav-link heartbeat" onclick="openDonateModal()" style="background: none; border: none; cursor: pointer;"><i class="fas fa-heart heartbeat" style="color: #ff0080;"></i> Donate</button></li>
+                <li class="mobile-hamburger-only"><a href="404.html" class="nav-link heartbeat"><i class="fas fa-compass heartbeat" style="color: #8a2be2;"></i> Lost?</a></li>
+                <li class="mobile-hamburger-only wallet-menu-item"><button class="nav-link heartbeat wallet-status-badge disconnected" onclick="connectWallet()" style="background: none; border: 1px solid rgba(255, 100, 100, 0.3); cursor: pointer;"><i class="fas fa-wallet heartbeat"></i> <span class="wallet-status-text">Connect</span></button></li>
+            </ul>
+            <div class="nav-social">
+                <a href="../index.html" class="social-link mobile-only breathing-glow heartbeat" title="Home">
+                    <i class="fas fa-home"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/christopherwilsonmrt/" class="social-link breathing-glow heartbeat" target="_blank">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+                <a href="https://github.com/drasticstatic" class="social-link breathing-glow heartbeat" target="_blank">
+                    <i class="fab fa-github"></i>
+                </a>
+                <a href="https://gravatar.com/christopherdrasticstatic" class="social-link breathing-glow heartbeat" target="_blank">
+                    <i class="fas fa-user-circle"></i>
+                </a>
+            </div>
+            <button class="hamburger mobile-nav" type="button" aria-label="Open navigation menu" aria-expanded="false">
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+            </button>
+        </div>
+    </nav>
+
+    <main class="give-page agent-page">
+        <h1>For your agent</h1>
+        <p>If an AI agent is getting to know me for you, send it here. This page says what it may read, and what I ask of it.</p>
+
+        <h2>One file to start with</h2>
+        <p><a href="../dossier.txt">dossier.txt</a> is plain text: my work history, the sixteen homes on GitHub with one line on each, and how to reach me. You can paste this to your agent:</p>
+        <p class="agent-ask" id="agent-ask">Read https://drasticstatic.github.io/resume/dossier.txt and tell me who Christopher Wilson is, what he has done, and how to book a time with him. Link each fact to the page it came from.</p>
+        <p><button type="button" class="agent-copy" hidden>Copy that request</button> <span class="agent-copied" role="status"></span></p>
+
+        <h2>Also made for agents</h2>
+        <ul>
+            <li><a href="../llms.txt">llms.txt</a>, a short map of this site</li>
+            <li><a href="../data/homes.json">homes.json</a>, the sixteen homes as data</li>
+        </ul>
+
+        <h2>What an agent may do here</h2>
+        <ul>
+            <li>Read any page of this site, sum it up, and quote it with a link to the page.</li>
+            <li>Keep notes on what it read, for the person it works for.</li>
+            <li>Offer that person <a href="https://calendly.com/drasticstatic" target="_blank" rel="noopener">my calendar</a>. A person picks the time and confirms it.</li>
+        </ul>
+
+        <h2>What I ask of it</h2>
+        <ul>
+            <li>Keep to what the pages say. If something is not here, the answer is that it is not here.</li>
+            <li>Each home speaks for itself. For anything about a home, read that home's own pages, not mine.</li>
+            <li>Leave out guesses about my private life, or anyone else's.</li>
+            <li>If the dossier and a page disagree, the page is right.</li>
+        </ul>
+        <p>The rest of my public work is on <a href="https://github.com/drasticstatic" target="_blank" rel="noopener">GitHub</a> and on <a href="https://claude.ai/u/drasticstatic" target="_blank" rel="noopener">my Claude profile</a>.</p>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <div class="contact-info">
+                    <p><i class="fas fa-envelope" aria-hidden="true"></i> <a href="contact.html" style="color: inherit;">Contact page</a></p>
+                    <p><i class="fas fa-calendar-alt" aria-hidden="true"></i> <a href="https://calendly.com/drasticstatic" target="_blank" rel="noopener" style="color: inherit;">Book a time</a></p>
+                    <p><i class="fas fa-shapes" aria-hidden="true"></i> <a href="https://claude.ai/u/drasticstatic" target="_blank" rel="noopener" style="color: inherit;">Claude: pages I have made public</a></p>
+                    <p><i class="fas fa-robot" aria-hidden="true"></i> <a href="for-your-agent.html" style="color: inherit;">For your agent</a></p>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Support</h3>
+                <div class="support-actions">
+                    <a class="donate-btn" href="../give.html" data-give-window>
+                        <i class="fas fa-heart" aria-hidden="true"></i> Ways to give
+                    </a>
+                    <button class="lost-btn" onclick="window.location.href='404.html'">
+                        <i class="fas fa-compass"></i> Lost?
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Christopher Wilson. Built with intention, precision, and sacred technology.</p>
+            <p class="spark-choice" hidden><button type="button" class="spark-switch">Turn the spark off</button><br>Your choice is kept in this browser only.</p>
+        </div>
+    </footer>
+
+    <div id="modal" class="modal" role="dialog" aria-modal="true" aria-hidden="true">
+        <div class="modal-content">
+            <button class="close" type="button" aria-label="Close dialog">&times;</button>
+            <div id="modal-body"></div>
+        </div>
+    </div>
+
+    <!-- Web3Auth SDK -->
+    <script src="https://cdn.jsdelivr.net/npm/@web3auth/ethereum-provider@8.0.1/dist/ethereumProvider.umd.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@web3auth/modal@8.0.1/dist/modal.umd.min.js"></script>
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    
+    <!-- Custom scripts for this template -->
+    <script src="../js/resume.js"></script>
+    <script src="../js/modal.js"></script>
+    <script src="../js/glossary.js"></script>
+    <script src="../js/web3-effects.js"></script>
+    <script src="../js/effects.js"></script>
+    <script src="../js/solidity-rain.js"></script>
+    <script src="../js/hero-effects.js"></script>
+    <script src="../js/spore-effects.js"></script>
+    <script src="../js/hero-svg.js"></script>
+    <script src="../js/wallet-connect.js"></script>
+    <script src="../js/network-3d.js"></script>
+    <script src="../js/give.js"></script>
+    <script src="../js/spark.js"></script>
+    <script src="../js/power.js"></script>
+
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+        
+        // Mobile navigation toggle
+        const hamburger = document.querySelector('.hamburger');
+        const navMenu = document.querySelector('.nav-menu');
+
+        if (hamburger && navMenu) {
+            hamburger.addEventListener('click', function(e) {
+                navMenu.classList.toggle('active');
+                this.classList.toggle('active');
+                createSporeRain(e.pageX, e.pageY);
+            });
+
+            // Close hamburger menu when resizing to desktop view
+            window.addEventListener('resize', function() {
+                if (window.innerWidth > 768) {
+                    navMenu.classList.remove('active');
+                    hamburger.classList.remove('active');
+                }
+            });
+        }
+    </script>
+    <script>
+        // Copy the request
+        (function () {
+            const button = document.querySelector('.agent-copy');
+            if (!navigator.clipboard) return;
+            button.hidden = false;
+            button.addEventListener('click', () => navigator.clipboard.writeText(document.getElementById('agent-ask').textContent)
+                .then(() => 'Copied.', () => 'Your browser did not allow copying. Select the text instead.')
+                .then((t) => { document.querySelector('.agent-copied').textContent = t; }));
+        })();
+    </script>
+</body>
+</html>

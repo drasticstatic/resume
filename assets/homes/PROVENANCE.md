@@ -67,4 +67,7 @@ copy it again and change the commit here. **All rights stay with each home**, as
 | TMade Alex | `banners/tmade-alex.svg` | `TMadeAlex/.github` · `profile/assets/banner.svg` | `65b392e` | 2026-12-23 |
 | Wilson's Lawn Maintenance | `banners/wilsons-lawn.svg` | `WILSONSLAWNMAINTENANCE/.github` · `profile/assets/banner.svg` | `5bca210` | 2026-12-23 |
 
-Courtney Rose, Eric Osborne and Vector Core Holdings have no picture, mark or banner here: nothing is in their homes yet.
+All sixteen homes are listed in [`data/homes.json`](../../data/homes.json), which the reel is written from. Courtney Rose,
+Eric Osborne and Vector Core Holdings have no picture, mark or banner here yet: their homes are being set up, and the reel
+shows a closed door in their place. When a banner comes, add its row here, its path to `data/homes.json`, and run
+`node scripts/build-homes.mjs`.
