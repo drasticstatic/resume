@@ -23,6 +23,8 @@
     <link href="../css/navigation.css" rel="stylesheet">
     <link href="../css/effects.css" rel="stylesheet">
     <link href="../css/hero-fixes.css" rel="stylesheet">
+    <link href="../css/spark.css" rel="stylesheet">
+    <link href="../css/give.css" rel="stylesheet">
 </head>
 
 <body>
@@ -117,6 +119,15 @@
                     <h3>Email</h3>
                     <p>For project inquiries, collaboration opportunities, or general questions</p>
                     <a href="mailto:drasticstatic@gmail.com" class="contact-link magnetize-btn" style="display: inline-block; padding: 12px 24px; background: linear-gradient(135deg, rgba(255, 0, 128, 0.3), rgba(0, 255, 255, 0.3)); border: 2px solid rgba(0, 255, 255, 0.5); border-radius: 12px; color: #00ffff; text-decoration: none; font-size: 1rem; transition: all 0.3s ease;">drasticstatic@gmail.com</a>
+                </div>
+
+                <div class="bento-item liquid-glass glow-effect">
+                    <div class="contact-icon">
+                        <i class="fas fa-calendar-alt"></i>
+                    </div>
+                    <h3>Book a time</h3>
+                    <p>Pick an open time on my calendar</p>
+                    <a href="https://calendly.com/drasticstatic" target="_blank" rel="noopener" class="contact-link magnetize-btn" style="display: inline-block; padding: 12px 24px; background: linear-gradient(135deg, rgba(255, 0, 128, 0.3), rgba(0, 255, 255, 0.3)); border: 2px solid rgba(0, 255, 255, 0.5); border-radius: 12px; color: #00ffff; text-decoration: none; font-size: 1rem; transition: all 0.3s ease;">Open my Calendly</a>
                 </div>
 
                 <div class="bento-item liquid-glass glow-effect">
@@ -252,6 +263,7 @@
                 <div class="contact-info">
                     <p><i class="fas fa-envelope"></i> <a href="mailto:drasticstatic@gmail.com" style="color: inherit; text-decoration: none;">drasticstatic@gmail.com</a></p>
                     <p><i class="fas fa-phone"></i> <a href="tel:+17175011481" style="color: inherit; text-decoration: none;">(717) 501-1481</a></p>
+                    <p><i class="fas fa-calendar-alt" aria-hidden="true"></i> <a href="https://calendly.com/drasticstatic" target="_blank" rel="noopener" style="color: inherit;">Book a time</a></p>
                     <p><i class="fas fa-map-marker-alt"></i> York, Pennsylvania, USA</p>
                 </div>
             </div>
@@ -259,9 +271,9 @@
             <div class="footer-section">
                 <h3>Support</h3>
                 <div class="support-actions">
-                    <button class="donate-btn" onclick="openDonateModal()">
-                        <i class="fas fa-heart"></i> Donate
-                    </button>
+                    <a class="donate-btn" href="../give.html" data-give-window>
+                        <i class="fas fa-heart" aria-hidden="true"></i> Ways to give
+                    </a>
                     <button class="lost-btn" onclick="window.location.href='404.html'">
                         <i class="fas fa-compass"></i> Lost?
                     </button>
@@ -280,6 +292,7 @@
         
         <div class="footer-bottom">
             <p>&copy; 2026 Christopher Wilson. Built with intention, precision, and sacred technology.</p>
+            <p class="spark-choice" hidden><button type="button" class="spark-switch">Turn the spark off</button><br>Your choice is kept in this browser only.</p>
         </div>
     </footer>
 
@@ -310,6 +323,8 @@
     <script src="../js/wallet-connect.js"></script>
     <script src="../js/network-3d.js"></script>
     <script src="../js/hero-svg.js"></script>
+    <script src="../js/give.js"></script>
+    <script src="../js/spark.js"></script>
     <script>
         if (typeof lucide !== 'undefined') {
             lucide.createIcons();

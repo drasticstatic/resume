@@ -1235,6 +1235,9 @@ function openContactModal() {
                     <a href="tel:+17175011481" class="conv-btn" style="padding: 15px 25px; background: linear-gradient(135deg, rgba(0, 255, 136, 0.2), rgba(139, 92, 246, 0.2)); border: 2px solid rgba(0, 255, 136, 0.5); border-radius: 12px; color: #00ff88; text-decoration: none; transition: all 0.3s ease; font-size: 1rem;">
                         <i class="fas fa-phone"></i> Call Me
                     </a>
+                    <a href="https://calendly.com/drasticstatic" target="_blank" rel="noopener" class="conv-btn" style="padding: 15px 25px; background: linear-gradient(135deg, rgba(255, 225, 77, 0.2), rgba(139, 92, 246, 0.2)); border: 2px solid rgba(255, 225, 77, 0.5); border-radius: 12px; color: #ffe14d; text-decoration: none; transition: all 0.3s ease; font-size: 1rem;">
+                        <i class="fas fa-calendar-alt"></i> Book a Time
+                    </a>
                     <a href="https://www.linkedin.com/in/christopherwilsonmrt/" target="_blank" class="conv-btn" style="padding: 15px 25px; background: linear-gradient(135deg, rgba(0, 119, 181, 0.3), rgba(139, 92, 246, 0.2)); border: 2px solid rgba(0, 119, 181, 0.5); border-radius: 12px; color: #0077b5; text-decoration: none; transition: all 0.3s ease; font-size: 1rem;">
                         <i class="fab fa-linkedin"></i> Connect on LinkedIn
                     </a>
