@@ -52,13 +52,20 @@ This portfolio represents the unique journey of Christopher Wilson - a CNC machi
 - **Portfolio** (`pages/portfolio.html`) - Detailed project showcases and technical skills
 - **Blog** (`pages/blog.html`) - Reflections on sacred technology and engineering
 - **Resources** (`pages/resources.html`) - Educational materials and learning paths
-- **Contact** (`pages/contact.html`) - Multiple contact methods and inquiry form
+- **Contact** (`pages/contact.html`) - Multiple contact methods, a way to book a time, and inquiry form
+- **Ways to give** (`give.html`) - The ways to give Christopher publishes, each linked to its own page. The footer opens the same list in a small window (`js/give.js`)
 
 ### Key Features
 - **Responsive Design**: Mobile-first approach with clean, professional aesthetics
 - **Modal System**: Interactive project details and content exploration
 - **Navigation**: Fixed navigation with smooth transitions between pages
+- **The spark** (`js/spark.js`, `css/spark.css`, `assets/spark.svg`): one small ball of static electricity, drawn for this site. It rests in the header by the name and runs down the page's margin to the heading being read. It holds still under reduced motion, and the footer turns it off. Where it comes from: [the About page](https://drasticstatic.github.io/resume/pages/about.html#the-name)
 - **Sacred Technology Focus**: Unique perspective on blockchain and spiritual innovation
+
+### What the site remembers in your browser
+- That you turned the spark off (`resume.spark.off`), until you turn it on again
+- That you disconnected your wallet (`resume.wallet.disconnectRequested`)
+- That you just followed a link to another page here (`resume.spark.left`), until that page opens; it is gone when the tab closes
 
 ## Technical Stack
 
@@ -104,8 +111,8 @@ LLM-powered ritual intelligence system providing:
 - **Freelance Audio Engineer** - CSW Productions (2008-Present)
 
 ### Previous Experience
-- **CNC Machinist & CAM Programmer** - TAIT Towers (2016-2022)
-- **Lead Lathe Programmer** - Billet Industries (2006-2016)
+- **CNC Machinist & CAM Programmer** - TAIT Towers (2019-2022)
+- **Lead Lathe Programmer** - Billet Industries (2006-2019)
 
 ### Technical Expertise
 - **Blockchain**: Aleo Leo, Solidity, MPC systems, DAO governance
@@ -115,14 +122,14 @@ LLM-powered ritual intelligence system providing:
 
 ## 🏡 Homes on GitHub
 
-Sixteen homes, A to Z. Where a home came with a site of its own, that site is theirs, and a door on GitHub was opened beside it. Elsewhere, a place on GitHub was set up as a gift. Three of the sixteen are only doors set aside: nothing is in them yet, and they are theirs to open or to refuse. The words of the thirteen open ones follow [the profile README](https://github.com/drasticstatic).
+Sixteen homes, A to Z. Where a home came with a site of its own, that site is theirs, and a door on GitHub was opened beside it. Elsewhere, a place on GitHub was set up as a gift. Two of the sixteen, for Courtney Rose and Eric Osborne, are being set up by a friend before they were asked, and are theirs to change, take over or close. One is only a door set aside: nothing is in it yet, and it is the company's to open or to refuse. The words of the thirteen open ones follow [the profile README](https://github.com/drasticstatic).
 
 | Home | In a line | How it came to be on GitHub | Their own site | AstroLog |
 |---|---|---|---|---|
-| [Courtney Rose](https://github.com/Courtney-McClure) | A door on GitHub has been set aside under this name. Nothing is there yet. | The door is Courtney's to open or to refuse. | — | — |
+| [Courtney Rose](https://github.com/Courtney-McClure) | A home on GitHub is being set up for Courtney by a friend, Christopher (drasticstatic on GitHub), before Courtney was asked. Nothing is public there yet. | It is Courtney's to change, take over or close. | — | — |
 | [Entheo Community](https://entheocommunity.github.io/) | A nationwide fellowship of individuals for whom entheogens and nature immersion are part of a spiritual way of life. | Its own home is entheo.community. A door on GitHub was opened beside it, set up by a member. | [entheo.community](https://www.entheo.community/) | [AstroLog](https://entheocommunity.github.io/changelog-astro-public/changelog/) |
 | [The Entheos Project](https://theentheosproject.github.io/) | A friend's project: “Keep the walls. Build the doors.” | Christopher is helping a friend set up this project's home on GitHub. Nothing here speaks for The Entheos Project. | [theentheosproject.com](https://theentheosproject.com) | [AstroLog](https://theentheosproject.github.io/changelog-astro-public/changelog/) |
-| [Eric Osborne](https://github.com/Eric-Osborne) | A door on GitHub has been set aside under this name. Nothing is there yet. | The door is Eric's to open or to refuse. | — | — |
+| [Eric Osborne](https://github.com/Eric-Osborne) | A home on GitHub is being set up for Eric by a friend, Christopher (drasticstatic on GitHub), before Eric was asked. Nothing is public there yet. | It is Eric's to change, take over or close. | — | — |
 | [Find Your Feathers](https://findyourfeathers.github.io/) | A place being kept for Heather. A foundation, and nothing more yet. | Set up as a gift. Heather decides what stays. | — | — |
 | [The Holy Earth Foundation](https://theholyearthfoundation.github.io/) | “I am one Self, united with my Creator”: Plants & Miracles, bridging A Course in Miracles with plant medicine traditions. | Its own site is iamoneself.com. A door on GitHub was opened beside it. | [iamoneself.com](https://www.iamoneself.com) | [AstroLog](https://theholyearthfoundation.github.io/changelog-astro-public/changelog/) |
 | [Market Athlete](https://marketathlete.github.io/) | The house of Erkan, who publishes as Market Athlete: a futures trader who streams live, a trading coach, and someone who trains. *Trading carries risk of loss.* | A house on GitHub, set up as a gift. Erkan decides what stays. | — | [AstroLog](https://marketathlete.github.io/changelog-astro-public/changelog/) |
@@ -188,9 +195,11 @@ Christopher is available for:
 | Platform | Link |
 |----------|------|
 | 📧 Email | [drasticstatic@gmail.com](mailto:drasticstatic@gmail.com) |
+| 📅 Book a time | [calendly.com/drasticstatic](https://calendly.com/drasticstatic) |
 | 💼 LinkedIn | [christopherwilsonmrt](https://www.linkedin.com/in/christopherwilsonmrt/) |
 | 🐙 GitHub | [drasticstatic](https://github.com/drasticstatic) |
 | 🌐 Gravatar | [christopherdrasticstatic](https://gravatar.com/christopherdrasticstatic) |
+| 🧩 Claude | [the pages he has made public](https://claude.ai/u/drasticstatic) |
 | 📍 Location | York, Pennsylvania, USA |
 
 ---

@@ -7,6 +7,25 @@ workspace/spec framework, and how the two parallel git worktrees (`dappu/resume`
 this Intent workspace clone) were reconciled back into one, see the summary at the bottom of this
 file.
 
+## 2026-12-24
+
+- **The spark.** One small ball of static electricity on every page, an original drawing. It rests in the header by the
+  name; when a heading comes into reading distance it runs there along a thread down the margin and settles with a small
+  discharge. After a link to another page it sets out from that page's place in the menu. Under reduced motion it is
+  drawn once and stays put. "Turn the spark off" in the footer is remembered in the browser.
+- About: **Where the name comes from**, in Christopher's own words, with how to say drasticstatic.
+- **Ways to give**: a page (`give.html`), and a small window with the same list from the footer of every page. Only ways
+  this site already published. The footer's "Donate" button is now "Ways to give"; the Donate button at the top left
+  still opens the wallet window.
+- **Book a time** (Calendly) on the contact page, in the "Start a Conversation" window, the footer and the README.
+- His **Claude profile**, with the pages he has made public, in the footer of every page, on the contact page, in the "Start a
+  Conversation" window and in the README.
+- The years: Billet Industries 2006 to 2019 and TAIT Towers 2019 to 2022, as in `Resume.pdf`. They read 2006 to 2016 and
+  2016 to 2022 on the About page (timeline and chart) and in the README.
+- Courtney Rose's and Eric Osborne's cards now say that a home is being set up for each by a friend, before they were
+  asked, and that it is theirs to change, take over or close.
+- The README lists what the site remembers in a browser.
+
 ## 2026-12-23
 
 - Homepage: **The homes in motion**. The thirteen open homes' own banners, one at a time: each is loaded when it is reached,

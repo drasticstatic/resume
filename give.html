@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="The ways to give that Christopher Wilson (drasticstatic) publishes, each linked to its own page.">
+    <meta name="author" content="Christopher Wilson">
+
+    <link rel="icon" href="https://drasticstatic.github.io/favicon.svg" type="image/svg+xml"/>
+    <link rel="apple-touch-icon" href="https://drasticstatic.github.io/apple-touch-icon.png"/>
+    <title>Ways to give | Christopher Wilson</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link href="vendor/fontawesome-free-5.15.4-web/css/all.min.css" rel="stylesheet">
+
+    <!-- Custom styles for this template -->
+    <link href="css/resume.css" rel="stylesheet">
+    <link href="css/modal.css" rel="stylesheet">
+    <link href="css/psychedelic.css" rel="stylesheet">
+    <link href="css/navigation.css" rel="stylesheet">
+    <link href="css/effects.css" rel="stylesheet">
+    <link href="css/hero-fixes.css" rel="stylesheet">
+    <link href="css/spark.css" rel="stylesheet">
+    <link href="css/give.css" rel="stylesheet">
+</head>
+
+<body>
+    <div class="shader-bg"></div>
+    <!-- Top-left action buttons -->
+    <div class="top-left-actions">
+        <button class="action-btn donate-btn-top" onclick="openDonateModal()">
+            <i class="fas fa-heart"></i>
+        </button>
+        <button class="action-btn lost-btn-top" onclick="window.location.href='pages/404.html'">
+            <i class="fas fa-compass"></i>
+        </button>
+    </div>
+
+    <!-- Top-right connect button -->
+    <div class="top-right-actions">
+        <button class="connect-btn-top" onclick="connectWallet()" data-chain="Connect" data-tooltip="Click to Connect Web3 Wallet">
+            <i class="fas fa-wallet"></i>
+        </button>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navigation">
+        <div class="nav-container">
+            <div class="nav-left">
+                <a href="index.html" class="nav-logo rainbow-text">CW</a>
+                <div class="nav-profile">
+                    <a href="index.html" class="nav-profile-link" aria-label="Go to home page">
+                        <img src="./img/profile.jpg" alt="Christopher Wilson" class="nav-profile-img breathing-glow floating-profile">
+                        <img class="ring" src="./img/Ring.svg" alt="">
+                    </a>
+                </div>
+            </div>
+            <ul class="nav-menu desktop-nav">
+                <li class="desktop-only"><a href="index.html" class="nav-link heartbeat"><i class="fas fa-home heartbeat"></i> Home</a></li>
+                <li><a href="pages/about.html" class="nav-link heartbeat"><i class="fas fa-user heartbeat"></i> About</a></li>
+                <li><a href="pages/portfolio.html" class="nav-link heartbeat"><i class="fas fa-briefcase heartbeat"></i> Portfolio</a></li>
+                <li><a href="pages/blog.html" class="nav-link heartbeat"><i class="fas fa-book-open heartbeat"></i> Blog</a></li>
+                <li><a href="pages/resources.html" class="nav-link heartbeat"><i class="fas fa-book heartbeat"></i> Resources</a></li>
+                <li><a href="pages/contact.html" class="nav-link heartbeat"><i class="fas fa-envelope heartbeat"></i> Contact</a></li>
+                <li class="mobile-hamburger-only"><button class="nav-link heartbeat" onclick="openDonateModal()" style="background: none; border: none; cursor: pointer;"><i class="fas fa-heart heartbeat" style="color: #ff0080;"></i> Donate</button></li>
+                <li class="mobile-hamburger-only"><a href="pages/404.html" class="nav-link heartbeat"><i class="fas fa-compass heartbeat" style="color: #8a2be2;"></i> Lost?</a></li>
+                <li class="mobile-hamburger-only wallet-menu-item"><button class="nav-link heartbeat wallet-status-badge disconnected" onclick="connectWallet()" style="background: none; border: 1px solid rgba(255, 100, 100, 0.3); cursor: pointer;"><i class="fas fa-wallet heartbeat"></i> <span class="wallet-status-text">Connect</span></button></li>
+            </ul>
+            <div class="nav-social">
+                <a href="index.html" class="social-link mobile-only breathing-glow heartbeat" title="Home">
+                    <i class="fas fa-home"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/christopherwilsonmrt/" class="social-link breathing-glow heartbeat" target="_blank">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+                <a href="https://github.com/drasticstatic" class="social-link breathing-glow heartbeat" target="_blank">
+                    <i class="fab fa-github"></i>
+                </a>
+                <a href="https://gravatar.com/christopherdrasticstatic" class="social-link breathing-glow heartbeat" target="_blank">
+                    <i class="fas fa-user-circle"></i>
+                </a>
+            </div>
+            <button class="hamburger mobile-nav" type="button" aria-label="Open navigation menu" aria-expanded="false">
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+            </button>
+        </div>
+    </nav>
+
+    <main class="give-page">
+        <h1>Ways to give</h1>
+        <p>If you would like to support this work, these are the ways I publish. Each opens its own page in a new tab.</p>
+        <ul class="give-list" role="list">
+            <li><a href="https://github.com/sponsors/drasticstatic" target="_blank" rel="noopener"><i class="fab fa-github" aria-hidden="true"></i><div>GitHub Sponsors<span>github.com/sponsors/drasticstatic</span></div></a></li>
+            <li><a href="https://www.paypal.me/csdubz" target="_blank" rel="noopener"><i class="fab fa-paypal" aria-hidden="true"></i><div>PayPal<span>paypal.me/csdubz</span></div></a></li>
+            <li><a href="https://venmo.com/u/Christopher-Wilson-cdubz" target="_blank" rel="noopener"><b aria-hidden="true">V</b><div>Venmo<span>venmo.com/u/Christopher-Wilson-cdubz</span></div></a></li>
+            <li><a href="https://cash.app/$drasticstatic" target="_blank" rel="noopener"><b aria-hidden="true">$</b><div>Cash App<span>cash.app/$drasticstatic</span></div></a></li>
+        </ul>
+        <p class="give-more"><a href="https://github.com/drasticstatic/drasticstatic/blob/main/SPONSOR.md" target="_blank" rel="noopener">What sponsorships support</a>, in my own words on GitHub.</p>
+
+        <section id="wallets">
+            <h2>Wallet addresses</h2>
+            <p>Check the whole address after you paste it. A payment sent to a wrong address cannot be called back.</p>
+            <dl class="give-wallets">
+                <div>
+                    <dt>Cardano (ADA)</dt>
+                    <dd><code>addr1q9f5wu44906hflrh9ce8ts0hnkat6022rw642ehfkcukj3c9cwda6hcsmdvsa0rc7la8jq66lqrzdfenahkey83nla2svpg9nt</code> <button type="button" aria-label="Copy the Cardano (ADA) address" onclick="copyToClipboard('addr1q9f5wu44906hflrh9ce8ts0hnkat6022rw642ehfkcukj3c9cwda6hcsmdvsa0rc7la8jq66lqrzdfenahkey83nla2svpg9nt')">Copy</button></dd>
+                </div>
+                <div>
+                    <dt>Bitcoin (BTC)</dt>
+                    <dd><code>bc1q9ak9tt7v4m7egv5gfv32g93ghah5tvzh8c7hwh</code> <button type="button" aria-label="Copy the Bitcoin (BTC) address" onclick="copyToClipboard('bc1q9ak9tt7v4m7egv5gfv32g93ghah5tvzh8c7hwh')">Copy</button></dd>
+                </div>
+                <div>
+                    <dt>Ethereum (ETH)</dt>
+                    <dd><code>0x96F185dB969F3c45EDDff27c73A4880A877BaeF6</code> <button type="button" aria-label="Copy the Ethereum (ETH) address" onclick="copyToClipboard('0x96F185dB969F3c45EDDff27c73A4880A877BaeF6')">Copy</button></dd>
+                </div>
+                <div>
+                    <dt>Dogecoin (DOGE)</dt>
+                    <dd><code>D7fQthvuwXxWmRJNo78PHQL6uiWZTFMSnu</code> <button type="button" aria-label="Copy the Dogecoin (DOGE) address" onclick="copyToClipboard('D7fQthvuwXxWmRJNo78PHQL6uiWZTFMSnu')">Copy</button></dd>
+                </div>
+                <div>
+                    <dt>Litecoin (LTC)</dt>
+                    <dd><code>ltc1qy39tw67h8r7c9uk0uydmv79lrkjlenc6p8j7mw</code> <button type="button" aria-label="Copy the Litecoin (LTC) address" onclick="copyToClipboard('ltc1qy39tw67h8r7c9uk0uydmv79lrkjlenc6p8j7mw')">Copy</button></dd>
+                </div>
+                <div>
+                    <dt>XRP (Ripple)</dt>
+                    <dd><code>rPjzaK8NS24iwk3m2PtrS81M4X4PgN7EAj</code> <button type="button" aria-label="Copy the XRP (Ripple) address" onclick="copyToClipboard('rPjzaK8NS24iwk3m2PtrS81M4X4PgN7EAj')">Copy</button></dd>
+                </div>
+            </dl>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <div class="contact-info">
+                    <p><i class="fas fa-envelope" aria-hidden="true"></i> <a href="pages/contact.html" style="color: inherit;">Contact page</a></p>
+                    <p><i class="fas fa-calendar-alt" aria-hidden="true"></i> <a href="https://calendly.com/drasticstatic" target="_blank" rel="noopener" style="color: inherit;">Book a time</a></p>
+                    <p><i class="fas fa-shapes" aria-hidden="true"></i> <a href="https://claude.ai/u/drasticstatic" target="_blank" rel="noopener" style="color: inherit;">Claude: pages I have made public</a></p>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Support</h3>
+                <div class="support-actions">
+                    <a class="donate-btn" href="give.html" data-give-window>
+                        <i class="fas fa-heart" aria-hidden="true"></i> Ways to give
+                    </a>
+                    <button class="lost-btn" onclick="window.location.href='pages/404.html'">
+                        <i class="fas fa-compass"></i> Lost?
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Christopher Wilson. Built with intention, precision, and sacred technology.</p>
+            <p class="spark-choice" hidden><button type="button" class="spark-switch">Turn the spark off</button><br>Your choice is kept in this browser only.</p>
+        </div>
+    </footer>
+
+    <div id="modal" class="modal" role="dialog" aria-modal="true" aria-hidden="true">
+        <div class="modal-content">
+            <button class="close" type="button" aria-label="Close dialog">&times;</button>
+            <div id="modal-body"></div>
+        </div>
+    </div>
+
+    <!-- Web3Auth SDK -->
+    <script src="https://cdn.jsdelivr.net/npm/@web3auth/ethereum-provider@8.0.1/dist/ethereumProvider.umd.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@web3auth/modal@8.0.1/dist/modal.umd.min.js"></script>
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    
+    <!-- Custom scripts for this template -->
+    <script src="js/resume.js"></script>
+    <script src="js/modal.js"></script>
+    <script src="js/glossary.js"></script>
+    <script src="js/web3-effects.js"></script>
+    <script src="js/effects.js"></script>
+    <script src="js/solidity-rain.js"></script>
+    <script src="js/hero-effects.js"></script>
+    <script src="js/spore-effects.js"></script>
+    <script src="js/hero-svg.js"></script>
+    <script src="js/wallet-connect.js"></script>
+    <script src="js/network-3d.js"></script>
+    <script src="js/give.js"></script>
+    <script src="js/spark.js"></script>
+
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+        
+        // Mobile navigation toggle
+        const hamburger = document.querySelector('.hamburger');
+        const navMenu = document.querySelector('.nav-menu');
+
+        if (hamburger && navMenu) {
+            hamburger.addEventListener('click', function(e) {
+                navMenu.classList.toggle('active');
+                this.classList.toggle('active');
+                createSporeRain(e.pageX, e.pageY);
+            });
+
+            // Close hamburger menu when resizing to desktop view
+            window.addEventListener('resize', function() {
+                if (window.innerWidth > 768) {
+                    navMenu.classList.remove('active');
+                    hamburger.classList.remove('active');
+                }
+            });
+        }
+    </script>
+</body>
+</html>
