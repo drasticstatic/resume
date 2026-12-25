@@ -9,6 +9,19 @@ file.
 
 ## 2026-12-24
 
+- **Power-user mode is an arc of five minutes now.** It comes on so slowly that its start is hard to name; the page begins to
+  breathe, its colours drift, the figure folds into a mandala, everything sways at the height, and then it subsides by
+  itself back to the plain page. Escape, the spark or the button still leave at once. What you point at comes to rest.
+  Under reduced motion it stays one still figure. `scripts/check-power-arc.mjs` measures the whole arc: brightness,
+  contrast, the ways out.
+- Beside the button on About: "This mode honours the visionary side of my path, and the gratitude I carry for it."
+- **People, each with a front door of their own**, on the homepage and the portfolio: Courtney Rose and Eric Osborne with
+  a photograph from their own sites, credited and linked, inside the drawing made for each home; and Douglas P Nelson,
+  whose rebuild moved here from the web builds. Their own sites come first. Each says plainly what is unofficial.
+- "Being set up" is "building in progress" everywhere. Vector Core Holdings stands apart as a development sandbox, with
+  one public demo site. `data/homes.json`, `dossier.txt`, `llms.txt` and the page for agents follow the same groups.
+- The menu no longer runs off the right edge in windows 769 to 1100 px wide. Menu words, "Lost?", "Donate" and the violet
+  buttons are easier to read. The drifting threads pass behind the photographs, not across them.
 - About, **Where the name comes from**: deeper, in Christopher's own words, centred, with the large spark over it. The spark
   reaches for the pointer, a finger or the arrow keys, jumps on a click, Enter or Space, calms when it is left alone and
   then stops. Under it, **How the desk sees him**, written by Alfred and marked as such.

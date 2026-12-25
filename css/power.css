@@ -1,9 +1,12 @@
-/* Power-user mode (js/power.js): the site over a sound figure. All of it hangs on html.power, so the plain site is
-   untouched. The figure's light has a ceiling (relative luminance 0.1); the text colours here are chosen against it. */
+/* Power-user mode (js/power.js): the site over a sound figure, in an arc of five minutes. All of it hangs on html.power,
+   so the plain site is untouched. js/power.js writes --lit, from 0 (the plain site) to 1 (the figure fully there) and back
+   to 0; everything below is mixed by it, so nothing switches at once. The figure's light has a ceiling (relative
+   luminance 0.1); the text colours here are chosen against it. */
 
 /* the way in, on About */
 .power-way-in { margin: 0; font-size: 16px; color: #c9c9d6; }
-.power-way-in span { display: block; margin-top: 10px; }
+.power-way-in .power-note { display: block; margin-top: 10px; }
+.power-honours { max-width: 34ch; margin: 22px auto 0; font-size: 20px; line-height: 1.5; font-style: italic; color: #e6deff; text-wrap: balance; }
 
 .power-enter,
 .power-bar button {
@@ -25,6 +28,9 @@
 .power-bar button:focus-visible { outline: 3px solid #00ffff; outline-offset: 3px; }
 
 .power-field { position: fixed; inset: 0; z-index: -1; width: 100%; height: 100%; pointer-events: none; }
+/* where the moving figure cannot be drawn */
+.power-field--still { background: #07021c radial-gradient(circle at 50% 45%, #2b0f7a, #12064a 40%, #07021c 75%); }
+.power-ripple { position: absolute; width: 0; height: 0; overflow: hidden; }
 
 .power-bar {
     position: fixed;
@@ -45,7 +51,9 @@
 
 .power-bar p { margin: 0; padding-left: 16px; font-size: 16px; line-height: 1.4; color: #fff; }
 .power-bar p:empty { display: none; }
+.power-bar p:last-child, .power-bar:has(button[hidden]) p { padding: 6px 16px; }
 .power-bar button { flex: none; }
+.power-bar button[hidden] { display: none; }
 
 @media (max-width: 640px) {
     .power-bar { flex-direction: column; border-radius: 26px; padding: 10px; }
@@ -55,64 +63,60 @@
 /* ---------- the site in the mode ---------- */
 
 html.power {
-    --primary-bg: #07021c;
-    --text-secondary: #e2e0f2;
-    --border-color: #6a4fd8;
-    background: #07021c;
+    --text-secondary: color-mix(in srgb, #ecebf8 calc(var(--lit) * 100%), #a1a1aa);
+    --border-color: color-mix(in srgb, #6a4fd8 calc(var(--lit) * 100%), #374151);
 }
 
-/* where the moving figure cannot be drawn */
-html.power-still { background: #07021c radial-gradient(circle at 50% 45%, #2b0f7a, #12064a 40%, #07021c 75%) fixed; }
-
-html.power body { background: none; }
-
-/* the figure takes the place of the plain site's own moving backgrounds */
+/* The figure takes the place of the plain site's own moving backgrounds. A mask, because many of them have an opacity
+   or a filter of their own that must not jump. */
 html.power :is(.shader-bg, .pulse-beam, .hero-background, .electric-mycelium, .ethereal-offering-text, .hero-svg-instance, .glossary-term-float),
 html.power :is(.hero-section, .about-hero, .portfolio-hero, .blog-hero, .contact-hero, .resources-hero, .glossary-hero) > div:not([class]),
-html.power body > :is(#network-canvas, .mycelial-network, .particle-container, .footer-hypha, .green-hypha, .tech-cursor-dot, .tech-cursor-ring, div:not([class]):not([id])) { display: none !important; }
+html.power body > :is(#network-canvas, .mycelial-network, .particle-container, .footer-hypha, .green-hypha, div:not([class]):not([id])) {
+    -webkit-mask-image: linear-gradient(rgb(0 0 0 / calc(1 - var(--lit))) 0 0);
+    mask-image: linear-gradient(rgb(0 0 0 / calc(1 - var(--lit))) 0 0);
+}
+html.power-full :is(.shader-bg, .pulse-beam, .hero-background, .electric-mycelium, .ethereal-offering-text, .hero-svg-instance, .glossary-term-float),
+html.power-full :is(.hero-section, .about-hero, .portfolio-hero, .blog-hero, .contact-hero, .resources-hero, .glossary-hero) > div:not([class]),
+html.power-full body > :is(#network-canvas, .mycelial-network, .particle-container, .footer-hypha, .green-hypha, div:not([class]):not([id])) { visibility: hidden !important; }
 
 /* what was an opaque ground lets the figure through */
-html.power :is(.section.about, .stewardship, .skills, .section.contact, .cta-section) { background: rgba(7, 2, 28, 0.45); }
-html.power .footer { background: rgba(7, 2, 28, 0.82); }
-html.power :is(.hero-section, .about-hero, .portfolio-hero, .blog-hero, .contact-hero, .resources-hero, .glossary-hero)::after { display: none; }
+html.power :is(.section.about, .stewardship, .skills, .section.contact) { background: color-mix(in srgb, rgba(7, 2, 28, 0.45) calc(var(--lit) * 100%), #1a1a1a); }
 
-/* nothing on the page pulses or blinks beside it */
-html.power :is(main, .hero-section, .navigation, .footer, .top-left-actions, .top-right-actions),
-html.power :is(main, .hero-section, .navigation, .footer, .top-left-actions, .top-right-actions)::before,
-html.power :is(main, .hero-section, .navigation, .footer, .top-left-actions, .top-right-actions)::after,
-html.power :is(main, .hero-section, .navigation, .footer, .top-left-actions, .top-right-actions) *,
-html.power :is(main, .hero-section, .navigation, .footer, .top-left-actions, .top-right-actions) *::before,
-html.power :is(main, .hero-section, .navigation, .footer, .top-left-actions, .top-right-actions) *::after { animation: none !important; }
-html.power .social-circle { opacity: 1; }
-
-/* the large titles: pale light with the spark's colours in it */
-html.power :is(h1, h1 .rainbow-text, .hero-subtitle, .highlight-glow) {
-    background: linear-gradient(95deg, #cbbcff, #b8ecff 28%, #c4ffe6 46%, #fff0a8 66%, #ffc6e6 90%);
-    -webkit-background-clip: text;
-    background-clip: text;
-    -webkit-text-fill-color: transparent;
-    text-shadow: none;
+/* the split doubles of the glitching titles go with the decorations */
+html.power .glitch-text::before,
+html.power .glitch-text::after {
+    -webkit-mask-image: linear-gradient(rgb(0 0 0 / calc(1 - var(--lit))) 0 0);
+    mask-image: linear-gradient(rgb(0 0 0 / calc(1 - var(--lit))) 0 0);
 }
 
 /* long reading stands on a darker pane, so the lines behind it do not run through the words */
 html.power :is(.story-content, .name-told, .name-entry, .mission-statement, .value-item, .achievement-item) {
-    background: rgba(7, 2, 28, 0.74);
-    border-radius: 28px;
+    --pane: rgb(7 2 28 / calc(var(--lit) * 0.74));
+    box-shadow: 0 0 34px 20px var(--pane), inset 0 0 0 100vmax var(--pane);
 }
-html.power :is(.name-told, .name-entry) { padding: 28px 32px 14px; }
-html.power .desk-view { background: rgba(7, 2, 28, 0.88); }
+/* buttons that are see-through: their own ground, darker */
+html.power :is(.magnetize-btn, .skill-core, .skill-planet, .btn-primary, .resume-btn, .submit-btn, .read-more, .glossary-btn, .back-btn, .category-btn) { box-shadow: inset 0 0 0 100vmax rgb(7 2 28 / calc(var(--lit) * 0.66)); }
+html.power .skill-core { background-color: rgb(7 2 28 / calc(var(--lit) * 0.66)); }
+html.power .section.cta-section { box-shadow: inset 0 0 0 100vmax rgb(7 2 28 / calc(var(--lit) * 0.45)); }
+html.power .desk-view { background: color-mix(in srgb, rgba(7, 2, 28, 0.88) calc(var(--lit) * 100%), #14141c); }
 
-/* the plain site's colours that are too dark or too close here, lifted until every word reads (4.5:1, large 3:1) */
-html.power :is(.nav-link, .magnetize-btn, .planet-icon, .planet-label, .skill-tag, .category-btn, .post-category, .lost-btn, .glossary-content code, .subtitle-glow) {
+/* Words whose own colours are too dark over the figure, lifted until every one reads (4.5:1, large 3:1): over a minute on
+   the way in, over a minute on the way out. js/power.js finds them by --power-lift. */
+html.power :is(.magnetize-btn, .magnetize-btn *, .planet-icon, .planet-label, .skill-tag, .category-btn, .post-category, .lost-btn, .glossary-content code, .subtitle-glow, .hero-subtitle, .highlight-glow, .spark-hint, .power-note, .give-page a, .agent-page a, main em, main strong, .glossary-hero p, .glossary-hero span, .resume-btn, .read-more, .back-btn, .glossary-btn, .tl-aside, .insight-title, .skills-subtitle, .core-label, main cite) {
+    --power-lift: 1;
+    transition-property: color, -webkit-text-fill-color, opacity !important;
+    transition-duration: 70s !important;
+    transition-timing-function: var(--power-back, cubic-bezier(0.2, 0.6, 0.4, 1)) !important;
+}
+html.power:not(.power-ebb) :is(.magnetize-btn, .magnetize-btn *, .planet-icon, .planet-label, .skill-tag, .category-btn, .post-category, .lost-btn, .glossary-content code, .subtitle-glow, .hero-subtitle, .highlight-glow, .spark-hint, .power-note, .give-page a, .agent-page a, main em, main strong, .glossary-hero p, .glossary-hero span, .resume-btn, .read-more, .back-btn, .glossary-btn, .tl-aside, .insight-title, .skills-subtitle, .core-label, main cite) {
     color: #e9ddff !important;
-    -webkit-text-fill-color: currentcolor;
+    -webkit-text-fill-color: #e9ddff;
+    opacity: 1 !important;
 }
-html.power .magnetize-btn * { color: inherit !important; }
-html.power .navigation .nav-menu li a.nav-link { color: #e9ddff !important; }
-html.power .navigation .nav-menu li a.nav-link.active { color: #ffe14d !important; }
-html.power .steward-testimonials { color: #e2e0f2; }
-html.power :is(.cta-button, .card-button--site, .subscribe-btn, .submit-btn) { color: #fff !important; background: #5531d6 !important; }
-
-@media (max-width: 640px) { html.power :is(.name-told, .name-entry) { padding: 22px 16px 8px; } }
+/* on the way back the words keep their light while the figure still has some of its own */
+html.power-ebb { --power-back: cubic-bezier(0.7, 0, 0.9, 0.4); }
+@media (prefers-reduced-motion: reduce) {
+    html.power.power.power *, html.power.power.power *::before, html.power.power.power *::after { --power-lift: initial; transition: none !important; animation: none !important; }
+}
 
 @media print { .power-field, .power-bar { display: none; } }

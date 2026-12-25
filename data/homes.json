@@ -1,20 +1,28 @@
 {
-  "about": "The sixteen homes, A to Z: the one source for the reel on the homepage, dossier.txt and llms.txt. After a change here run: node scripts/build-homes.mjs. A home whose banner or mark is null is a gap still to fill: put the file in assets/homes/banners/ (or assets/homes/), its path here, and where it came from in assets/homes/PROVENANCE.md.",
+  "about": "The sixteen homes, A to Z: the one source for the reel on the homepage, dossier.txt and llms.txt. After a change here run: node scripts/build-homes.mjs. group is people, open or sandbox. A home whose banner or mark is null is a gap still to fill: put the file in assets/homes/banners/ (or assets/homes/), its path here, and where it came from in assets/homes/PROVENANCE.md. beside holds what is shown with the homes and is not one of the sixteen.",
   "homes": [
     {
       "name": "Courtney Rose",
       "org": "Courtney-McClure",
-      "status": "being set up",
+      "group": "people",
+      "status": "building in progress",
       "door": null,
-      "ownSite": null,
+      "ownSite": "https://myarchitectera.com/",
       "banner": "assets/homes/banners/courtney-rose.svg",
       "mark": "assets/homes/courtney-rose-placeholder.svg",
-      "caption": "An open ring of twelve plum strokes. Being set up by a friend; not open yet. Courtney has not agreed to anything.",
-      "did": "Being set up by Christopher as a friend, before Courtney was asked; not open yet. Courtney has not agreed to anything, and it is Courtney's to change, take over or close."
+      "caption": "An open ring of twelve plum strokes. Unofficial, and building in progress: made by a friend. Courtney has not agreed to anything.",
+      "did": "Courtney's own site comes first. A friend, Christopher, built a home on GitHub alongside it before Courtney was asked: building in progress, and unofficial. Courtney has not agreed to anything, and it is Courtney's, or gone, on a word.",
+      "photo": {
+        "file": "assets/homes/people/courtney-rose.webp",
+        "from": "https://myarchitectera.com/",
+        "read": "2026-12-24",
+        "rights": "all rights Courtney Rose's"
+      }
     },
     {
       "name": "Entheo Community",
       "org": "EntheoCommunity",
+      "group": "open",
       "status": "open",
       "door": "https://entheocommunity.github.io/",
       "ownSite": "https://www.entheo.community/",
@@ -26,6 +34,7 @@
     {
       "name": "The Entheos Project",
       "org": "theentheosproject",
+      "group": "open",
       "status": "open",
       "door": "https://theentheosproject.github.io/",
       "ownSite": "https://theentheosproject.com",
@@ -37,17 +46,25 @@
     {
       "name": "Eric Osborne",
       "org": "Eric-Osborne",
-      "status": "being set up",
+      "group": "people",
+      "status": "building in progress",
       "door": null,
-      "ownSite": null,
+      "ownSite": "https://ericsosborne.com/",
       "banner": "assets/homes/banners/eric-osborne.svg",
       "mark": "assets/homes/eric-osborne-placeholder.svg",
-      "caption": "An open book drawn in lines, twelve on each page. Being set up by a friend; not open yet. Eric has not agreed to anything.",
-      "did": "Being set up by Christopher as a friend, before Eric was asked; not open yet. Eric has not agreed to anything, and it is Eric's to change, take over or close."
+      "caption": "An open book drawn in lines, twelve on each page. Unofficial, and building in progress: made by a friend. Eric has not agreed to anything.",
+      "did": "Eric's own site comes first. A friend, Christopher, built a home on GitHub alongside it before Eric was asked: building in progress, and unofficial. Eric has not agreed to anything, and it is Eric's, or gone, on a word.",
+      "photo": {
+        "file": "assets/homes/people/eric-osborne.webp",
+        "from": "https://ericsosborne.com/sign-up-book-page",
+        "read": "2026-12-24",
+        "rights": "all rights Eric Osborne's"
+      }
     },
     {
       "name": "Find Your Feathers",
       "org": "FindYourFeathers",
+      "group": "open",
       "status": "open",
       "door": "https://findyourfeathers.github.io/",
       "ownSite": null,
@@ -59,6 +76,7 @@
     {
       "name": "The Holy Earth Foundation",
       "org": "theholyearthfoundation",
+      "group": "open",
       "status": "open",
       "door": "https://theholyearthfoundation.github.io/",
       "ownSite": "https://www.iamoneself.com",
@@ -70,6 +88,7 @@
     {
       "name": "Market Athlete",
       "org": "MarketAthlete",
+      "group": "open",
       "status": "open",
       "door": "https://marketathlete.github.io/",
       "ownSite": null,
@@ -81,6 +100,7 @@
     {
       "name": "ORG",
       "org": "Octagon-Religious-Research-Group-ORG",
+      "group": "open",
       "status": "open",
       "door": "https://octagon-religious-research-group-org.github.io/",
       "ownSite": "https://orgspirituality.org/",
@@ -92,6 +112,7 @@
     {
       "name": "PIR®",
       "org": "psychedelicsinrecovery",
+      "group": "open",
       "status": "open",
       "door": "https://psychedelicsinrecovery.github.io/",
       "ownSite": "https://www.psychedelicsinrecovery.org",
@@ -103,6 +124,7 @@
     {
       "name": "Psanctuary",
       "org": "psanctuary",
+      "group": "open",
       "status": "open",
       "door": "https://psanctuary.github.io/",
       "ownSite": "https://www.psanctuary.org",
@@ -114,6 +136,7 @@
     {
       "name": "Psanctuary Church",
       "org": "psanctuarychurch",
+      "group": "open",
       "status": "open",
       "door": "https://psanctuarychurch.github.io/",
       "ownSite": "https://www.psanctuary.org",
@@ -125,6 +148,7 @@
     {
       "name": "Rhebekah Star",
       "org": "RhebekahStar",
+      "group": "open",
       "status": "open",
       "door": "https://rhebekahstar.github.io/",
       "ownSite": null,
@@ -136,6 +160,7 @@
     {
       "name": "Taylor'd Wraps",
       "org": "taylordwraps",
+      "group": "open",
       "status": "open",
       "door": "https://taylordwraps.github.io/",
       "ownSite": "https://taylordwraps.com",
@@ -148,6 +173,7 @@
     {
       "name": "TMade Alex",
       "org": "TMadeAlex",
+      "group": "open",
       "status": "open",
       "door": "https://tmadealex.github.io/",
       "ownSite": "https://www.alexandersaladrigas.com/",
@@ -159,17 +185,25 @@
     {
       "name": "Vector Core Holdings",
       "org": "vectorcoreholdings",
-      "status": "being set up",
+      "group": "sandbox",
+      "status": "building in progress",
       "door": null,
       "ownSite": null,
       "banner": null,
       "mark": "assets/homes/vector-core-holdings-placeholder.svg",
-      "caption": "Being set up; not open yet. Its banner waits for the company.",
-      "did": "Being set up; not open yet. It is the company's to open or to refuse."
+      "caption": "A development sandbox, building in progress. Its banner waits for the company.",
+      "did": "A development sandbox, building in progress. It has no public repositories; a demo site is public. It is the company's to open or to refuse.",
+      "demos": [
+        {
+          "name": "Spotlight Local",
+          "url": "https://spotlight-local.xyz/"
+        }
+      ]
     },
     {
       "name": "Wilson's Lawn Maintenance",
       "org": "WILSONSLAWNMAINTENANCE",
+      "group": "open",
       "status": "open",
       "door": "https://wilsonslawnmaintenance.github.io/",
       "ownSite": null,
@@ -177,6 +211,18 @@
       "mark": "assets/homes/wilsons-lawn.svg",
       "caption": "The sun comes up over a hedge, and a mower cuts the lawn in stripes, back and forth, then parks.",
       "did": "A front door on GitHub, set up as a gift. The owner decides what is said."
+    }
+  ],
+  "beside": [
+    {
+      "name": "Douglas P Nelson",
+      "group": "people",
+      "status": "an older rebuild",
+      "ownSite": "https://www.dpnelson.com/",
+      "preview": "https://drasticstatic.github.io/dpnelson-public-preview/",
+      "code": "https://github.com/drasticstatic/dpnelson-public-preview",
+      "banner": "assets/homes/banners/douglas-p-nelson.svg",
+      "did": "Douglas's own site comes first. Christopher rebuilt it from WordPress to Vite as a tribute to a friend; the rebuild is a preview, not Douglas's own site."
     }
   ]
 }

@@ -419,7 +419,7 @@ p, a {
 }
 
 .cta-button {
-    background: var(--gradient-primary);
+    background: linear-gradient(135deg, #7c3aed 0%, #2563eb 100%);
     border: none;
     padding: 16px 32px;
     border-radius: 12px;
@@ -597,7 +597,7 @@ p, a {
 }
 
 .projects .card .card-buttons .card-button--site {
-    background: var(--gradient-primary);
+    background: linear-gradient(135deg, #7c3aed 0%, #2563eb 100%);
 }
 
 .projects .card .card-buttons .card-button--code {

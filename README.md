@@ -61,7 +61,7 @@ This portfolio represents the unique journey of Christopher Wilson - a CNC machi
 - **Modal System**: Interactive project details and content exploration
 - **Navigation**: Fixed navigation with smooth transitions between pages
 - **The spark** (`js/spark.js`, `css/spark.css`, `assets/spark.svg`): one small ball of static electricity, drawn for this site. It rests in the header by the name and runs down the page's margin to the heading being read. On About a large one (`js/name-spark.js`) can be played with. It holds still under reduced motion, and the footer turns it off. Where it comes from: [the About page](https://drasticstatic.github.io/resume/pages/about.html#the-name)
-- **Power-user mode** (`js/power.js`, `css/power.css`): a whole-site visual state the reader chooses, by the spark in the header or the button on About. Escape leaves it. It never starts by itself, its light has a ceiling so nothing can flash, and it is still under reduced motion
+- **Power-user mode** (`js/power.js`, `css/power.css`): an arc of five minutes the reader chooses, by the spark in the header or the button on About. It comes on slowly, sways at its height, and subsides by itself; Escape leaves at once. It never starts by itself, its light has a ceiling so nothing can flash, and it is one still figure under reduced motion. `scripts/check-power-arc.mjs` measures the whole arc
 - **One file for the sixteen homes** (`data/homes.json`): after a change, `node scripts/build-homes.mjs` writes the homepage's reel, `dossier.txt` and `llms.txt`; `--check` only looks
 - **Sacred Technology Focus**: Unique perspective on blockchain and spiritual innovation
 
@@ -69,7 +69,7 @@ This portfolio represents the unique journey of Christopher Wilson - a CNC machi
 - That you turned the spark off (`resume.spark.off`), until you turn it on again
 - That you disconnected your wallet (`resume.wallet.disconnectRequested`)
 - That you just followed a link to another page here (`resume.spark.left`), until that page opens; it is gone when the tab closes
-- That power-user mode is on, and that you have read its first line (`resume.power`, `resume.power.told`); gone when the tab closes, and the mode also ends after half an hour away
+- That power-user mode is on, and how far along it is (`resume.power`); gone when it ends or the tab closes, and the mode also ends after half an hour away
 
 ## Technical Stack
 
@@ -126,14 +126,22 @@ LLM-powered ritual intelligence system providing:
 
 ## 🏡 Homes on GitHub
 
-Sixteen homes, A to Z. Where a home came with a site of its own, that site is theirs, and a door on GitHub was opened beside it. Elsewhere, a place on GitHub was set up as a gift. Two of the sixteen, for Courtney Rose and Eric Osborne, are being set up by a friend before they were asked, and are theirs to change, take over or close. Neither has agreed to anything. One more, for Vector Core Holdings, is being set up and not open yet, and is the company's to open or to refuse. The words of the thirteen open ones follow [the profile README](https://github.com/drasticstatic).
+Sixteen homes. Where a home came with a site of its own, that site is theirs, and a door on GitHub was opened beside it. Elsewhere, a place on GitHub was set up as a gift. Courtney Rose and Eric Osborne have sites of their own; a friend built a home alongside each, unofficial and in progress, before they were asked. Neither has agreed to anything, and each is theirs, or gone, on a word. Vector Core Holdings is a development sandbox. Each home speaks for itself; the hope here is only to help people find one another. The words of the thirteen open ones follow [the profile README](https://github.com/drasticstatic).
+
+### People, each with a front door of their own
+
+| Person | Their own site | What stands beside it |
+|---|---|---|
+| Courtney Rose | [My Architect Era](https://myarchitectera.com/) | Building in progress, and unofficial: [a home on GitHub](https://github.com/Courtney-McClure) that a friend, Christopher (drasticstatic on GitHub), built before Courtney was asked. Courtney has not agreed to anything, and it is Courtney's, or gone, on a word. |
+| Eric Osborne | [ericsosborne.com](https://ericsosborne.com/) | Building in progress, and unofficial: [a home on GitHub](https://github.com/Eric-Osborne) that a friend, Christopher (drasticstatic on GitHub), built before Eric was asked. Eric has not agreed to anything, and it is Eric's, or gone, on a word. |
+| Douglas P Nelson (not one of the sixteen) | [dpnelson.com](https://www.dpnelson.com/) | [An older rebuild](https://drasticstatic.github.io/dpnelson-public-preview/), from WordPress to Vite, made as a tribute to a friend. A preview, not Douglas's own site. |
+
+### The thirteen open homes
 
 | Home | In a line | How it came to be on GitHub | Their own site | AstroLog |
 |---|---|---|---|---|
-| [Courtney Rose](https://github.com/Courtney-McClure) | A home on GitHub is being set up for Courtney by a friend, Christopher (drasticstatic on GitHub), before Courtney was asked. Nothing is public there yet. | It is Courtney's to change, take over or close. | — | — |
 | [Entheo Community](https://entheocommunity.github.io/) | A nationwide fellowship of individuals for whom entheogens and nature immersion are part of a spiritual way of life. | Its own home is entheo.community. A door on GitHub was opened beside it, set up by a member. | [entheo.community](https://www.entheo.community/) | [AstroLog](https://entheocommunity.github.io/changelog-astro-public/changelog/) |
 | [The Entheos Project](https://theentheosproject.github.io/) | A friend's project: “Keep the walls. Build the doors.” | Christopher is helping a friend set up this project's home on GitHub. Nothing here speaks for The Entheos Project. | [theentheosproject.com](https://theentheosproject.com) | [AstroLog](https://theentheosproject.github.io/changelog-astro-public/changelog/) |
-| [Eric Osborne](https://github.com/Eric-Osborne) | A home on GitHub is being set up for Eric by a friend, Christopher (drasticstatic on GitHub), before Eric was asked. Nothing is public there yet. | It is Eric's to change, take over or close. | — | — |
 | [Find Your Feathers](https://findyourfeathers.github.io/) | A place being kept for Heather. A foundation, and nothing more yet. | Set up as a gift. Heather decides what stays. | — | — |
 | [The Holy Earth Foundation](https://theholyearthfoundation.github.io/) | “I am one Self, united with my Creator”: Plants & Miracles, bridging A Course in Miracles with plant medicine traditions. | Its own site is iamoneself.com. A door on GitHub was opened beside it. | [iamoneself.com](https://www.iamoneself.com) | [AstroLog](https://theholyearthfoundation.github.io/changelog-astro-public/changelog/) |
 | [Market Athlete](https://marketathlete.github.io/) | The house of Erkan, who publishes as Market Athlete: a futures trader who streams live, a trading coach, and someone who trains. *Trading carries risk of loss.* | A house on GitHub, set up as a gift. Erkan decides what stays. | — | [AstroLog](https://marketathlete.github.io/changelog-astro-public/changelog/) |
@@ -144,8 +152,11 @@ Sixteen homes, A to Z. Where a home came with a site of its own, that site is th
 | [Rhebekah Star](https://rhebekahstar.github.io/) | A place being kept for Rhebe. A ride is on its way. | Set up as a gift. Rhebe decides what stays. | — | [AstroLog](https://rhebekahstar.github.io/changelog-astro-public/changelog/) |
 | [Taylor'd Wraps](https://taylordwraps.github.io/) | The shop in one line, a check-in for the crew, the reading room and procedures, and a van to paint for fun. | The shop's own site is taylordwraps.com. A door on GitHub was opened beside it. | [taylordwraps.com](https://taylordwraps.com) | [AstroLog](https://taylordwraps.github.io/changelog-astro-public/changelog/) |
 | [TMade Alex](https://tmadealex.github.io/) | Futures trader, streamer and host of TMade. *Trading carries risk of loss.* | Alex's own site is alexandersaladrigas.com. A home on GitHub was set up beside it as a gift, and Alex decides what stays. | [alexandersaladrigas.com](https://www.alexandersaladrigas.com/) | [AstroLog](https://tmadealex.github.io/changelog-astro-public/changelog/) |
-| [Vector Core Holdings](https://github.com/vectorcoreholdings) | A home on GitHub is being set up under this name. It is not open yet. | The door is the company's to open or to refuse. | — | — |
 | [Wilson's Lawn Maintenance](https://wilsonslawnmaintenance.github.io/) | How to reach the business, a check-in for the crew, and what your lawn needs this month. | A front door on GitHub, set up as a gift. The owner decides what is said. | — | [AstroLog](https://wilsonslawnmaintenance.github.io/changelog-astro-public/changelog/) |
+
+### Development sandbox
+
+**Vector Core Holdings**, building in progress. It has no public repositories; one demo site is public: [Spotlight Local](https://spotlight-local.xyz/). The door is the company's to open or to refuse.
 
 The same list, with the builds, is on the [portfolio page](https://drasticstatic.github.io/resume/pages/portfolio.html).
 

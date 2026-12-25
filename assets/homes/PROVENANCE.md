@@ -69,10 +69,24 @@ copy it again and change the commit here. **All rights stay with each home**, as
 | Courtney Rose | `banners/courtney-rose.svg` | `Courtney-McClure/.github` · `profile/assets/banner-dark.svg`, a home not on GitHub yet: copied from the draft on Christopher's Mac | `5535228` | 2026-12-24 |
 | Eric Osborne | `banners/eric-osborne.svg` | `Eric-Osborne/.github` · `profile/assets/banner-dark.svg`, a home not on GitHub yet: copied from the draft on Christopher's Mac | `2cc741c` | 2026-12-24 |
 
-The marks of the three homes being set up are placeholders drawn for them, and nobody's logo:
+The marks of the three homes still building in progress are placeholders drawn for them, and nobody's logo:
 `courtney-rose-placeholder.svg` (`Courtney-McClure/brand-assets`, `555e0c4`), `eric-osborne-placeholder.svg`
 (`Eric-Osborne/brand-assets`, `b91c011`) and `vector-core-holdings-placeholder.svg` (`vectorcoreholdings/brand-assets`,
 `fc9a2fe`). Vector Core Holdings has no banner here yet, and the reel shows a closed door.
 
 All sixteen homes are listed in [`data/homes.json`](../../data/homes.json), which the reel is written from. When a banner
 comes or changes, copy the file, change its row here and its path there, and run `node scripts/build-homes.mjs`.
+
+`banners/douglas-p-nelson.svg` is the banner of the rebuild of dpnelson.com, drawn for it:
+`drasticstatic/dpnelson-public-preview` · `docs/assets/readme/banner.svg` (`cf174b5`), copied 2026-12-24.
+
+# Where the two photographs come from
+
+One photograph of each person, from that person's own public site, used on Christopher's decision of December 24, 2026,
+before either was asked. **All rights are theirs. They are outside this repository's licence.** One word from either
+takes the picture down: move the two files to `archive/` and take the `photo` entry out of `data/homes.json`.
+
+| Person | Files here | Its page | The file there | Read | Changed |
+| --- | --- | --- | --- | --- | --- |
+| Courtney Rose | `people/courtney-rose.webp`, `.jpg` (640 by 960) | <https://myarchitectera.com/> | `assets/img/courtney-rose.webp` (933 by 1400) | 2026-12-24 | size only; the homepage shows it cropped to a circle, as that site does |
+| Eric Osborne | `people/eric-osborne.webp`, `.jpg` (720 by 720) | <https://ericsosborne.com/sign-up-book-page> | the site builder's picture store, `book-holding-color` (1024 by 1024) | 2026-12-24 | size only |
