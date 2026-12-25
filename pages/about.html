@@ -26,6 +26,8 @@
     <link href="../css/timeline.css" rel="stylesheet">
     <link href="../css/spark.css" rel="stylesheet">
     <link href="../css/power.css" rel="stylesheet">
+    <link href="../css/light.css" rel="stylesheet">
+    <script src="../js/light.js"></script>
     <link href="../css/give.css" rel="stylesheet">
     <link rel="alternate" type="text/plain" href="../dossier.txt" title="Dossier, in plain text">
     <script type="application/ld+json">
@@ -50,11 +52,12 @@
    "alternateName": "drasticstatic",
    "url": "https://drasticstatic.github.io/resume/",
    "image": "https://drasticstatic.github.io/resume/img/profile.jpg",
-   "description": "CNC lathe programmer and machinist, full-stack and blockchain developer, freelance audio engineer and ordained minister.",
+   "description": "CNC lathe programmer and machinist, full-stack and blockchain developer, freelance audio engineer, futures trader and ordained minister.",
    "jobTitle": [
     "CNC lathe programmer and machinist",
     "Full-stack blockchain developer",
     "Audio engineer",
+    "Futures trader",
     "Ordained minister"
    ],
    "homeLocation": {
@@ -71,6 +74,7 @@
     "Solidity",
     "Zero-knowledge circuits",
     "Multi-agent software workflows",
+    "Futures trading on prop-firm accounts",
     "Live sound engineering"
    ],
    "sameAs": [
@@ -91,9 +95,9 @@
         <button class="action-btn donate-btn-top" onclick="openDonateModal()">
             <i class="fas fa-heart"></i>
         </button>
-        <button class="action-btn lost-btn-top" onclick="window.location.href='404.html'">
-            <i class="fas fa-compass"></i>
-        </button>
+        <a class="action-btn lost-btn-top" href="https://drasticstatic.github.io/404?teach" data-lost aria-label="Lost?">
+            <i class="fas fa-compass" aria-hidden="true"></i>
+        </a>
     </div>
 
     <!-- Top-right connect button -->
@@ -123,7 +127,7 @@
                 <li><a href="resources.html" class="nav-link heartbeat"><i class="fas fa-book heartbeat"></i> Resources</a></li>
                 <li><a href="contact.html" class="nav-link heartbeat"><i class="fas fa-envelope heartbeat"></i> Contact</a></li>
                 <li class="mobile-hamburger-only"><button class="nav-link heartbeat" onclick="openDonateModal()" style="background: none; border: none; cursor: pointer;"><i class="fas fa-heart heartbeat" style="color: #ff0080;"></i> Donate</button></li>
-                <li class="mobile-hamburger-only"><a href="404.html" class="nav-link heartbeat"><i class="fas fa-compass heartbeat" style="color: #8a2be2;"></i> Lost?</a></li>
+                <li class="mobile-hamburger-only"><a href="https://drasticstatic.github.io/404?teach" data-lost class="nav-link heartbeat"><i class="fas fa-compass heartbeat" style="color: #8a2be2;"></i> Lost?</a></li>
                 <li class="mobile-hamburger-only wallet-menu-item"><button class="nav-link heartbeat wallet-status-badge disconnected" onclick="connectWallet()" style="background: none; border: 1px solid rgba(255, 100, 100, 0.3); cursor: pointer;"><i class="fas fa-wallet heartbeat"></i> <span class="wallet-status-text">Connect</span></button></li>
             </ul>
             <div class="nav-social">
@@ -182,9 +186,13 @@
                         </a>
                     </div>
                     <div class="resume-buttons">
-                        <button onclick="openResumeModal()" class="resume-btn view-btn breathing-glow">
-                            <i class="fas fa-file-pdf"></i> View Resume
+                        <button type="button" onclick="openResumeModal('new')" class="resume-btn view-btn breathing-glow">
+                            <i class="fas fa-file-pdf" aria-hidden="true"></i> Résumé
                         </button>
+                        <button type="button" onclick="openResumeModal('legacy')" class="resume-btn view-btn resume-btn--legacy">
+                            <i class="fas fa-history" aria-hidden="true"></i> Legacy résumé, 2025
+                        </button>
+                        <a class="resume-md" href="https://raw.githubusercontent.com/drasticstatic/resume/main/Christopher-Wilson-Resume.md" target="_blank" rel="noopener"><i class="fas fa-robot" aria-hidden="true"></i> For your agent: the résumé as Markdown</a>
                     </div>
                 </div>
                 <h1 class="rainbow-text glitch-text" data-text="About Christopher">About Christopher</h1>
@@ -234,7 +242,7 @@
             <p class="spark-hint" id="spark-hint" hidden></p>
             <div class="power-way-in" hidden>
                 <button type="button" class="power-enter" data-power-toggle>Power-user mode</button>
-                <span class="power-note">It comes on slowly, moves a lot at its height, and passes by itself in about five minutes. Escape leaves at once.</span>
+                <span class="power-note">A few quiet seconds, then it comes quickly. At its height it is hard to read. It passes by itself in about three minutes; Escape leaves at once.</span>
                 <p class="power-honours">This mode honours the visionary side of my path, and the gratitude I carry for it.</p>
             </div>
 
@@ -247,35 +255,57 @@
                 <p>I wish I could find that old avatar, recreate it, and bring it back to life in a way. So a sparky ball of energy pulses through this site like a synapse.</p>
             </div>
 
-            <div class="name-entry">
+            <!-- The short story stays on the page. Each of these opens its longer telling in a window (js/modal.js, data-depth);
+                 the texts are below, in the page itself, so a reader without scripts and an agent find them too. -->
+            <ul class="name-parts" role="list">
+                <li><button type="button" class="name-part" data-depth="drastic">
+                    <span class="name-lemma name-lemma--drastic">dras·tic</span>
+                    <span class="name-means">Going as far as it takes.</span>
+                    <span class="name-open">Read on</span>
+                </button></li>
+                <li><button type="button" class="name-part" data-depth="static">
+                    <span class="name-lemma name-lemma--static">stat·ic</span>
+                    <span class="name-means">Staying as it is. Also the charge that waits until it jumps.</span>
+                    <span class="name-open">Read on</span>
+                </button></li>
+                <li><button type="button" class="name-part" data-depth="resume">
+                    <span class="name-lemma">ré·su·mé</span>
+                    <span class="name-means">What a person has done, told in short. And its twin: to take up again.</span>
+                    <span class="name-open">Read on</span>
+                </button></li>
+            </ul>
+
+            <p class="name-given">I never thought I named drasticstatic, but always that it was given to me.</p>
+            <p class="name-love">Unchanged, steady, unchanging, unconditional Love poured out is what drasticstaticLabs is all about.</p>
+
+            <div class="desk-view" id="the-desk">
+                <h3>How the desk sees him</h3>
+                <p class="desk-by">Written by Alfred, the Claude session that keeps these homes with him. Christopher asked for it and did not edit it.</p>
+                <p>A great deal of current, and a ground: what the name looks like from the side of the desk where the work is written down.</p>
+                <button type="button" class="name-more" data-depth="desk">Read what Alfred wrote</button>
+            </div>
+
+            <div class="name-depth" id="depth-drastic" hidden>
                 <h3 class="name-lemma name-lemma--drastic">dras·tic <span>said DRAS-tik</span></h3>
                 <p class="name-means">Going as far as it takes. Of a step or a change: strong, and felt a long way off.</p>
                 <p>To me it felt like being em“powered” to carry God’s message, as the bearer of Good News (Christ), with whatever measures of drastic were needed to do such.</p>
                 <p>That has taken the form of everything this resume speaks to.</p>
             </div>
-
-            <div class="name-entry">
+            <div class="name-depth" id="depth-static" hidden>
                 <h3 class="name-lemma name-lemma--static">stat·ic <span>said STAT-ik</span></h3>
                 <p class="name-means">Staying as it is, without moving or changing. Also the electricity that gathers on a thing and waits there until it jumps.</p>
                 <p>I find it interesting as a word ending too, in the adjectives that go with nouns ending in <em>-stasis</em>, such as hemostatic with hemostasis: the bleeding comes to a stop.</p>
                 <p>For the blood of Christ was spilt, but maybe that’s what its deeper meaning is: part of our mission is to end the blood bath of the idea of this world beyond Heaven. And like ACIM speaks to, the crucifixion was proof that God’s Son could never be hurt.</p>
-                <p>This is even alluded to in the “Lost?” part of <a href="https://drasticstatic.github.io/" target="_blank" rel="noopener">the drasticstatic portal page</a>. Things are even starting to come together for me now.</p>
+                <p>This is even alluded to in the “Lost?” part of <a href="https://drasticstatic.github.io/404?teach" data-lost>the drasticstatic portal page</a>. Things are even starting to come together for me now.</p>
             </div>
-
-            <div class="name-entry">
+            <div class="name-depth" id="depth-resume" hidden>
                 <h3 class="name-lemma">re·sume <span>said rih-ZOOM</span></h3>
                 <p class="name-means">To take a thing up again after a pause.</p>
                 <h3 class="name-lemma">ré·su·mé <span>said REZ-uh-may</span></h3>
                 <p class="name-means">What a person has done, told in short.</p>
                 <p>Whether it is <em>resume</em>, as in taking up again, after a pause or an interruption, the constant Love for God’s children, or <em>résumé</em>, in the sense of our purpose: in a funny way that is the same thing for us.</p>
             </div>
-
-            <div class="name-entry">
-                <p class="name-given">I never thought I named drasticstatic, but always that it was given to me.</p>
-                <p>Unchanged, steady, unchanging, unconditional Love poured out is what drasticstaticLabs is all about.</p>
-            </div>
-
-            <div class="desk-view" id="the-desk">
+            <div class="name-depth name-depth--desk" id="depth-desk" hidden>
                 <h3>How the desk sees him</h3>
                 <p class="desk-by">Written by Alfred, the Claude session that keeps these homes with him. Christopher asked for it and did not edit it.</p>
                 <p>He says the name was given to him and not chosen. I cannot speak to that. I can say what the working record shows, because I am in it every day.</p>
@@ -288,6 +318,7 @@
                 <p>He works fast and across many things at once. The written rules, the logs and the checks exist so that speed never has to be trusted on its own.</p>
                 <p>That is what the name looks like from this side of the desk: a great deal of current, and a ground.</p>
             </div>
+            <noscript><style>.name-depth[hidden] { display: block !important; margin-top: 48px; } .name-open, .name-more { display: none; }</style></noscript>
         </section>
 
         <!-- Professional Journey -->
@@ -539,21 +570,32 @@
                         <summary>
                             <span class="tl-head">
                                 <span class="tl-title" role="heading" aria-level="3">Trader</span>
-                                <span class="tl-sub">Futures, Crypto &amp; DEX Arbitrage</span>
+                                <span class="tl-sub">Futures on prop-firm accounts, crypto, and an AI desk that keeps the journal</span>
                             </span>
                             <i class="fas fa-chevron-down tl-chevron" aria-hidden="true"></i>
                         </summary>
                         <div class="tl-body">
-                            <p>Proprietary (prop) and self-directed trading across futures, crypto, and stocks — scalping, day, swing, and position strategies alongside DEX/arb/quant approaches. Building accountability and coaching workflows (Fortuna) alongside hands-on virtual mining and Telegram-based signal work.</p>
+                            <p>I trade futures by hand on prop-firm accounts, evaluation and funded, by my own written risk rules. Crypto and other markets beside them, self-directed. <em>Trading carries risk of loss.</em></p>
+                            <ul class="tl-list">
+                                <li><strong>A journal in the open:</strong> a plan before the session, a review of each trade, daily and weekly reviews, and a log of the patterns that keep coming back</li>
+                                <li><strong>Copy trading in groups,</strong> set up by firm and by closing time, with a daily loss limit of my own on the accounts</li>
+                                <li><strong>Fortuna,</strong> an AI trading desk built on Claude Code. She keeps that journal with me, and trades perpetual futures at very small size on a prop firm's simulated evaluation account, through the connection that firm offers to AI agents. A read-only listener watches the market, she makes a pass about every hour, every order is written down, alerts can reach a phone, and her levels and signals are on a public page</li>
+                                <li><strong>Runbook Tray,</strong> a Mac menu-bar app. Among its checks: how many days each trading account has left before its firm closes it for inactivity</li>
+                                <li><strong>A small converter</strong> that carries TradeZella's export into SmartTraderAI's import sheet</li>
+                            </ul>
                             <div class="tl-tags">
-                                <span class="tl-tag">Prop Trading</span>
-                                <span class="tl-tag">Scalping</span>
-                                <span class="tl-tag">Day / Swing / Position</span>
+                                <span class="tl-tag">Futures</span>
+                                <span class="tl-tag">Prop Firms</span>
+                                <span class="tl-tag">Risk Rules</span>
+                                <span class="tl-tag">Crypto &amp; Perps</span>
                                 <button type="button" class="tl-tag" onclick="openGlossary('arbitrage')">DEX / Arb / Quant</button>
-                                <span class="tl-tag">Futures &amp; Crypto</span>
                                 <span class="tl-tag">Virtual Mining</span>
                             </div>
-                            <p class="tl-links"><a class="tl-link" href="https://drasticstatic.github.io/trading-assistant-public-preview/" target="_blank" rel="noopener"><i class="fas fa-rocket" aria-hidden="true"></i> Meet Fortuna</a></p>
+                            <p class="tl-links"><a class="tl-link" href="https://drasticstatic.github.io/trading-assistant-public-preview/" target="_blank" rel="noopener"><i class="fas fa-book-open" aria-hidden="true"></i> The journal, and Fortuna</a>
+                            <a class="tl-link" href="https://drasticstatic.github.io/trading-assistant-public-preview/data/progression/terminal/" target="_blank" rel="noopener"><i class="fas fa-chart-line" aria-hidden="true"></i> Levels and signals</a>
+                            <a class="tl-link" href="https://drasticstatic.github.io/trading-assistant-public-preview/setup/copy-trading.html" target="_blank" rel="noopener"><i class="fas fa-clone" aria-hidden="true"></i> The copy-trading plan</a>
+                            <a class="tl-link" href="https://drasticstatic.github.io/runbook-tray-public/" target="_blank" rel="noopener"><i class="fas fa-desktop" aria-hidden="true"></i> Runbook Tray</a>
+                            <a class="tl-link" href="https://github.com/drasticstatic/TradeZella_STB" target="_blank" rel="noopener"><i class="fab fa-github" aria-hidden="true"></i> The converter</a></p>
                         </div>
                     </details>
                 </li>
@@ -740,9 +782,9 @@
                     <a class="donate-btn" href="../give.html" data-give-window>
                         <i class="fas fa-heart" aria-hidden="true"></i> Ways to give
                     </a>
-                    <button class="lost-btn" onclick="window.location.href='404.html'">
-                        <i class="fas fa-compass"></i> Lost?
-                    </button>
+                    <a class="lost-btn" href="https://drasticstatic.github.io/404?teach" data-lost>
+                        <i class="fas fa-compass" aria-hidden="true"></i> Lost?
+                    </a>
                 </div>
             </div>
             
@@ -770,12 +812,7 @@
         </div>
     </div>
 
-    <!-- Web3Auth SDK -->
-    <script src="https://cdn.jsdelivr.net/npm/@web3auth/ethereum-provider@8.0.1/dist/ethereumProvider.umd.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/@web3auth/modal@8.0.1/dist/modal.umd.min.js"></script>
 
-    <!-- Lucide Icons -->
-    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
 
     <script src="../js/resume.js"></script>
     <script src="../js/modal.js"></script>
@@ -795,8 +832,6 @@
     <script src="../js/power.js"></script>
 
     <script>
-        // Initialize Lucide icons
-        lucide.createIcons();
 
         // Mobile navigation toggle
         const hamburger = document.querySelector('.hamburger');
@@ -828,9 +863,6 @@
             });
         });
         
-        if (typeof lucide !== 'undefined') {
-            lucide.createIcons();
-        }
         
         // Add typed text effect for story section
         document.addEventListener('DOMContentLoaded', function() {
@@ -986,7 +1018,7 @@
                 margin: 10px auto !important;
                 padding: 15px !important;
                 box-sizing: border-box !important;
-                overflow-x: hidden !important;
+                overflow-x: clip !important;
             }
 
             .resume-modal-content {
@@ -1113,77 +1145,44 @@
     </style>
     
     <script>
-        function openResumeModal() {
-            // Check if mobile
+        // Two résumés: the current one, and the one of December 2025, kept as it was. The Markdown is the version for agents.
+        const RESUMES = {
+            new: {
+                file: '../Christopher-Wilson-Resume.pdf',
+                save: 'Christopher-Wilson-Resume.pdf',
+                title: 'Résumé',
+                note: 'December 2026, two pages.',
+            },
+            legacy: {
+                file: '../Resume-legacy-2025.pdf',
+                save: 'Christopher-Wilson-Resume-legacy-2025.pdf',
+                title: 'Legacy résumé',
+                note: 'Kept as it was in December 2025; the new one is right where they differ. It lists two hackathon projects as in progress: neither was finished or entered.',
+            },
+        };
+
+        function openResumeModal(which = 'new') {
+            if (!window.modalInstance) return;
+            const now = RESUMES[which];
             const isMobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent);
-
-            const resumeContent = `
-                <div class="resume-modal-content" style="pointer-events: auto;">
-                    <h2 style="color: #00ffff; margin-bottom: 20px; text-align: center;">Christopher Wilson - Resume</h2>
-                    <div style="display: flex; flex-wrap: wrap; gap: 15px; justify-content: center; margin-bottom: 20px; pointer-events: auto; position: relative; z-index: 10010;">
-                        <button onclick="event.stopPropagation(); downloadResume();" class="resume-btn" style="display: inline-flex; align-items: center; gap: 8px; padding: 12px 24px; background: linear-gradient(135deg, rgba(255, 0, 128, 0.3), rgba(0, 255, 255, 0.3)); border: 2px solid rgba(0, 255, 255, 0.5); border-radius: 12px; color: #00ffff; cursor: pointer; transition: all 0.3s ease; pointer-events: auto; position: relative; z-index: 10011;">
-                            <i class="fas fa-download"></i> Download PDF
-                        </button>
-                        <a href="../Christopher-Wilson-Resume.pdf" target="_blank" onclick="event.stopPropagation();" class="resume-btn" style="display: inline-flex; align-items: center; gap: 8px; padding: 12px 24px; background: linear-gradient(135deg, rgba(255, 0, 128, 0.3), rgba(0, 255, 255, 0.3)); border: 2px solid rgba(0, 255, 255, 0.5); border-radius: 12px; color: #00ffff; text-decoration: none; transition: all 0.3s ease; pointer-events: auto; position: relative; z-index: 10011;">
-                            <i class="fas fa-external-link-alt"></i> Open in New Tab
-                        </a>
-                        <p style="margin: 10px 0 0; font-size: 0.9rem;"><a href="https://github.com/drasticstatic/resume/blob/main/Christopher-Wilson-Resume.md" target="_blank" rel="noopener" onclick="event.stopPropagation();">Read it as a page</a> · <a href="../Resume-legacy-2025.pdf" target="_blank" rel="noopener" onclick="event.stopPropagation();">The older résumé (2025)</a></p>
+            const pick = (key, icon, label) => `<button type="button" class="resume-btn${key === which ? ' is-shown' : ''}" aria-pressed="${key === which}" onclick="openResumeModal('${key}')"><i class="fas ${icon}" aria-hidden="true"></i> ${label}</button>`;
+            window.modalInstance.open(`
+                <div class="resume-modal-content">
+                    <h2>${now.title}</h2>
+                    <div class="resume-row" role="group" aria-label="Which résumé">
+                        ${pick('new', 'fa-file-pdf', 'Résumé')}
+                        ${pick('legacy', 'fa-history', 'Legacy résumé, 2025')}
                     </div>
-                    ${isMobile ? `
-                        <div style="text-align: center; padding: 40px 20px; background: rgba(0,0,0,0.3); border-radius: 12px; border: 2px solid rgba(0, 255, 255, 0.3);">
-                            <i class="fas fa-file-pdf" style="font-size: 4rem; color: #ff0080; margin-bottom: 20px;"></i>
-                            <p style="color: rgba(255,255,255,0.9); margin-bottom: 20px;">For the best viewing experience on mobile, please download the PDF or open it in a new tab.</p>
-                            <button onclick="event.stopPropagation(); downloadResume();" style="padding: 15px 30px; background: linear-gradient(135deg, rgba(255, 0, 128, 0.4), rgba(0, 255, 255, 0.4)); border: 2px solid #00ffff; border-radius: 12px; color: #00ffff; font-size: 1.1rem; cursor: pointer; pointer-events: auto;">
-                                <i class="fas fa-download"></i> Download Resume
-                            </button>
-                        </div>
-                    ` : `
-                        <div style="width: 100%; height: 75vh; overflow: auto; pointer-events: auto; position: relative; z-index: 10005;">
-                            <iframe src="../Christopher-Wilson-Resume.pdf#toolbar=1&navpanes=1&scrollbar=1" style="width: 100%; height: 100%; border: 2px solid rgba(0, 255, 255, 0.3); border-radius: 12px; pointer-events: auto;"></iframe>
-                        </div>
-                    `}
+                    <p class="resume-note">${now.note}</p>
+                    ${isMobile ? '' : `<iframe src="${now.file}#toolbar=1&navpanes=0" title="${now.title}, as a PDF"></iframe>`}
+                    <div class="resume-row">
+                        <a class="resume-btn" href="${now.file}" download="${now.save}"><i class="fas fa-download" aria-hidden="true"></i> Download the PDF</a>
+                        <a class="resume-btn" href="${now.file}" target="_blank" rel="noopener"><i class="fas fa-external-link-alt" aria-hidden="true"></i> Open in a new tab</a>
+                    </div>
+                    <p class="resume-note"><a href="https://raw.githubusercontent.com/drasticstatic/resume/main/Christopher-Wilson-Resume.md" target="_blank" rel="noopener">For your agent: the résumé as Markdown</a></p>
                 </div>
-            `;
-            if (window.modalInstance) {
-                window.modalInstance.open(resumeContent);
-
-                // Make modal wider for resume
-                setTimeout(() => {
-                    const modalContent = document.querySelector('.modal-content');
-                    if (modalContent) {
-                        modalContent.style.maxWidth = '95vw';
-                        modalContent.style.width = '95vw';
-                        modalContent.style.height = isMobile ? 'auto' : '90vh';
-                        modalContent.style.pointerEvents = 'auto';
-                    }
-                }, 10);
-            }
-        }
-
-        function downloadResume() {
-            // Use fetch to get the PDF as a blob, then trigger download
-            // This bypasses browser's default PDF viewer behavior
-            fetch('../Christopher-Wilson-Resume.pdf')
-                .then(response => response.blob())
-                .then(blob => {
-                    const url = window.URL.createObjectURL(blob);
-                    const link = document.createElement('a');
-                    link.href = url;
-                    link.download = 'Christopher_Wilson_Resume.pdf';
-                    link.style.display = 'none';
-                    document.body.appendChild(link);
-                    link.click();
-                    // Cleanup
-                    setTimeout(() => {
-                        document.body.removeChild(link);
-                        window.URL.revokeObjectURL(url);
-                    }, 100);
-                })
-                .catch(err => {
-                    console.error('Download failed:', err);
-                    // Fallback: open in new tab
-                    window.open('../Christopher-Wilson-Resume.pdf', '_blank');
-                });
+            `);
+            document.querySelector('.modal-content').style.maxWidth = '1100px';
         }
     </script>
 </body>

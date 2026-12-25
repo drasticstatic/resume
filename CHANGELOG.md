@@ -9,6 +9,26 @@ file.
 
 ## 2026-12-24
 
+- **A light version for phones.** The page crashed on a phone. Everything that only decorates now waits until the page is idle,
+  and stays away on small touch screens, with reduced motion or data-saver, and on small memories. The footer offers the
+  moving version. On a computer the page looks as before, steps back by itself if frames stay slow, and no longer leaves a
+  new thread behind with every scroll.
+- The two Web3Auth bundles are fetched when their window opens, not on every page. Lucide is no longer fetched at all: no
+  icon on the site used it.
+- **Every window closes with its X.** The X lay under the text, so no click reached it. It is above the text now and stays in
+  reach while a long window scrolls. Escape and a click outside close too. `scripts/check-modals.mjs` opens every window
+  and closes it each way.
+- **Two résumé buttons** on About, and on the résumé's own page: the current one, and the legacy one of 2025. The Markdown is
+  offered as the version for agents.
+- **Hackathons, said as they were.** Two projects were thought through on paper; neither was finished or entered. The résumé
+  no longer lists them, the portfolio's card is "Multi-Chain Architecture, on Paper", and the homepage no longer says
+  "multi-chain deployment". The legacy PDF is unchanged and carries a note beside its button.
+- **Futures trading** on the résumé, its banner, About, the homepage, the portfolio, `dossier.txt` and `llms.txt`, from public
+  pages only. The DEX arbitrage scanner is described as what it is, a study that watches and records.
+- **Where the name comes from**: the short story stays on the page; the longer tellings open in windows.
+- **"Lost?"** goes to the teaching page at drasticstatic.github.io, and the way back there leads to the page you left.
+- **Power-user mode** takes about three minutes now instead of five: a short quiet wait, a quick rise, a higher height, and the
+  same long way down.
 - **Power-user mode is an arc of five minutes now.** It comes on so slowly that its start is hard to name; the page begins to
   breathe, its colours drift, the figure folds into a mandala, everything sways at the height, and then it subsides by
   itself back to the plain page. Escape, the spark or the button still leave at once. What you point at comes to rest.

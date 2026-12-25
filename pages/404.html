@@ -14,6 +14,8 @@
     <link href="../css/hero-fixes.css" rel="stylesheet">
     <link href="../css/spark.css" rel="stylesheet">
     <link href="../css/power.css" rel="stylesheet">
+    <link href="../css/light.css" rel="stylesheet">
+    <script src="../js/light.js"></script>
     <link href="../css/give.css" rel="stylesheet">
 
     <!-- Font Awesome -->
@@ -25,9 +27,9 @@
         <button class="action-btn donate-btn-top" onclick="openDonateModal()">
             <i class="fas fa-heart"></i>
         </button>
-        <button class="action-btn lost-btn-top" onclick="window.location.href='404.html'">
-            <i class="fas fa-compass"></i>
-        </button>
+        <a class="action-btn lost-btn-top" href="https://drasticstatic.github.io/404?teach" data-lost aria-label="Lost?">
+            <i class="fas fa-compass" aria-hidden="true"></i>
+        </a>
     </div>
 
     <!-- Top-right connect button -->
@@ -57,7 +59,7 @@
                 <li><a href="resources.html" class="nav-link heartbeat"><i class="fas fa-book heartbeat"></i> Resources</a></li>
                 <li><a href="contact.html" class="nav-link heartbeat"><i class="fas fa-envelope heartbeat"></i> Contact</a></li>
                 <li class="mobile-hamburger-only"><button class="nav-link heartbeat" onclick="openDonateModal()" style="background: none; border: none; cursor: pointer;"><i class="fas fa-heart heartbeat" style="color: #ff0080;"></i> Donate</button></li>
-                <li class="mobile-hamburger-only"><a href="404.html" class="nav-link heartbeat"><i class="fas fa-compass heartbeat" style="color: #8a2be2;"></i> Lost?</a></li>
+                <li class="mobile-hamburger-only"><a href="https://drasticstatic.github.io/404?teach" data-lost class="nav-link heartbeat"><i class="fas fa-compass heartbeat" style="color: #8a2be2;"></i> Lost?</a></li>
             </ul>
             <div class="nav-social">
                 <a href="../index.html" class="social-link mobile-only breathing-glow heartbeat" title="Home">
@@ -136,9 +138,9 @@
                     <a class="donate-btn" href="../give.html" data-give-window>
                         <i class="fas fa-heart" aria-hidden="true"></i> Ways to give
                     </a>
-                    <button class="lost-btn" onclick="window.location.href='404.html'">
-                        <i class="fas fa-compass"></i> Lost?
-                    </button>
+                    <a class="lost-btn" href="https://drasticstatic.github.io/404?teach" data-lost>
+                        <i class="fas fa-compass" aria-hidden="true"></i> Lost?
+                    </a>
                 </div>
             </div>
             

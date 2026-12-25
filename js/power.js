@@ -2,10 +2,11 @@
 // sound figure, the pattern sand makes on a plate that is made to sing (Chladni's plates), drawn in the colours of the
 // spark: the two things the name joins, sound and electricity. Every page sings its own two tones.
 //
-// It is an arc of five minutes. For the first quarter of a minute there is next to nothing to see. Then the page's own
-// decorations fade, the figure comes up behind the words, and the page begins to breathe; the figure folds into a
-// mandala and the headings drift in colour; at the height the page sways and the large headings ripple. Then each of
-// these leaves, the last to come first, until the plain page is back. Nobody has to turn it off.
+// It is an arc of about three minutes. For some ten seconds there is next to nothing to see: that is the waiting. Then it
+// comes quickly. The page's own decorations fade, the figure comes up behind the words, the page breathes, the figure
+// folds into a mandala, and within about a minute of the start everything sways and the large headings ripple, so much
+// that reading is hard. That lasts under half a minute. The way down is longer than the way up: each of these leaves,
+// the last to come first, until the plain page is back. Nobody has to turn it off.
 //
 // Ways in: the spark in the header, and the button on About. Ways out at any moment: Escape, the spark again, that
 // button again, and "Back to the plain site". It never starts by itself. On the next page of this site it goes on from
@@ -18,9 +19,12 @@
 // scripts/check-power-arc.mjs measures the whole arc.
 (function () {
     const KEY = 'resume.power'; // sessionStorage: how far the arc was, and when a page of this site was last open in it
-    const LENGTH = 300; // seconds
+    const LENGTH = 190; // seconds
     const root = document.documentElement;
-    const still = matchMedia('(prefers-reduced-motion: reduce)');
+    // It holds still where less motion is asked for, and in the light version of the site (js/light.js): phones, small memories.
+    const asks = matchMedia('(prefers-reduced-motion: reduce)');
+    const still = { get matches() { return asks.matches || !!window.siteEffects?.light; }, addEventListener(kind, f) { asks.addEventListener(kind, f); window.addEventListener('resume:light', f); } };
+    const WHY = () => (asks.matches ? 'Your device asks for less motion' : 'It is lighter on a phone or a smaller device');
     const store = {
         get() { try { return JSON.parse(sessionStorage.getItem(KEY)); } catch (e) { return null; } },
         set(v) { try { v === null ? sessionStorage.removeItem(KEY) : sessionStorage.setItem(KEY, JSON.stringify(v)); } catch (e) { /* forgets */ } },
@@ -29,12 +33,12 @@
     /* ---------- the arc: seconds in, four strengths from 0 to 1 out ---------- */
 
     const ease = (t, from, to) => { const x = Math.min(1, Math.max(0, (t - from) / (to - from))); return x * x * x * (x * (6 * x - 15) + 10); };
-    const EBB = 222; // from here the ground itself goes back; the rest is already leaving
+    const EBB = 112; // from here the ground itself goes back; the rest is already leaving
     const strengths = (t) => ({
-        lit: ease(t, 4, 95) * (1 - ease(t, EBB, 298)),      // the figure behind, the plain decorations gone
-        breath: ease(t, 32, 110) * (1 - ease(t, 222, 288)), // the page breathes
-        fold: ease(t, 75, 155) * (1 - ease(t, 214, 276)),   // the figure folds into a mandala, colours drift
-        wild: ease(t, 125, 182) * (1 - ease(t, 200, 256)),  // everything sways
+        lit: ease(t, 3, 42) * (1 - ease(t, EBB, 188)),      // the figure behind, the plain decorations gone
+        breath: ease(t, 14, 48) * (1 - ease(t, 112, 178)),  // the page breathes
+        fold: ease(t, 26, 58) * (1 - ease(t, 104, 166)),   // the figure folds into a mandala, colours drift
+        wild: ease(t, 38, 66) * (1 - ease(t, 90, 146)),    // everything sways
     });
     let arc = 0;
     let force = strengths(0);
@@ -81,10 +85,10 @@
             vec2 v = mat2(cos(turn), -sin(turn), sin(turn), cos(turn)) * (q + lean * .05 * depth) * scale;
             v *= 1. + .045 * sin(time * .31 + k * 1.7);     // the breath
             float r = length(v);
-            float twist = wild * .55 * sin(time * .11 - r * 1.1 + k);   // at the height the plate turns against itself
+            float twist = wild * .95 * sin(time * .11 - r * 1.1 + k);   // at the height the plate turns against itself
             v = mat2(cos(twist), -sin(twist), sin(twist), cos(twist)) * v;
             float tone = .5 + .5 * sin(time * .06 + k * 1.3);
-            float loose = .06 + .16 * wild;                 // the plate is not quite rigid
+            float loose = .06 + .26 * wild;                 // the plate is not quite rigid
             float f = 0.;
             if (fold < .999) f = (1. - fold) * sung(v + loose * sin(v.yx * 4. + time * .13 + k), tone);
             if (fold > .001) {
@@ -100,7 +104,7 @@
             float level = sin(f * 7. - time * .16 + k);
             float near = abs(level) / max(fwidth(level), 1e-4) * pixel;
             line += .3 * exp(-near * near) * smoothstep(.1, .5, depth);
-            vec3 hue = ramp(k * .21 + r * .16 - time * .011 + f * (.05 + .1 * wild));
+            vec3 hue = ramp(k * .21 + r * .16 - time * .011 + f * (.05 + .2 * wild));
             light += shown * hue * (line * .6 + .012 * f * f);
         }
         light += vec3(1., .5, .16) * .1 * exp(-far * 9.) + vec3(.2, .03, 1.) * .1 * exp(-far * 2.6);
@@ -147,7 +151,9 @@
         gl.vertexAttribPointer(a, 2, gl.FLOAT, false, 0, 0);
         at = {};
         ['size', 'time', 'travel', 'fold', 'wild', 'pixel', 'lean', 'tones'].forEach((n) => { at[n] = gl.getUniformLocation(program, n); });
+        const mine = canvas;
         canvas.addEventListener('webglcontextlost', () => {
+            if (canvas !== mine) return; // given back on purpose, when the mode ended
             gl = null;
             canvas.remove();
             if (on) { ground(); hold('The moving figure stopped on this device. The rest passes by itself.'); }
@@ -251,10 +257,10 @@
             const b = breath * p.calm;
             const w = wild * p.calm;
             const swell = Math.sin(clock * 0.7 - far * 1.6);                        // one breath in nine seconds, from the middle out
-            const turn = (0.12 * b + 1.2 * w) * Math.sin(clock * 0.23 - far * 1.3); // degrees
-            const pull = 0.014 * w * Math.sin(clock * 0.41 + far * 2);
+            const turn = (0.12 * b + 1.9 * w) * Math.sin(clock * 0.23 - far * 1.3); // degrees
+            const pull = 0.026 * w * Math.sin(clock * 0.41 + far * 2);
             const t = turn * 0.0105;
-            p.tx = x * 0.016 * b * swell - y * t + 9 * w * Math.sin(clock * 0.31 + y / 280);
+            p.tx = x * 0.016 * b * swell - y * t + 14 * w * Math.sin(clock * 0.31 + y / 280);
             p.ty = y * 0.016 * b * swell + x * t;
             const size = 1 + 0.014 * b * swell;
             p.el.style.scale = `${(size * (1 + pull)).toFixed(5)} ${(size * (1 - pull)).toFixed(5)}`;
@@ -262,7 +268,7 @@
             p.el.style.translate = `${p.tx.toFixed(2)}px ${p.ty.toFixed(2)}px`;
         });
         if (ripple) {
-            ripple.push.setAttribute('scale', (wild * 22).toFixed(2));
+            ripple.push.setAttribute('scale', (wild * 32).toFixed(2));
             ripple.drift.setAttribute('dy', (60 * Math.sin(clock * 0.09)).toFixed(1));
         }
     }
@@ -340,7 +346,7 @@
         tint();
         turns++;
         if (turns % 6 === 0) { seen.forEach(measure); lift(2000); }
-        setPace(held ? 0 : Math.round((1 - ease(arc, 12, 70) * (1 - ease(arc, 236, 294))) * 50) / 50, turns % 8 === 0);
+        setPace(held ? 0 : Math.round((1 - ease(arc, 8, 36) * (1 - ease(arc, 126, 184))) * 50) / 50, turns % 8 === 0);
     }
 
     // to a given second: when the next page goes on, and for the check
@@ -376,8 +382,8 @@
         // the arc keeps the clock's time; the movement never takes a long step
         if (!pass(Math.min(gap, 1000) / 1000)) return;
         const dt = Math.min(gap, 50) / 1000;
-        time += dt * (0.6 + 0.9 * force.wild);
-        travel += dt * 0.011 * (0.6 + 1.6 * force.wild);
+        time += dt * (0.6 + 1.6 * force.wild);
+        travel += dt * 0.011 * (0.6 + 2.8 * force.wild);
         const soft = 1 - Math.exp(-dt / 0.7);
         lean.x += (lean.tx - lean.x) * soft;
         lean.y += (lean.ty - lean.y) * soft;
@@ -452,8 +458,8 @@
         toggles.forEach((b) => { b.textContent = on ? 'Back to the plain site' : 'Power-user mode'; });
         document.querySelectorAll('.power-way-in .power-note').forEach((note) => {
             note.textContent = still.matches
-                ? 'The whole site changes. Your device asks for less motion, so here it holds still. Escape leaves it.'
-                : 'It comes on slowly, moves a lot at its height, and passes by itself in about five minutes. Escape leaves at once.';
+                ? `The whole site changes. ${WHY()}, so here it holds still. The button leaves it.`
+                : 'A few quiet seconds, then it comes quickly. At its height it is hard to read. It passes by itself in about three minutes; Escape leaves at once.';
         });
         window.dispatchEvent(new CustomEvent('resume:power', { detail: on }));
     }
@@ -469,14 +475,14 @@
             root.classList.remove('power-ebb');
             slowly();
             draw();
-            say('Your device asks for less motion, so this is the still version: one figure, and nothing moves.');
+            say(`${WHY()}, so this is the still version: one figure, and nothing moves.`);
             return;
         }
         held = !gl;
         if (gl) { makeRipple(); pieces.forEach((p) => watch.observe(p.el)); }
         jump(seconds);
         if (!gl) say('This browser cannot draw the moving figure, so this is a still version. It passes by itself.');
-        else if (seconds < 1) say('It comes on slowly, and passes by itself in about five minutes. Escape leaves at once.', 15);
+        else if (seconds < 1) say('Wait for it. It passes by itself in about three minutes. Escape leaves at once.', 15);
         start();
     }
 
@@ -518,6 +524,9 @@
         show();
         running.forEach((a) => a.finish());
         field.remove();
+        const spent = gl;
+        gl = canvas = null;
+        spent?.getExtension('WEBGL_lose_context')?.loseContext(); // its memory goes back at once; the next time makes a new one
         if (inBar) (from?.isConnected ? from : document.querySelector('.spark-home, .nav-logo'))?.focus({ preventScroll: true });
         if (passed === true) { back.hidden = true; words.textContent = ''; say('It has passed. This is the plain page again.', 9); }
         else { clearTimeout(speak); clearTimeout(hush); bar.remove(); }
@@ -563,7 +572,7 @@
         else if (!still.matches) jump(then.arc);
     });
     still.addEventListener('change', () => {
-        if (!on) return;
+        if (!on) { show(); return; }
         stop();
         settle();
         pieces.forEach((p) => p.heads.forEach(({ e }) => e.style.removeProperty('-webkit-text-fill-color')));

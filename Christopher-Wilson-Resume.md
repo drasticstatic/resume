@@ -1,11 +1,11 @@
 <!-- The résumé as a page. Its PDF is printed from this file: sh scripts/render-resume.sh -->
 <div align="center">
 
-<img src="assets/banner-resume.svg" width="100%" alt="Christopher Stephen Wilson, résumé. One unbroken line cuts the profile of a turned part, becomes a sound wave, a small flame and five linked points, and ends as a house with its door open.">
+<img src="assets/banner-resume.svg" width="100%" alt="Christopher Stephen Wilson, résumé. One unbroken line cuts the profile of a turned part, becomes a sound wave, a small flame, five linked points and a few price candles, and ends as a house with its door open.">
 
 # Christopher Stephen Wilson
 
-*Machinist, sound engineer, ordained minister, and builder of software and of homes on the web.*<br>York, Pennsylvania, and remotely anywhere
+*Machinist, sound engineer, ordained minister, futures trader, and builder of software and of homes on the web.*<br>York, Pennsylvania, and remotely anywhere
 
 [Book a time](https://calendly.com/drasticstatic) · [Write to me](https://drasticstatic.github.io/resume/pages/contact.html) · [LinkedIn](https://www.linkedin.com/in/christopherwilsonmrt/) · [GitHub](https://github.com/drasticstatic) · [Portfolio](https://drasticstatic.github.io/resume/)
 
@@ -13,8 +13,12 @@
 
 <div align="center" class="web-only">
 
+[![Résumé, PDF](https://img.shields.io/badge/R%C3%A9sum%C3%A9-PDF-800020?style=for-the-badge)](./Christopher-Wilson-Resume.pdf)
+[![Legacy résumé, 2025, PDF](https://img.shields.io/badge/Legacy_r%C3%A9sum%C3%A9-2025_PDF-5c1a2b?style=for-the-badge)](./Resume-legacy-2025.pdf)
+
+For your agent: [the Markdown](https://raw.githubusercontent.com/drasticstatic/resume/main/Christopher-Wilson-Resume.md)
+
 ![Résumé](https://img.shields.io/badge/R%C3%A9sum%C3%A9-December_2026-800020?style=flat-square)
-[![PDF](https://img.shields.io/badge/PDF-print_or_send_it-5c1a2b?style=flat-square)](./Christopher-Wilson-Resume.pdf)
 [![Site](https://img.shields.io/badge/Site-drasticstatic.github.io%2Fresume-1a1a2e?style=flat-square)](https://drasticstatic.github.io/resume/)
 
 <img src="assets/icons/map-pin.svg" width="16" height="16" alt=""> **You are here:** drasticstatic lab › [`resume`](./README.md) › `Christopher-Wilson-Resume.md` · public
@@ -40,19 +44,23 @@ A place on GitHub for a person or a community. **Sixteen homes: thirteen open, t
 - Release lanes in GitHub Actions: rehearsal sites, one-click promotes, and secret scanning on every commit.
 - Dependency updates are tested against a baseline and merged one at a time, with a look at the live site after each.
 - Pages are audited for accessibility (WCAG, axe).
-- Open to look at: [my-template](https://github.com/drasticstatic/my-template), the scaffolding the other projects start from; [Alexandrina](https://drasticstatic.github.io/alexandrina-public-preview/), helpdesks that answer from a community's own materials; [Fortuna](https://drasticstatic.github.io/trading-assistant-public-preview/), an accountability coach for trading; and [Dev Recruitment Safeguards](https://drasticstatic.github.io/dev-recruitment-safeguards/), how to spot recruitment scams aimed at developers.
+- Open to look at: [my-template](https://github.com/drasticstatic/my-template), the scaffolding the other projects start from; [Alexandrina](https://drasticstatic.github.io/alexandrina-public-preview/), helpdesks that answer from a community's own materials; and [Dev Recruitment Safeguards](https://drasticstatic.github.io/dev-recruitment-safeguards/), how to spot recruitment scams aimed at developers.
 
 ### Full-stack and blockchain developer · 2024 to present
 
 - **Ethereal Offering**, co-founder and lead developer: gratitude-based tokens, soulbound identity and DAO governance. A [test build](https://drasticstatic.github.io/gratitude-token-project_testPublish_2026-01-05/) and its [documentation](https://drasticstatic.github.io/gratitude-token-project_docs/) are online.
 - **Anonymous voting platform** (2024): private ballots on Aleo with zero-knowledge proofs, and key recovery by multi-party computation.
-- **DEX arbitrage scanner and treasury agent** (2024): Solidity and JavaScript, across Uniswap and PancakeSwap.
+- **DEX arbitrage scanner and treasury agent** (2024): Solidity and JavaScript, watching prices across Uniswap and PancakeSwap.
 - **Seven smart-contract builds** in the Dapp University mentorship, six of them with proof on chain.
-- **Hackathon work** (2025 to 2026): Mantle Global on HackQuest, and Cronos x402 on DoraHacks.
 
-### Trader · 2026 to present
+### Futures trader · 2026 to present
 
-Futures, crypto and DEX arbitrage, self-directed and with proprietary firms.
+I trade futures by hand on prop-firm accounts, evaluation and funded, by my own written risk rules, with crypto beside them. *Trading carries risk of loss.*
+
+- **[A journal in the open](https://drasticstatic.github.io/trading-assistant-public-preview/)**: a plan before the session, a review of each trade, daily and weekly reviews, and the patterns that keep coming back.
+- **[Copy trading](https://drasticstatic.github.io/trading-assistant-public-preview/setup/copy-trading.html)** in groups by firm and closing time, with a daily loss limit of my own on the accounts.
+- **Fortuna**, an AI trading desk I built on Claude Code. She keeps the journal with me, and trades perpetual futures at very small size on a prop firm's simulated evaluation account: a read-only listener, a pass about every hour, a record of every order, alerts, and [public levels and signals](https://drasticstatic.github.io/trading-assistant-public-preview/data/progression/terminal/).
+- **[Runbook Tray](https://drasticstatic.github.io/runbook-tray-public/)**, a Mac menu-bar app that also shows each account's inactivity clock; and [a converter](https://github.com/drasticstatic/TradeZella_STB) for the journal's exports.
 
 ## <img src="assets/icons/wrench.svg" width="24" height="24" alt=""> Precision manufacturing · 2006 to March 2026
 
@@ -98,6 +106,7 @@ I serve as an ordained minister with [Psanctuary](https://www.psanctuary.org), [
 | **Software** | JavaScript, TypeScript, React, Next.js, Node.js, Python, HTML and CSS, GitHub Actions, multi-agent workflows |
 | **Blockchain** | Solidity, Hardhat, Ethers.js, Web3.js, Aleo Leo, zero-knowledge circuits, multi-party computation, DAO governance |
 | **Audio** | Front of house, digital and analog mixing, sound reinforcement, system design, multi-track recording |
+| **Trading** | TradingView, Tradovate, TradeZella, TradeCopia, Pine Script |
 
 ## <img src="assets/icons/book-open.svg" width="24" height="24" alt=""> Education and certifications
 
@@ -128,7 +137,7 @@ A part with a hard tolerance. A room that has to sound right. A vote that has to
 ## <img src="assets/icons/file-text.svg" width="24" height="24" alt=""> To print, to send, and the older one
 
 - **This page as a PDF:** [`Christopher-Wilson-Resume.pdf`](./Christopher-Wilson-Resume.pdf)
-- **The older résumé** is kept at [`Resume-legacy-2025.pdf`](./Resume-legacy-2025.pdf). It dates from December 2025; where the two differ, this page is the newer one.
+- **The older résumé** is kept at [`Resume-legacy-2025.pdf`](./Resume-legacy-2025.pdf). It dates from December 2025; where the two differ, this page is right. It lists two hackathon projects as in progress: neither was finished or entered.
 
 ## <img src="assets/icons/git-pull-request.svg" width="24" height="24" alt=""> Suggest a change
 

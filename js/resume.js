@@ -52,6 +52,13 @@ function openGlossary(term) {
     }
 }
 
+// "Lost?" goes to the teaching page at the root of this address. It takes this page's own path along (and nothing else),
+// so "Return to the Path" there can lead back here.
+document.addEventListener('click', (e) => {
+    const link = e.target.closest?.('a[data-lost]');
+    if (link) link.href = `https://drasticstatic.github.io/404?teach&from=${encodeURIComponent(location.pathname + location.hash)}`;
+}, true);
+
 // Initialize on page load
 document.addEventListener('DOMContentLoaded', () => {
     // Add click handlers for skill items
