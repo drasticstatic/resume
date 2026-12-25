@@ -1124,9 +1124,10 @@
                         <button onclick="event.stopPropagation(); downloadResume();" class="resume-btn" style="display: inline-flex; align-items: center; gap: 8px; padding: 12px 24px; background: linear-gradient(135deg, rgba(255, 0, 128, 0.3), rgba(0, 255, 255, 0.3)); border: 2px solid rgba(0, 255, 255, 0.5); border-radius: 12px; color: #00ffff; cursor: pointer; transition: all 0.3s ease; pointer-events: auto; position: relative; z-index: 10011;">
                             <i class="fas fa-download"></i> Download PDF
                         </button>
-                        <a href="../Resume.pdf" target="_blank" onclick="event.stopPropagation();" class="resume-btn" style="display: inline-flex; align-items: center; gap: 8px; padding: 12px 24px; background: linear-gradient(135deg, rgba(255, 0, 128, 0.3), rgba(0, 255, 255, 0.3)); border: 2px solid rgba(0, 255, 255, 0.5); border-radius: 12px; color: #00ffff; text-decoration: none; transition: all 0.3s ease; pointer-events: auto; position: relative; z-index: 10011;">
+                        <a href="../Christopher-Wilson-Resume.pdf" target="_blank" onclick="event.stopPropagation();" class="resume-btn" style="display: inline-flex; align-items: center; gap: 8px; padding: 12px 24px; background: linear-gradient(135deg, rgba(255, 0, 128, 0.3), rgba(0, 255, 255, 0.3)); border: 2px solid rgba(0, 255, 255, 0.5); border-radius: 12px; color: #00ffff; text-decoration: none; transition: all 0.3s ease; pointer-events: auto; position: relative; z-index: 10011;">
                             <i class="fas fa-external-link-alt"></i> Open in New Tab
                         </a>
+                        <p style="margin: 10px 0 0; font-size: 0.9rem;"><a href="https://github.com/drasticstatic/resume/blob/main/Christopher-Wilson-Resume.md" target="_blank" rel="noopener" onclick="event.stopPropagation();">Read it as a page</a> · <a href="../Resume-legacy-2025.pdf" target="_blank" rel="noopener" onclick="event.stopPropagation();">The older résumé (2025)</a></p>
                     </div>
                     ${isMobile ? `
                         <div style="text-align: center; padding: 40px 20px; background: rgba(0,0,0,0.3); border-radius: 12px; border: 2px solid rgba(0, 255, 255, 0.3);">
@@ -1138,7 +1139,7 @@
                         </div>
                     ` : `
                         <div style="width: 100%; height: 75vh; overflow: auto; pointer-events: auto; position: relative; z-index: 10005;">
-                            <iframe src="../Resume.pdf#toolbar=1&navpanes=1&scrollbar=1" style="width: 100%; height: 100%; border: 2px solid rgba(0, 255, 255, 0.3); border-radius: 12px; pointer-events: auto;"></iframe>
+                            <iframe src="../Christopher-Wilson-Resume.pdf#toolbar=1&navpanes=1&scrollbar=1" style="width: 100%; height: 100%; border: 2px solid rgba(0, 255, 255, 0.3); border-radius: 12px; pointer-events: auto;"></iframe>
                         </div>
                     `}
                 </div>
@@ -1162,7 +1163,7 @@
         function downloadResume() {
             // Use fetch to get the PDF as a blob, then trigger download
             // This bypasses browser's default PDF viewer behavior
-            fetch('../Resume.pdf')
+            fetch('../Christopher-Wilson-Resume.pdf')
                 .then(response => response.blob())
                 .then(blob => {
                     const url = window.URL.createObjectURL(blob);
@@ -1181,7 +1182,7 @@
                 .catch(err => {
                     console.error('Download failed:', err);
                     // Fallback: open in new tab
-                    window.open('../Resume.pdf', '_blank');
+                    window.open('../Christopher-Wilson-Resume.pdf', '_blank');
                 });
         }
     </script>
