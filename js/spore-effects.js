@@ -64,6 +64,7 @@ function createMysticSpores(x, y) {
 
 // Combined spore rain effect - BOTH rainbow and mystic spores together
 function createSporeRain(x, y) {
+    if (siteEffects.light) return;
     createRainbowSpores(x, y);
     createMysticSpores(x, y);
 }

@@ -1,0 +1,21 @@
+/* The light version (js/light.js): the page whole, and still. For small touch screens, small memories, data-saver and
+   reduced motion. Moving layers, blurs and glows are what a phone's memory goes to, so they go. */
+html.light-effects *:not(.reel *),
+html.light-effects *::before,
+html.light-effects *::after {
+    animation: none !important;
+    will-change: auto !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+}
+html.light-effects :is(.shader-bg, .hero-background, .pulse-beam, .hero-svg-instance, .electric-mycelium, .tech-cursor-dot, .tech-cursor-ring) { display: none !important; }
+html.light-effects .glitch-text::before,
+html.light-effects .glitch-text::after { content: none !important; }
+html.light-effects :is(.nav-link, .social-link, .cta-button, .skill-category, .blog-card, .portfolio-item) { backface-visibility: visible; }
+/* without their blur these need a ground of their own */
+html.light-effects .navigation { background: rgba(10, 8, 18, 0.97); }
+html.light-effects .modal { background: rgba(4, 3, 10, 0.96); }
+html.light-effects .modal-content { background: #14121f; }
+
+.light-choice { margin-top: 14px; }
+.light-choice[hidden] { display: none; }

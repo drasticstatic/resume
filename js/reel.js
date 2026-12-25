@@ -13,7 +13,8 @@
     const pauseBtn = reel.querySelector('[data-reel="pause"]');
     const inView = new Set();
     let current = 0;
-    let paused = false; // by the reader
+    const light = () => window.siteEffects?.light;
+    let paused = !!light(); // by the reader; in the light version the reader starts them
 
     reel.querySelector('.reel-controls').hidden = false;
     reel.querySelector('.reel-marks').hidden = false;
@@ -37,7 +38,13 @@
         obj.setAttribute('aria-hidden', 'true'); // the caption says what it shows
         obj.addEventListener('load', () => sync(slide));
         obj.data = slide.dataset.banner;
+        slide.keptDoor ||= [...stage.childNodes];
         stage.replaceChildren(obj);
+    }
+
+    // the light version keeps only the banner that is looked at
+    function unmount(slide) {
+        if (light() && slide.keptDoor) slide.querySelector('.reel-stage').replaceChildren(...slide.keptDoor);
     }
 
     function setPaused(value) {
@@ -72,6 +79,7 @@
                 show(slide);
             } else {
                 inView.delete(slide);
+                if (!entry.isIntersecting) unmount(slide);
             }
             sync(slide);
         });
@@ -92,5 +100,6 @@
     });
 
     document.addEventListener('visibilitychange', () => slides.forEach(sync));
+    if (paused) setPaused(true);
     show(slides[0]);
 })();

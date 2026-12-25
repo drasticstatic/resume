@@ -254,6 +254,7 @@ const HeroSVG = {
                 svgEl.style.height = '100%';
             }
 
+            container.dataset.effect = '';
             heroSection.appendChild(container);
         });
 
@@ -301,7 +302,5 @@ const HeroSVG = {
 };
 
 // Initialize when DOM is ready
-document.addEventListener('DOMContentLoaded', () => {
-    HeroSVG.init();
-});
+siteEffects.add(() => { HeroSVG.init(); });
 

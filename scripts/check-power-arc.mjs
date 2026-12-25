@@ -1,15 +1,15 @@
 // Measures power-user mode (js/power.js) through its whole arc, in headless Chromium.
 //   PLAYWRIGHT=/a/folder/node_modules node scripts/check-power-arc.mjs          about four minutes
-//   PLAYWRIGHT=/a/folder/node_modules node scripts/check-power-arc.mjs --real   also lives through the five minutes once
+//   PLAYWRIGHT=/a/folder/node_modules node scripts/check-power-arc.mjs --real   also lives through the whole arc once
 // Playwright is not part of this repository: point PLAYWRIGHT at a node_modules that has playwright-core and its browser.
 // Exit 1 if anything is over its limit.
 //
-//   figure   the moving figure alone, every ten seconds of the arc: no sampled point may ever pass a relative luminance
+//   figure   the moving figure alone, every few seconds of the arc: no sampled point may ever pass a relative luminance
 //            of 0.1, nor change by 0.1 or more. A flash (WCAG 2.3.1) needs a change of 0.1.
 //   words    the contrast of every word, against the figure at its brightest: 4.5:1, large words 3:1.
 //   width    no sideways overflow while the page sways.
 //   ways out Escape at the height leaves the plain page, with nothing left behind. Reduced motion: nothing moves.
-//   window   everything the browser draws, frame by frame, at nine places of the arc: never more than three flashes a second.
+//   window   everything the browser draws, frame by frame, at ten places of the arc: never more than three flashes a second.
 //   --real   from the click to the end by itself.
 import { createServer } from 'node:http';
 import { readFileSync } from 'node:fs';
@@ -72,7 +72,7 @@ async function luminance(page, w, h) {
     await page.addStyleTag({ content: 'body > *:not(.power-field) { display: none !important }' });
     const low = [], high = [];
     let top = 0, topAt = 0, frames = 0;
-    for (let s = 0; s < 300; s += 10) {
+    for (let s = 0; s < 190; s += s >= 55 && s < 100 ? 3 : 7) { // closer together around the height
         await at(page, s);
         for (let k = 0; k < 6; k++) {
             const l = await luminance(page, 320, 225); // blocks of 4 by 4 pixels, one pixel read in each: points, not means
@@ -132,7 +132,7 @@ for (const path of PAGES) {
     const page = await open(path);
     const plain = await page.evaluate(contrast, [10, 10, 10]);
     await page.evaluate(() => window.powerMode.toggle());
-    for (const [s, lit] of [[50, 0.53], [190, 1], [262, 0.45]]) {
+    for (const [s, lit] of [[23, 0.53], [78, 1], [152, 0.45]]) {
         await at(page, s);
         await page.waitForTimeout(400);
         const g = 10 + (88 - 10) * lit; // a grey of luminance 0.1, as much of it as is there at that second
@@ -156,18 +156,18 @@ const CLEAN = 'false,0,,0,';
     const page = await open('pages/about.html');
     await page.locator('.power-enter').focus();
     await page.keyboard.press('Enter');
-    await at(page, 190);
+    await at(page, 78);
     await page.waitForTimeout(1500);
     const moved = await page.evaluate(() => document.querySelectorAll('[style*="will-change: scale"]').length);
     await page.keyboard.press('Escape');
     const gone = await page.evaluate(left);
-    say(moved > 0 && gone === CLEAN, `ways out: Enter begins it, Escape at the height leaves nothing behind (${moved} pieces were moving)`);
+    say(moved > 0 && gone === CLEAN, `ways out: Enter begins it, Escape at the height leaves nothing behind (${moved} pieces were moving${gone === CLEAN ? '' : `; left: ${gone}`})`);
     await page.keyboard.press('Enter');
-    await at(page, 120);
+    await at(page, 60);
     await page.goto(base + 'index.html');
     await page.waitForTimeout(600);
     const on = await page.evaluate(() => window.powerMode.at);
-    say(on > 119 && on < 124, `next page: it goes on from where it was (120 s, then ${on?.toFixed(1)} s)`);
+    say(on > 59 && on < 64, `next page: it goes on from where it was (60 s, then ${on?.toFixed(1)} s)`);
     await page.close();
     const calm = await open('pages/about.html', { reducedMotion: 'reduce' });
     await calm.evaluate(() => { document.querySelector('#the-name').scrollIntoView(); window.powerMode.toggle(); });
@@ -179,7 +179,7 @@ const CLEAN = 'false,0,,0,';
 
 /* ---------- the whole window, frame by frame ---------- */
 {
-    // Every frame the browser draws, for four seconds at nine places of the arc and once on the plain page beside it.
+    // Every frame the browser draws, for four seconds at ten places of the arc and once on the plain page beside it.
     // One flash is a pair of opposing changes of 0.1 or more, the darker side below 0.8 (WCAG 2.3.1).
     const page = await open('pages/about.html');
     const cdp = await page.context().newCDPSession(page);
@@ -223,7 +223,7 @@ const CLEAN = 'false,0,,0,';
     const beside = await film();
     console.log(`     window: the plain page, for comparison: at most ${beside.most} flashes a second in any block (${beside.rate.toFixed(0)} frames a second)`);
     await page.evaluate(() => window.powerMode.toggle());
-    for (const s of [0, 40, 80, 120, 160, 190, 220, 250, 285]) {
+    for (const s of [0, 15, 28, 42, 58, 74, 88, 110, 135, 170]) {
         await at(page, s);
         const { most, blocks, rate } = await film();
         say(most <= 3, `window: at ${s} s at most ${most} flashes a second in any block of 20 by 20 px, ${blocks} blocks over; limit 3 (${rate.toFixed(0)} frames a second)`);
@@ -231,14 +231,14 @@ const CLEAN = 'false,0,,0,';
     await page.close();
 }
 
-/* ---------- the five minutes, lived through ---------- */
+/* ---------- the whole arc, lived through ---------- */
 if (process.argv.includes('--real')) {
     const page = await open('pages/about.html');
     await page.evaluate(() => window.powerMode.toggle());
     const from = Date.now();
-    while (Date.now() - from < 330000 && await page.evaluate(() => window.powerMode.at !== null)) await page.waitForTimeout(500);
+    while (Date.now() - from < 220000 && await page.evaluate(() => window.powerMode.at !== null)) await page.waitForTimeout(500);
     const seconds = (Date.now() - from) / 1000;
-    say(seconds > 295 && seconds < 320, `real: it ended by itself after ${seconds.toFixed(0)} s`);
+    say(seconds > 186 && seconds < 205, `real: it ended by itself after ${seconds.toFixed(0)} s`);
     say(await page.evaluate(left) === CLEAN, 'real: nothing is left behind');
     await page.waitForTimeout(500);
     console.log('     the bar says: ' + await page.evaluate(() => document.querySelector('.power-bar p')?.textContent));
