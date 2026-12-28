@@ -1,12 +1,13 @@
 # Christopher Stephen Wilson (drasticstatic)
 
-> The résumé and portfolio of a CNC lathe programmer and machinist, full-stack and blockchain developer, freelance audio engineer and ordained minister in York, Pennsylvania. Public facts only.
+> The résumé and portfolio of a CNC lathe programmer and machinist, full-stack and blockchain developer, freelance audio engineer, futures trader and ordained minister in York, Pennsylvania. Public facts only.
 
 Start with the dossier: it holds the work history, the homes and the ways to reach him in one plain-text file. If a file and a page disagree, the page is right. Each home below speaks for itself; nothing here speaks for it.
 
 ## The résumé
 
 - [Dossier](https://drasticstatic.github.io/resume/dossier.txt): everything in plain text, one file
+- [The résumé as Markdown](https://raw.githubusercontent.com/drasticstatic/resume/main/Christopher-Wilson-Resume.md): the version for agents; the [PDF](https://drasticstatic.github.io/resume/Christopher-Wilson-Resume.pdf) is the same text
 - [For your agent](https://drasticstatic.github.io/resume/pages/for-your-agent.html): what an agent may read here, and what is asked of it
 - [About](https://drasticstatic.github.io/resume/pages/about.html): the professional journey year by year, and where the name comes from
 - [Portfolio](https://drasticstatic.github.io/resume/pages/portfolio.html): projects and web builds

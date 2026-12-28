@@ -55,6 +55,9 @@
     box-shadow: 0 0 0 4px rgba(0, 255, 255, 0.2);
 }
 
+/* "Lost?" is a link that looks like the button beside it */
+a.action-btn, a.lost-btn { line-height: normal; text-decoration: none; }
+
 .donate-btn-top {
     border-color: rgba(255, 0, 128, 0.6);
 }
@@ -1317,6 +1320,21 @@
     transform: translateY(-2px);
     box-shadow: 0 6px 20px rgba(0, 255, 255, 0.6);
 }
+
+/* the two résumés, side by side, and the Markdown for agents under them */
+.resume-buttons, .resume-row { flex-wrap: wrap; }
+.resume-btn { min-height: 44px; }
+.resume-btn.view-btn { background: #0b2b33; animation: none; }
+.resume-btn.view-btn:hover { background: #12505c; }
+.resume-btn.resume-btn--legacy { background: #34122a; border-color: rgba(255, 92, 173, 0.6); color: #ffb3da; }
+.resume-md { flex-basis: 100%; font-size: 1rem; color: #c9d6ff; text-decoration: underline; text-underline-offset: 4px; }
+.resume-md:hover { color: #fff; }
+.resume-modal-content h2 { margin: 0 0 18px; text-align: center; color: #fff; }
+.resume-row { display: flex; justify-content: center; gap: 12px; margin: 0 0 16px; }
+.resume-row .resume-btn.is-shown { background: #00d5e6; border-color: #00d5e6; color: #061018; }
+.resume-note { max-width: 62ch; margin: 0 auto 18px; text-align: center; color: #dcdce4; }
+.resume-note a { color: #7fe9ff; }
+.resume-modal-content iframe { display: block; width: 100%; height: 62vh; margin: 0 0 20px; border: 1px solid #3c5566; border-radius: 8px; background: #fff; }
 
 .social-circle {
     animation: breathing 6s ease-in-out infinite;

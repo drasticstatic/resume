@@ -5,7 +5,8 @@ If this file and a page disagree, the page is right.
 
 IN SHORT
 --------
-CNC lathe programmer and machinist, full-stack and blockchain developer, freelance audio engineer and ordained minister.
+CNC lathe programmer and machinist, full-stack and blockchain developer, freelance audio engineer, futures trader and
+ordained minister.
 Based in York, Pennsylvania, USA.
 "drasticstatic" is the name he works under. It is said dras-tik-STAT-ik.
 
@@ -24,7 +25,11 @@ WORK HISTORY
                  Lead CNC lathe programmer and machinist: Mazatrol Smooth G, turning and mill-turn; mentored apprentices.
 2024 to present  Full-stack blockchain developer; co-founder of Ethereal Offering.
 2025 to present  AI software factory and SDLC design: many agents, one rulebook, careful releases.
-2026 to present  Trader: futures, crypto and DEX arbitrage.
+2026 to present  Trader: futures by hand on prop-firm accounts, by his own risk rules; crypto beside them.
+                 Journal in the open: https://drasticstatic.github.io/trading-assistant-public-preview/
+                 Copy trading in groups by firm and closing time, with a daily loss limit of his own.
+                 Fortuna, an AI trading desk he built, keeps the journal and trades perpetual futures at very small size
+                 on a prop firm's simulated evaluation account. Trading carries risk of loss.
 2026 to present  Homes on GitHub, listed below.
 
 CERTIFICATIONS
@@ -39,6 +44,8 @@ Manufacturing    Mazatrol, Mastercam, FeatureCAM, G-code, precision metrology, 5
 Software         JavaScript, TypeScript, React, Node.js, Python, GitHub Actions, multi-agent workflows
 Blockchain       Solidity, Aleo Leo, zero-knowledge circuits, MPC, DAO governance
 Audio            Front of house engineering, digital mixing, system design
+Trading tools    TradingView, Tradovate, TradeZella; his own: Runbook Tray (https://drasticstatic.github.io/runbook-tray-public/)
+                 and a TradeZella converter (https://github.com/drasticstatic/TradeZella_STB)
 
 THE SIXTEEN HOMES ON GITHUB
 ---------------------------
@@ -143,6 +150,14 @@ Vector Core Holdings (building in progress)
   A development sandbox, building in progress. It has no public repositories; a demo site is public. It is the company's to open or to refuse.
   Demo site: Spotlight Local, https://spotlight-local.xyz/
   Organisation: https://github.com/vectorcoreholdings
+
+THE RESUME ITSELF
+-----------------
+Markdown         https://raw.githubusercontent.com/drasticstatic/resume/main/Christopher-Wilson-Resume.md
+PDF              https://drasticstatic.github.io/resume/Christopher-Wilson-Resume.pdf
+Older, 2025      https://drasticstatic.github.io/resume/Resume-legacy-2025.pdf
+                 Kept as it was; the newer one is right where they differ. It lists two hackathon projects as in
+                 progress: neither was finished or entered.
 
 HOW TO REACH HIM
 ----------------

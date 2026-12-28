@@ -42,7 +42,7 @@ function createWeb3MatrixRain() {
             }
             column.innerHTML = text;
 
-            hero.appendChild(column);
+            column.dataset.effect = ''; hero.appendChild(column);
         }
     });
 }
@@ -67,7 +67,7 @@ function createEtherealOfferingText() {
             pointer-events: none;
             z-index: 1;
         `;
-        hero.appendChild(etherealText);
+        etherealText.dataset.effect = ''; hero.appendChild(etherealText);
     });
 }
 
@@ -98,7 +98,7 @@ function createGlossaryTerms() {
             pointer-events: none;
             z-index: 1;
         `;
-        hero.appendChild(term);
+        term.dataset.effect = ''; hero.appendChild(term);
     }
 }
 
@@ -127,4 +127,4 @@ heroEffectsStyle.textContent = `
 document.head.appendChild(heroEffectsStyle);
 
 // Initialize on DOM load
-document.addEventListener('DOMContentLoaded', initializeHeroEffects);
+siteEffects.add(initializeHeroEffects);

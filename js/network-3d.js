@@ -148,6 +148,10 @@ class MycelialNetwork3D {
         this.animationId = requestAnimationFrame(() => this.animate());
     }
 
+    // one moving canvas at a time: it stands still while power-user mode draws its own
+    rest() { cancelAnimationFrame(this.animationId); this.animationId = null; }
+    go() { if (!this.animationId) this.animate(); }
+
     mount(container = document.body) {
         container.insertBefore(this.canvas, container.firstChild);
     }
@@ -166,13 +170,16 @@ function initMycelialNetwork() {
         return;
     }
 
-    window.mycelialNetwork = new MycelialNetwork3D();
-    window.mycelialNetwork.mount();
+    const network = window.mycelialNetwork = new MycelialNetwork3D();
+    network.mount();
+    let soft = false;
+    const power = (e) => { if (e.detail) network.rest(); else if (!soft) network.go(); };
+    window.addEventListener('resume:power', power);
+    if (document.documentElement.classList.contains('power')) network.rest();
+    return {
+        soft() { soft = true; network.rest(); },
+        stop() { window.removeEventListener('resume:power', power); network.destroy(); window.mycelialNetwork = null; },
+    };
 }
 
-if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', initMycelialNetwork, { once: true });
-} else {
-    initMycelialNetwork();
-}
-
+siteEffects.add(initMycelialNetwork);

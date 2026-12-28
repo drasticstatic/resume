@@ -81,6 +81,34 @@
     outline-offset: 4px;
 }
 
+/* The X stays in reach: it lies above the text (#modal-body, 10002) and keeps its place at the top while a long window
+   scrolls. The rule for all buttons in a window (.modal-content button, below) used to win over .close and put the X
+   under the text, where no click arrived (and js/web3-effects.js wrote the same onto it as a style). scripts/check-modals.mjs presses it in every window. */
+.modal-content .close {
+    position: sticky;
+    top: 12px;
+    right: auto;
+    z-index: 10003;
+    width: 44px;
+    height: 44px;
+    margin: -28px -28px 0 12px;
+    opacity: 1;
+    color: #fff;
+    background: #2a1a4a;
+    box-shadow: 0 0 0 1px #8b5cf6;
+}
+
+.modal-content .close:hover,
+.modal-content .close:focus { background: #5b2fb0; }
+
+@media (max-width: 768px) {
+    .modal-content .close { margin: -8px -4px 0 10px; }
+}
+
+/* The moving light of .liquid-glass is twice as wide as the window and a window may not clip (the X is sticky), so it
+   lay over everything outside and took the clicks meant to close. It stays inside now, and takes no click. */
+.modal-content.liquid-glass::before { inset: 0; width: auto; height: auto; border-radius: inherit; animation: none; pointer-events: none; }
+
 /* Enhanced Modal Content Styles */
 .project-modal-header {
     text-align: center;

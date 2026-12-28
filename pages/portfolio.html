@@ -26,6 +26,8 @@
     <link href="../css/spark.css" rel="stylesheet">
     <link href="../css/people.css" rel="stylesheet">
     <link href="../css/power.css" rel="stylesheet">
+    <link href="../css/light.css" rel="stylesheet">
+    <script src="../js/light.js"></script>
     <link href="../css/give.css" rel="stylesheet">
 </head>
 
@@ -35,9 +37,9 @@
         <button class="action-btn donate-btn-top" onclick="openDonateModal()">
             <i class="fas fa-heart"></i>
         </button>
-        <button class="action-btn lost-btn-top" onclick="window.location.href='404.html'">
-            <i class="fas fa-compass"></i>
-        </button>
+        <a class="action-btn lost-btn-top" href="https://drasticstatic.github.io/404?teach" data-lost aria-label="Lost?">
+            <i class="fas fa-compass" aria-hidden="true"></i>
+        </a>
     </div>
 
     <!-- Top-right connect button -->
@@ -67,7 +69,7 @@
                 <li><a href="resources.html" class="nav-link heartbeat"><i class="fas fa-book heartbeat"></i> Resources</a></li>
                 <li><a href="contact.html" class="nav-link heartbeat"><i class="fas fa-envelope heartbeat"></i> Contact</a></li>
                 <li class="mobile-hamburger-only"><button class="nav-link heartbeat" onclick="openDonateModal()" style="background: none; border: none; cursor: pointer;"><i class="fas fa-heart heartbeat" style="color: #ff0080;"></i> Donate</button></li>
-                <li class="mobile-hamburger-only"><a href="404.html" class="nav-link heartbeat"><i class="fas fa-compass heartbeat" style="color: #8a2be2;"></i> Lost?</a></li>
+                <li class="mobile-hamburger-only"><a href="https://drasticstatic.github.io/404?teach" data-lost class="nav-link heartbeat"><i class="fas fa-compass heartbeat" style="color: #8a2be2;"></i> Lost?</a></li>
                 <li class="mobile-hamburger-only wallet-menu-item"><button class="nav-link heartbeat wallet-status-badge disconnected" onclick="connectWallet()" style="background: none; border: 1px solid rgba(255, 100, 100, 0.3); cursor: pointer;"><i class="fas fa-wallet heartbeat"></i> <span class="wallet-status-text">Connect</span></button></li>
             </ul>
             <div class="nav-social">
@@ -181,7 +183,7 @@
                 <div class="project-card">
                     <div class="project-icon">⚡</div>
                     <h3>DEX Arbitrage Scanner & Treasury Agent</h3>
-                    <p>Automated treasury management system with cross-DEX arbitrage capabilities and real-time profit optimization.</p>
+                    <p>A scanner that watches prices across decentralized exchanges, and a design for a treasury agent. A study so far: it watches and records.</p>
                     <div class="project-tags">
                         <span class="tag" onclick="openGlossary('defi')">DeFi</span>
                         <span class="tag" onclick="openGlossary('arbitrage')">Arbitrage</span>
@@ -212,8 +214,8 @@
 
                 <div class="project-card">
                     <div class="project-icon">🌐</div>
-                    <h3>Multi-Chain Hackathon Architecture</h3>
-                    <p>Cross-chain interoperability system designed for Mantle, Cosmos, TON, ASI, Chainlink, zkID, and Aleo integration.</p>
+                    <h3>Multi-Chain Architecture, on Paper</h3>
+                    <p>Notes toward one system across Mantle, Cosmos, TON, ASI, Chainlink, zkID and Aleo. An idea explored in writing; never built.</p>
                     <div class="project-tags">
                         <span class="tag" onclick="openGlossary('cosmos')">Cosmos</span>
                         <span class="tag" onclick="openGlossary('mantle')">Mantle</span>
@@ -389,7 +391,7 @@
                 <div class="project-card">
                     <div class="project-icon">📈</div>
                     <h3>Trading Assistant (Fortuna)</h3>
-                    <p>A live, multi-agent AI trading accountability system — wealth warden, session analyst, and coaching companion for futures and crypto futures operations.</p>
+                    <p>An AI desk that keeps my futures journal in the open, and trades perpetual futures at very small size on a simulated evaluation account. <em>Trading carries risk of loss.</em></p>
                     <div class="project-tags">
                         <span class="tag" onclick="openGlossary('agent')">AI Agent</span>
                         <span class="tag">Multi-Agent System</span>
@@ -398,6 +400,33 @@
                         <button onclick="openProjectModal('trading-assistant-project')">Details</button>
                         <a href="https://drasticstatic.github.io/trading-assistant-public-preview/" target="_blank">Live Site</a>
                         <a href="https://github.com/drasticstatic/trading-assistant-public-preview" target="_blank"><i class="fab fa-github"></i> Code</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-icon">🛰️</div>
+                    <h3>Runbook Tray</h3>
+                    <p>A Mac menu-bar app that shows the checks you choose. One of mine counts the days each trading account has left before its firm closes it for inactivity. No account, and it sends nothing anywhere.</p>
+                    <div class="project-tags">
+                        <span class="tag">macOS</span>
+                        <span class="tag">Python</span>
+                    </div>
+                    <div class="project-actions">
+                        <a href="https://drasticstatic.github.io/runbook-tray-public/" target="_blank" rel="noopener">Live Site</a>
+                        <a href="https://github.com/drasticstatic/runbook-tray-public" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-icon">📊</div>
+                    <h3>TradeZella to SmartTraderAI</h3>
+                    <p>A small Python tool: it turns a TradeZella export into SmartTraderAI's import format and writes it to a Google Sheet, by drag and drop on a Mac.</p>
+                    <div class="project-tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">Trading Journal</span>
+                    </div>
+                    <div class="project-actions">
+                        <a href="https://github.com/drasticstatic/TradeZella_STB" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
                     </div>
                 </div>
 
@@ -1104,9 +1133,9 @@
                     <a class="donate-btn" href="../give.html" data-give-window>
                         <i class="fas fa-heart" aria-hidden="true"></i> Ways to give
                     </a>
-                    <button class="lost-btn" onclick="window.location.href='../pages/404.html'">
-                        <i class="fas fa-compass"></i> Lost?
-                    </button>
+                    <a class="lost-btn" href="https://drasticstatic.github.io/404?teach" data-lost>
+                        <i class="fas fa-compass" aria-hidden="true"></i> Lost?
+                    </a>
                 </div>
             </div>
             
@@ -1134,12 +1163,7 @@
         </div>
     </div>
 
-    <!-- Web3Auth SDK -->
-    <script src="https://cdn.jsdelivr.net/npm/@web3auth/ethereum-provider@8.0.1/dist/ethereumProvider.umd.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/@web3auth/modal@8.0.1/dist/modal.umd.min.js"></script>
 
-    <!-- Lucide Icons -->
-    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
 
     <script src="../js/resume.js"></script>
     <script src="../js/modal.js"></script>
@@ -1157,9 +1181,6 @@
     <script src="../js/power.js"></script>
 
     <script>
-        if (typeof lucide !== 'undefined') {
-            lucide.createIcons();
-        }
 
         // Matrix code rain effect
         function createMatrixRain() {

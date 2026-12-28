@@ -10,6 +10,7 @@ function initTechCursor() {
     let mouseX = 0, mouseY = 0;
     let dotX = 0, dotY = 0;
     let ringX = 0, ringY = 0;
+    let frame = 0;
 
     document.addEventListener('mousemove', (e) => {
         mouseX = e.clientX;
@@ -27,9 +28,11 @@ function initTechCursor() {
         ring.style.left = ringX - 20 + 'px';
         ring.style.top = ringY - 20 + 'px';
 
-        requestAnimationFrame(animate);
+        frame = requestAnimationFrame(animate);
     }
     animate();
+    const gone = () => { cancelAnimationFrame(frame); dot.remove(); ring.remove(); };
+    return { soft: gone, stop: gone };
 }
 
 // Magnetize Button Effect
@@ -201,7 +204,7 @@ function initTooltips() {
 
 // Initialize all effects
 document.addEventListener('DOMContentLoaded', () => {
-    initTechCursor();
+    siteEffects.add(initTechCursor);
     initMagnetizeButtons();
     initTooltips();
 

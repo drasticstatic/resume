@@ -33,7 +33,7 @@ class PsychedelicEffects {
                 mouseTrail.shift();
             }
 
-            this.updateTrail(mouseTrail);
+            if (!siteEffects.light && !siteEffects.soft) this.updateTrail(mouseTrail);
         });
     }
 
@@ -99,6 +99,7 @@ class PsychedelicEffects {
             pointer-events: none;
             z-index: -1;
         `;
+        particleContainer.dataset.effect = '';
         document.body.appendChild(particleContainer);
 
         for (let i = 0; i < 50; i++) {
@@ -314,6 +315,7 @@ function toggleCard(element) {
 
 // Create spore rain confetti shower effect
 function createSporeRain(x, y) {
+    if (siteEffects.light) return;
     if (!x || !y) {
         x = window.innerWidth / 2;
         y = window.innerHeight / 2;
@@ -353,6 +355,7 @@ function createSporeRain(x, y) {
 
 // Enhanced floating blockchain code
 function createFloatingCode() {
+    if (document.hidden) return;
     const codeSnippets = [
         'pragma solidity ^0.8.0;',
         'contract EtherealOffering {',
@@ -428,6 +431,7 @@ function createFloatingCode() {
     snippet.style.setProperty('--end-x', endX + 'px');
     snippet.style.setProperty('--end-y', endY + 'px');
     
+    snippet.dataset.effect = '';
     document.body.appendChild(snippet);
     
     setTimeout(() => {
@@ -520,6 +524,7 @@ function createMycelialNetwork() {
         network.appendChild(mainHypha);
     }
     
+    network.dataset.effect = '';
     document.body.appendChild(network);
     
     // Dense footer networks
@@ -602,6 +607,7 @@ function createMycelialNetwork() {
             animation: rainbowShift 6s ease-in-out infinite ${i * 0.1}s;
             transition: transform 0.3s ease-out, filter 0.3s ease-out;
         `;
+        footerHypha.dataset.effect = '';
         document.body.appendChild(footerHypha);
     }
     
@@ -745,13 +751,14 @@ function createBlockchainChain() {
             opacity: ${0.8 - (index * 0.1)};
         `;
         
+        cube.dataset.effect = '';
         document.body.appendChild(cube);
     });
 }
 
 // Initialize effects when DOM is loaded
 document.addEventListener('DOMContentLoaded', () => {
-    new PsychedelicEffects();
+    siteEffects.add(() => { new PsychedelicEffects(); });
     new Web3Simulator();
     
     // Add universal spore drop effects to all interactive elements
@@ -769,6 +776,8 @@ document.addEventListener('DOMContentLoaded', () => {
     window.createSporeRain = createSporeRain;
     
 
+    // Everything from here to the falling code is decoration: js/light.js says when, and whether, it starts
+    siteEffects.add(() => {
     // Create blockchain chain visualization
     createBlockchainChain();
     
@@ -792,6 +801,7 @@ document.addEventListener('DOMContentLoaded', () => {
             opacity: 0.5;
             animation: rainbowShift 10s ease-in-out infinite ${Math.random() * 5}s;
         `;
+        testHypha.dataset.effect = '';
         document.body.appendChild(testHypha);
     }
     
@@ -832,6 +842,7 @@ document.addEventListener('DOMContentLoaded', () => {
             greenHypha.appendChild(branch);
         }
         
+        greenHypha.dataset.effect = '';
         document.body.appendChild(greenHypha);
     }
     
@@ -851,13 +862,16 @@ document.addEventListener('DOMContentLoaded', () => {
     }, 100);
     
     // Start floating code effect
-    setInterval(createFloatingCode, 1500);
+    const falling = setInterval(createFloatingCode, 1500);
     
     // Create initial burst of floating code
     for (let i = 0; i < 5; i++) {
         setTimeout(() => createFloatingCode(), i * 400);
     }
-    
+    const still = () => clearInterval(falling);
+    return { soft: still, stop: still };
+    });
+
     // Make all timeline cards expandable
     document.querySelectorAll('.timeline-item').forEach((item, index) => {
         if (index > 0) { // Skip first one that's already expandable
@@ -889,7 +903,7 @@ document.addEventListener('DOMContentLoaded', () => {
     let lastScrollPercent = 0;
     
     window.addEventListener('scroll', function() {
-        if (scrollTimeout) return;
+        if (scrollTimeout || siteEffects.light) return;
         scrollTimeout = setTimeout(() => {
             const scrollPercent = Math.min(window.scrollY / 1000, 1);
             const mycelialElements = document.querySelectorAll('.mycelial-network');
@@ -898,13 +912,8 @@ document.addEventListener('DOMContentLoaded', () => {
                 // Increase overall opacity
                 element.style.opacity = 0.3 + (scrollPercent * 0.5);
                 
-                // Enhance rainbow intensity on scroll
-                const hyphae = element.querySelectorAll('div');
-                hyphae.forEach((hypha, index) => {
-                    const intensity = 0.5 + (scrollPercent * 0.4);
-                    const hue = (index * 25 + Date.now() / 100) % 360;
-                    hypha.style.filter = `brightness(${1 + scrollPercent}) saturate(${1.5 + scrollPercent})`;
-                });
+                // Enhance rainbow intensity on scroll: once, on the whole, not on each of its hundreds of threads
+                if (element.children.length) element.style.filter = `brightness(${1 + scrollPercent}) saturate(${1.5 + scrollPercent})`;
                 
                 // Add visible scroll growth
                 if (Math.abs(scrollPercent - lastScrollPercent) > 0.03) {
@@ -926,7 +935,11 @@ document.addEventListener('DOMContentLoaded', () => {
                         transition: transform 0.3s ease-out, filter 0.3s ease-out;
                         opacity: 0;
                     `;
+                    scrollHypha.dataset.effect = '';
                     document.body.appendChild(scrollHypha);
+                    // These were never taken away: every scroll left more of them, each a layer of its own
+                    const old = document.querySelectorAll('.scroll-hypha');
+                    if (old.length > 12) old[0].remove();
                     
                     // Animate growth
                     setTimeout(() => {
@@ -949,6 +962,7 @@ document.addEventListener('DOMContentLoaded', () => {
             modal.style.pointerEvents = 'auto';
         });
         
+        siteEffects.add(() => {
         // Add mycelial networks to modals
         document.querySelectorAll('.modal-content').forEach(modal => {
             if (!modal.querySelector('.modal-mycelium')) {
@@ -1007,14 +1021,16 @@ document.addEventListener('DOMContentLoaded', () => {
                     modalNetwork.appendChild(mainHypha);
                 }
                 
+                modalNetwork.dataset.effect = '';
                 modal.appendChild(modalNetwork);
             }
+        });
         });
         
         // Restore modal functionality
         setTimeout(() => {
             // Fix all modal buttons and links
-            document.querySelectorAll('.modal button, .modal a, .copy-btn, .donate-option button').forEach(el => {
+            document.querySelectorAll('.modal button:not(.close), .modal a, .copy-btn, .donate-option button').forEach(el => {
                 el.style.pointerEvents = 'auto';
                 el.style.position = 'relative';
                 el.style.zIndex = '1000';
@@ -1032,7 +1048,7 @@ document.addEventListener('DOMContentLoaded', () => {
         }, 1000);
         
         // Fix all modal interactive elements
-        const interactiveElements = document.querySelectorAll('.modal button, .modal a, .modal input, .donate-option, .copy-btn, .btn-primary, .btn-secondary, [onclick]');
+        const interactiveElements = document.querySelectorAll('.modal button:not(.close), .modal a, .modal input, .donate-option, .copy-btn, .btn-primary, .btn-secondary, [onclick]');
         interactiveElements.forEach(el => {
             el.style.pointerEvents = 'auto';
             el.style.zIndex = '1000';
@@ -1093,10 +1109,6 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     };
     
-    // Initialize Lucide icons if available
-    if (typeof lucide !== 'undefined') {
-        lucide.createIcons();
-    }
     
     // Add some fun console messages
     console.log('%c🍄 Welcome to the Mycelial Web! 🍄', 'color: #ff0080; font-size: 20px; font-weight: bold;');

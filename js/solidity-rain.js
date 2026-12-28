@@ -35,6 +35,7 @@ function createSolidityRain() {
                 contain: layout style;
             `;
 
+            word.dataset.effect = '';
             container.appendChild(word);
         }
     });
@@ -61,4 +62,4 @@ solidityStyle.textContent = `
 document.head.appendChild(solidityStyle);
 
 // Initialize on DOM load
-document.addEventListener('DOMContentLoaded', createSolidityRain);
+siteEffects.add(createSolidityRain);

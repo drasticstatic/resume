@@ -68,7 +68,7 @@ between('index.html', '<p class="reel-note">', '</p>', note);
 between('index.html', '<!-- homes:slides (scripts/build-homes.mjs) -->\n', '                    <!-- homes:slides end -->', slides + '\n');
 between('index.html', '<!-- homes:marks (scripts/build-homes.mjs) -->\n', '                    <!-- homes:marks end -->', marks + '\n');
 between('index.html', '<span class="reel-count" aria-live="polite">', '</span>', `1 of ${homes.length}`);
-between('dossier.txt', 'THE SIXTEEN HOMES ON GITHUB\n---------------------------\n', '\n\nHOW TO REACH HIM\n', '\n' + plain);
+between('dossier.txt', 'THE SIXTEEN HOMES ON GITHUB\n---------------------------\n', '\n\nTHE RESUME ITSELF\n', '\n' + plain);
 between('llms.txt', '## The sixteen homes on GitHub\n\n', '\n\n## How to reach him\n', links);
 
 homes.filter((h) => h.photo).forEach((h) => { if (!read('index.html').includes(h.photo.file)) problems.push(`${h.name}: the homepage does not show ${h.photo.file}`); });

@@ -14,7 +14,9 @@
     const OFF_KEY = 'resume.spark.off'; // localStorage: the reader turned it off
     const LEFT_KEY = 'resume.spark.left'; // sessionStorage: when a link to another page of this site was followed
     const SVG = 'http://www.w3.org/2000/svg';
-    const still = window.matchMedia('(prefers-reduced-motion: reduce)');
+    // the light version (js/light.js) holds the spark still too: one drawing
+    const asks = window.matchMedia('(prefers-reduced-motion: reduce)');
+    const still = { get matches() { return asks.matches || !!window.siteEffects?.light; }, addEventListener(kind, f) { asks.addEventListener(kind, f); window.addEventListener('resume:light', f); } };
     const wait = (ms) => new Promise((done) => setTimeout(done, ms));
 
     // Storage can be refused (private windows, blocked cookies); the spark then simply forgets.

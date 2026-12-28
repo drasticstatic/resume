@@ -1,4 +1,4 @@
-/* Power-user mode (js/power.js): the site over a sound figure, in an arc of five minutes. All of it hangs on html.power,
+/* Power-user mode (js/power.js): the site over a sound figure, in an arc of about three minutes. All of it hangs on html.power,
    so the plain site is untouched. js/power.js writes --lit, from 0 (the plain site) to 1 (the figure fully there) and back
    to 0; everything below is mixed by it, so nothing switches at once. The figure's light has a ceiling (relative
    luminance 0.1); the text colours here are chosen against it. */
@@ -90,7 +90,7 @@ html.power .glitch-text::after {
 }
 
 /* long reading stands on a darker pane, so the lines behind it do not run through the words */
-html.power :is(.story-content, .name-told, .name-entry, .mission-statement, .value-item, .achievement-item) {
+html.power :is(.story-content, .name-told, .name-part, .name-given, .name-love, .mission-statement, .value-item, .achievement-item) {
     --pane: rgb(7 2 28 / calc(var(--lit) * 0.74));
     box-shadow: 0 0 34px 20px var(--pane), inset 0 0 0 100vmax var(--pane);
 }
@@ -100,12 +100,12 @@ html.power .skill-core { background-color: rgb(7 2 28 / calc(var(--lit) * 0.66))
 html.power .section.cta-section { box-shadow: inset 0 0 0 100vmax rgb(7 2 28 / calc(var(--lit) * 0.45)); }
 html.power .desk-view { background: color-mix(in srgb, rgba(7, 2, 28, 0.88) calc(var(--lit) * 100%), #14141c); }
 
-/* Words whose own colours are too dark over the figure, lifted until every one reads (4.5:1, large 3:1): over a minute on
-   the way in, over a minute on the way out. js/power.js finds them by --power-lift. */
+/* Words whose own colours are too dark over the figure, lifted until every one reads (4.5:1, large 3:1): in half a
+   minute on the way in, over a minute on the way out. js/power.js finds them by --power-lift. */
 html.power :is(.magnetize-btn, .magnetize-btn *, .planet-icon, .planet-label, .skill-tag, .category-btn, .post-category, .lost-btn, .glossary-content code, .subtitle-glow, .hero-subtitle, .highlight-glow, .spark-hint, .power-note, .give-page a, .agent-page a, main em, main strong, .glossary-hero p, .glossary-hero span, .resume-btn, .read-more, .back-btn, .glossary-btn, .tl-aside, .insight-title, .skills-subtitle, .core-label, main cite) {
     --power-lift: 1;
     transition-property: color, -webkit-text-fill-color, opacity !important;
-    transition-duration: 70s !important;
+    transition-duration: var(--power-over, 28s) !important;
     transition-timing-function: var(--power-back, cubic-bezier(0.2, 0.6, 0.4, 1)) !important;
 }
 html.power:not(.power-ebb) :is(.magnetize-btn, .magnetize-btn *, .planet-icon, .planet-label, .skill-tag, .category-btn, .post-category, .lost-btn, .glossary-content code, .subtitle-glow, .hero-subtitle, .highlight-glow, .spark-hint, .power-note, .give-page a, .agent-page a, main em, main strong, .glossary-hero p, .glossary-hero span, .resume-btn, .read-more, .back-btn, .glossary-btn, .tl-aside, .insight-title, .skills-subtitle, .core-label, main cite) {
@@ -114,9 +114,11 @@ html.power:not(.power-ebb) :is(.magnetize-btn, .magnetize-btn *, .planet-icon, .
     opacity: 1 !important;
 }
 /* on the way back the words keep their light while the figure still has some of its own */
-html.power-ebb { --power-back: cubic-bezier(0.7, 0, 0.9, 0.4); }
+html.power-ebb { --power-over: 70s; --power-back: cubic-bezier(0.7, 0, 0.9, 0.4); }
 @media (prefers-reduced-motion: reduce) {
     html.power.power.power *, html.power.power.power *::before, html.power.power.power *::after { --power-lift: initial; transition: none !important; animation: none !important; }
 }
+
+html.light-effects.power.power *, html.light-effects.power.power *::before, html.light-effects.power.power *::after { --power-lift: initial; transition: none !important; }
 
 @media print { .power-field, .power-bar { display: none; } }

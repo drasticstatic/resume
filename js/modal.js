@@ -5,7 +5,6 @@ class Modal {
         this.modalBody = document.getElementById('modal-body');
         this.closeBtn = document.querySelector('.close');
         this.modalContent = document.querySelector('.modal-content');
-        this.touchStartTarget = null;
         this.previouslyFocusedElement = null;
         this.modalHeadingId = 'modal-heading';
 
@@ -21,60 +20,16 @@ class Modal {
             this.modalContent.setAttribute('tabindex', '-1');
         }
 
-        // Close modal when clicking the X
-        if (this.closeBtn) {
-            this.closeBtn.addEventListener('click', (e) => {
-                e.preventDefault();
-                e.stopPropagation();
-                this.close();
-            });
+        // Close with the X
+        this.closeBtn?.addEventListener('click', () => this.close());
 
-            // Touch support for close button
-            this.closeBtn.addEventListener('touchend', (e) => {
-                e.preventDefault();
-                e.stopPropagation();
-                this.close();
-            }, { passive: false });
-        }
-
-        // Close modal when clicking outside (on the modal backdrop)
+        // Close with a click or a tap outside. The press has to begin outside too: letting go there after marking
+        // words, or after scrolling with a finger, closes nothing.
         if (this.modal) {
-            // Track touch start to verify tap on backdrop
-            this.modal.addEventListener('touchstart', (event) => {
-                this.touchStartTarget = event.target;
-            }, { passive: true });
-
-            // Close on touchend if both start and end were on modal backdrop
-            this.modal.addEventListener('touchend', (event) => {
-                // Close if touch is outside modal content
-                const modalContent = this.modal.querySelector('.modal-content');
-                if (modalContent && !modalContent.contains(event.target)) {
-                    event.preventDefault();
-                    this.close();
-                }
-                this.touchStartTarget = null;
-            }, { passive: false });
-
-            // Mouse click for desktop - check if click is on the modal backdrop itself
+            let pressed = null;
+            this.modal.addEventListener('pointerdown', (event) => { pressed = event.target; });
             this.modal.addEventListener('click', (event) => {
-                // Only close if clicking directly on the modal backdrop (not its children)
-                if (event.target === this.modal) {
-                    this.close();
-                }
-            });
-
-            // Also add mousedown tracking for better UX
-            this.modal.addEventListener('mousedown', (event) => {
-                if (event.target === this.modal) {
-                    this.modal.dataset.clickedBackdrop = 'true';
-                }
-            });
-
-            this.modal.addEventListener('mouseup', (event) => {
-                if (event.target === this.modal && this.modal.dataset.clickedBackdrop === 'true') {
-                    this.close();
-                }
-                delete this.modal.dataset.clickedBackdrop;
+                if (event.target === this.modal && pressed === this.modal) this.close();
             });
         }
 
@@ -180,6 +135,7 @@ class Modal {
         `;
         this.modalBody.innerHTML = content + closeButtonHtml;
         this.modal.style.display = 'block';
+        this.modal.scrollTop = 0;
         this.modal.setAttribute('aria-hidden', 'false');
         document.body.style.overflow = 'hidden';
 
@@ -258,6 +214,16 @@ document.addEventListener('DOMContentLoaded', () => {
     if (modalContent) {
         modalContent.classList.add('liquid-glass');
     }
+});
+
+// data-depth="x" on a button opens the text kept on the page in #depth-x
+document.addEventListener('click', (e) => {
+    const button = e.target.closest?.('button[data-depth]');
+    const depth = button && document.getElementById(`depth-${button.dataset.depth}`);
+    if (!depth || !window.modalInstance) return;
+    button.focus({ preventScroll: true }); // Safari does not focus a button on click; close() gives the focus back here
+    window.modalInstance.open(`<div class="${depth.className}">${depth.innerHTML}</div>`);
+    document.querySelector('.modal-content').style.maxWidth = '720px';
 });
 
 // Utility functions for opening specific modals
@@ -357,17 +323,14 @@ function openProjectModal(projectId) {
                 </div>
                 
                 <div class="project-description">
-                    <p>Automated treasury management system with cross-DEX arbitrage capabilities and real-time profit optimization. Scans multiple decentralized exchanges for price discrepancies and executes profitable trades while managing treasury assets through auto-compounding strategies.</p>
+                    <p>A scanner that watches prices across decentralized exchanges and writes down the differences, and a design for an agent that would look after a treasury. It is a study: it watches and records. Trading carries risk of loss.</p>
                 </div>
                 
-                <h4>⚡ Key Features:</h4>
+                <h4>⚡ What it is made for:</h4>
                 <ul>
-                    <li><strong>Cross-DEX arbitrage detection</strong> - Real-time price monitoring across exchanges</li>
-                    <li><strong>Real-time profit optimization</strong> - Automated execution when thresholds met</li>
-                    <li><strong>Treasury auto-compounding</strong> - Reinvest profits for exponential growth</li>
-                    <li><strong>Multi-chain support</strong> - Works across Ethereum, BSC, and more</li>
-                    <li><strong>Gas optimization strategies</strong> - Minimize transaction costs</li>
-                    <li><strong>Risk management protocols</strong> - Slippage protection and fail-safes</li>
+                    <li><strong>Watching</strong> - The same pair on several exchanges, side by side</li>
+                    <li><strong>Counting the whole cost</strong> - Fees, slippage and gas, before a difference means anything</li>
+                    <li><strong>Limits first</strong> - Slippage protection and fail-safes in the design</li>
                 </ul>
                 
                 <h4>⚙️ Technical Stack:</h4>
@@ -424,39 +387,29 @@ function openProjectModal(projectId) {
             `
         },
         'multi-chain': {
-            title: 'Multi-Chain Hackathon Architecture',
+            title: 'Multi-Chain Architecture, on Paper',
             description: `
                 <div class="project-modal-header">
                     <div class="project-icon-large">🌐</div>
-                    <h3>Multi-Chain Hackathon Architecture</h3>
-                    <p class="project-role"><strong>Architect & Developer</strong> | 2024</p>
+                    <h3>Multi-Chain Architecture, on Paper</h3>
+                    <p class="project-role"><strong>An idea, explored in writing</strong> | 2025 to 2026</p>
                 </div>
 
                 <div class="project-description">
-                    <p>Cross-chain interoperability system designed for Mantle, Cosmos, TON, ASI, Chainlink, zkID, and Aleo integration. Built during multiple hackathons to explore the frontiers of blockchain interoperability and privacy-preserving cross-chain communication.</p>
+                    <p>Notes toward one system across Mantle, Cosmos, TON, ASI, Chainlink, zkID and Aleo. It began as an idea for two hackathons, worked out in conversation with an AI. Neither project was finished, and nothing was entered.</p>
                 </div>
 
-                <h4>🌐 Key Features:</h4>
+                <h4>What the notes ask</h4>
                 <ul>
-                    <li><strong>Cross-chain messaging</strong> - Seamless communication between disparate blockchains</li>
-                    <li><strong>Chainlink CCIP integration</strong> - Secure cross-chain data and token transfers</li>
-                    <li><strong>zkID verification</strong> - Privacy-preserving identity across chains</li>
-                    <li><strong>Multi-chain governance</strong> - Unified DAO operations across ecosystems</li>
-                    <li><strong>Cosmos IBC support</strong> - Inter-Blockchain Communication protocol</li>
+                    <li>How blockchains that do not know each other could pass messages</li>
+                    <li>How a person could prove who they are, or that they may vote, on several chains without showing more than that</li>
+                    <li>How one community could govern itself across all of them</li>
                 </ul>
 
-                <h4>🔧 Technical Stack:</h4>
-                <div class="tech-stack-modal">
-                    <span class="tech-tag">Cosmos SDK</span>
-                    <span class="tech-tag">Mantle</span>
-                    <span class="tech-tag">TON</span>
-                    <span class="tech-tag">Chainlink CCIP</span>
-                    <span class="tech-tag">Aleo</span>
-                    <span class="tech-tag">Solidity</span>
-                </div>
+                <p>One piece was written up: the article on Mantle and x402, on the blog.</p>
 
                 <div class="project-links">
-                    <a href="https://github.com/drasticstatic" class="modal-btn" target="_blank">View on GitHub</a>
+                    <button type="button" class="modal-btn" onclick="window.location.href='blog.html'">The blog</button>
                 </div>
             `
         },
@@ -811,8 +764,16 @@ function openProjectModal(projectId) {
                     <p class="project-role"><strong>Architect & Developer</strong></p>
                 </div>
                 <div class="project-description">
-                    <p>A live, multi-agent AI trading accountability system — wealth warden, accountability coach, session analyst, and success manager for futures and crypto futures operations. Built on Claude Code CLI + Augment Code, backed by MCP integrations into Hummingbot, TradingView, and Robinhood.</p>
+                    <p>An AI trading desk built on Claude Code. She keeps my futures journal in the open: a plan before the session, a review of each trade, daily and weekly reviews, and the patterns that keep coming back.</p>
+                    <p>She also trades perpetual futures herself, at very small size, on a prop firm's simulated evaluation account, through the connection that firm offers to AI agents.</p>
                 </div>
+                <h4>How she works:</h4>
+                <ul>
+                    <li>A read-only listener watches the market; it never places an order</li>
+                    <li>She makes a pass about every hour, and writes down every order, the cancelled and missed ones too</li>
+                    <li>Alerts can reach a phone; levels and signals are on a public page</li>
+                </ul>
+                <p><em>Trading carries risk of loss.</em></p>
                 <h4>⚙️ Technical Stack:</h4>
                 <div class="tech-stack-grid">
                     <span class="tech-badge">Claude Code CLI</span>
@@ -821,6 +782,7 @@ function openProjectModal(projectId) {
                 </div>
                 <div class="project-links">
                     <a href="https://drasticstatic.github.io/trading-assistant-public-preview/" class="modal-btn modal-btn-primary" target="_blank"><i class="fas fa-rocket"></i> Visit Live Site</a>
+                    <a href="https://drasticstatic.github.io/trading-assistant-public-preview/data/progression/terminal/" class="modal-btn" target="_blank" rel="noopener">Levels and signals</a>
                 </div>
             `
         },

@@ -407,9 +407,26 @@ const WalletManager = {
     web3auth: null,
     web3authProvider: null,
 
+    // The two Web3Auth bundles are large and few readers sign in this way: they are fetched when its window opens
+    web3authLoading: null,
+    loadWeb3Auth() {
+        const get = (src) => new Promise((done, fail) => {
+            const s = document.createElement('script');
+            s.src = src;
+            s.onload = done;
+            s.onerror = () => { s.remove(); fail(new Error('Web3Auth could not be fetched')); };
+            document.head.append(s);
+        });
+        this.web3authLoading ||= get('https://cdn.jsdelivr.net/npm/@web3auth/ethereum-provider@8.0.1/dist/ethereumProvider.umd.min.js')
+            .then(() => get('https://cdn.jsdelivr.net/npm/@web3auth/modal@8.0.1/dist/modal.umd.min.js'))
+            .catch((e) => { this.web3authLoading = null; console.warn(e.message); });
+        return this.web3authLoading;
+    },
+
     // Initialize Web3Auth
     async initWeb3Auth() {
         if (this.web3auth) return this.web3auth;
+        await this.loadWeb3Auth();
 
         try {
             // Check if Web3Auth SDK is loaded
@@ -506,6 +523,7 @@ const WalletManager = {
 
     // Show Web3Auth Modal
     showWeb3AuthModal() {
+        this.loadWeb3Auth();
         const isConnected = this.isConnected;
         const modalContent = `
             <div style="max-width: 600px; margin: 0 auto; text-align: center;">
