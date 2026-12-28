@@ -80,6 +80,10 @@ comes or changes, copy the file, change its row here and its path there, and run
 `banners/douglas-p-nelson.svg` is the banner of the rebuild of dpnelson.com, drawn for it:
 `drasticstatic/dpnelson-public-preview` · `docs/assets/readme/banner.svg` (`cf174b5`), copied 2026-12-24.
 
+The homepage's "People" row shows three of the marks listed at the top at a larger size: `market-athlete.svg`, which is
+Erkan's own; and `rhebekahstar-night.svg` and `tmade-alex-on-dark.svg`, which a helper drew as placeholders for those two
+homes, and which the page calls placeholders.
+
 # Where the two photographs come from
 
 One photograph of each person, from that person's own public site, used on Christopher's decision of December 24, 2026,

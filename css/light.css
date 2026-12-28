@@ -18,4 +18,40 @@ html.light-effects .modal { background: rgba(4, 3, 10, 0.96); }
 html.light-effects .modal-content { background: #14121f; }
 
 .light-choice { margin-top: 14px; }
+
+/* the notice, once a visit: at the foot of the window, under the header and the windows */
+.light-notice {
+    position: fixed;
+    bottom: 16px;
+    left: 50%;
+    z-index: 997;
+    display: flex;
+    align-items: center;
+    gap: 8px 10px;
+    width: max-content;
+    max-width: calc(100% - 24px);
+    padding: 8px;
+    background: #14121f;
+    border-radius: 28px;
+    box-shadow: 0 0 0 1px #4b4568, 0 8px 32px rgba(0, 0, 0, 0.6);
+    transform: translateX(-50%);
+}
+.light-notice p { margin: 0; padding: 4px 8px 4px 16px; font-size: 16px; line-height: 1.4; color: #fff; }
+.light-notice button { flex: none; min-height: 44px; padding: 8px 18px; font: inherit; font-size: 16px; font-weight: 600; color: #14121f; background: #e6deff; border: 0; border-radius: 999px; cursor: pointer; }
+.light-notice button:hover { background: #fff; }
+.light-notice .light-close { color: #fff; background: #2f2a47; }
+.light-notice .light-close:hover { background: #4b4568; }
+.light-notice button:focus-visible { outline: 3px solid #00ffff; outline-offset: 2px; }
+html.power .light-notice { display: none; }
+@media (max-width: 640px) {
+    .light-notice { flex-wrap: wrap; justify-content: center; }
+    .light-notice p { flex-basis: 100%; padding: 6px 12px 2px; text-align: center; }
+}
+@media print { .light-notice, .phone-word { display: none !important; } }
+
+/* A word for phones, on the homepage. It stands in the page, under the header and above the title, and covers nothing. */
+.phone-word { display: none; }
+@media (pointer: coarse) and (max-width: 820px) {
+    .phone-word { display: flex; align-items: center; justify-content: center; gap: 8px; width: fit-content; max-width: 100%; margin: 62px auto 14px; padding: 6px 14px; font-size: 15px; line-height: 1.35; color: #d9d2ff; background: rgba(20, 18, 31, 0.85); border: 1px solid #4b4568; border-radius: 999px; }
+}
 .light-choice[hidden] { display: none; }

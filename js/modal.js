@@ -323,14 +323,14 @@ function openProjectModal(projectId) {
                 </div>
                 
                 <div class="project-description">
-                    <p>A scanner that watches prices across decentralized exchanges and writes down the differences, and a design for an agent that would look after a treasury. It is a study: it watches and records. Trading carries risk of loss.</p>
+                    <p>It looks for the same token at two prices on two exchanges, close enough in time to buy on one and sell on the other. Trading carries risk of loss.</p>
                 </div>
                 
-                <h4>⚡ What it is made for:</h4>
+                <h4>⚡ Where it stands:</h4>
                 <ul>
-                    <li><strong>Watching</strong> - The same pair on several exchanges, side by side</li>
-                    <li><strong>Counting the whole cost</strong> - Fees, slippage and gas, before a difference means anything</li>
-                    <li><strong>Limits first</strong> - Slippage protection and fail-safes in the design</li>
+                    <li><strong>The aim</strong> - Profitable trades after fees, slippage and gas, and a treasury that reinvests them, for exponential growth</li>
+                    <li><strong>What it does today</strong> - Watches live prices, works out what a trade would have left after every cost, and writes it down</li>
+                    <li><strong>What it has not done</strong> - It has made no trade on a live market. The code that trades has only run on a local test chain, and the treasury agent is a design</li>
                 </ul>
                 
                 <h4>⚙️ Technical Stack:</h4>

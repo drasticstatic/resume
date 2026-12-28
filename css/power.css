@@ -51,9 +51,9 @@
 
 .power-bar p { margin: 0; padding-left: 16px; font-size: 16px; line-height: 1.4; color: #fff; }
 .power-bar p:empty { display: none; }
-.power-bar p:last-child, .power-bar:has(button[hidden]) p { padding: 6px 16px; }
+.power-bar p a { color: #ffe14d; text-decoration: underline; text-underline-offset: 3px; }
+.power-bar p a:focus-visible { outline: 3px solid #00ffff; outline-offset: 3px; }
 .power-bar button { flex: none; }
-.power-bar button[hidden] { display: none; }
 
 @media (max-width: 640px) {
     .power-bar { flex-direction: column; border-radius: 26px; padding: 10px; }
