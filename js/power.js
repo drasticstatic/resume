@@ -24,7 +24,7 @@
     // It holds still where less motion is asked for, and in the light version of the site (js/light.js): phones, small memories.
     const asks = matchMedia('(prefers-reduced-motion: reduce)');
     const still = { get matches() { return asks.matches || !!window.siteEffects?.light; }, addEventListener(kind, f) { asks.addEventListener(kind, f); window.addEventListener('resume:light', f); } };
-    const WHY = () => (asks.matches ? 'Your device asks for less motion' : 'It is lighter on a phone or a smaller device');
+    const WHY = () => (asks.matches ? 'Your device asks for less motion' : window.siteEffects?.slowly ? 'Frames came slowly on this page' : 'It is lighter on a phone or a smaller device');
     const store = {
         get() { try { return JSON.parse(sessionStorage.getItem(KEY)); } catch (e) { return null; } },
         set(v) { try { v === null ? sessionStorage.removeItem(KEY) : sessionStorage.setItem(KEY, JSON.stringify(v)); } catch (e) { /* forgets */ } },
@@ -434,7 +434,7 @@
         back = document.createElement('button');
         back.type = 'button';
         back.textContent = 'Back to the plain site';
-        back.addEventListener('click', () => leave());
+        back.addEventListener('click', () => { if (on) leave(); else close(); });
         bar.append(words, back);
     }
     // a moment later, so a screen reader that has just met the bar hears it
@@ -445,6 +445,26 @@
         clearTimeout(hush);
         speak = setTimeout(() => { words.textContent = text; }, 60);
         if (seconds) hush = setTimeout(() => { words.textContent = ''; if (!on) bar.remove(); }, seconds * 1000);
+    }
+    function close() {
+        const inBar = bar.contains(document.activeElement);
+        clearTimeout(speak);
+        clearTimeout(hush);
+        words.textContent = '';
+        bar.remove();
+        if (inBar) (from?.isConnected ? from : document.querySelector('.spark-home, .nav-logo'))?.focus({ preventScroll: true });
+    }
+    // The arc has come down by itself: one quiet line, and where there is more of this. It stays a minute, or while it is used.
+    function onward() {
+        back.textContent = 'Close';
+        words.textContent = '';
+        clearTimeout(speak);
+        speak = setTimeout(() => {
+            words.innerHTML = 'It has passed. Want a deeper experience like this? ORG has a power-user mode and a quiet room: <a href="https://orgspirituality.org/" target="_blank" rel="noopener" aria-label="orgspirituality.org (opens in a new tab)">orgspirituality.org</a>';
+        }, 60);
+        const later = () => { hush = setTimeout(() => { if (on) return; if (bar.matches(':hover, :focus-within')) later(); else close(); }, 60000); };
+        clearTimeout(hush);
+        later();
     }
 
     /* ---------- in and out ---------- */
@@ -497,7 +517,7 @@
         fit();
         clearTimeout(hush);
         words.textContent = '';
-        back.hidden = false;
+        back.textContent = 'Back to the plain site';
         document.body.append(bar);
         arc = seconds;
         force = strengths(arc);
@@ -509,7 +529,6 @@
 
     function leave(passed) {
         if (!on) return;
-        const inBar = bar.contains(document.activeElement);
         on = false;
         stop();
         settle();
@@ -527,9 +546,8 @@
         const spent = gl;
         gl = canvas = null;
         spent?.getExtension('WEBGL_lose_context')?.loseContext(); // its memory goes back at once; the next time makes a new one
-        if (inBar) (from?.isConnected ? from : document.querySelector('.spark-home, .nav-logo'))?.focus({ preventScroll: true });
-        if (passed === true) { back.hidden = true; words.textContent = ''; say('It has passed. This is the plain page again.', 9); }
-        else { clearTimeout(speak); clearTimeout(hush); bar.remove(); }
+        if (passed === true) onward(); // the keyboard stays where it was, also on the button, which now closes the line
+        else close();
     }
 
     const keep = () => store.set({ arc, left: Date.now() });
@@ -542,9 +560,9 @@
 
     // Escape closes an open window or the phone's menu first. Asked on the way down, before they have closed.
     document.addEventListener('keydown', (e) => {
-        if (e.key !== 'Escape' || !on) return;
+        if (e.key !== 'Escape' || !(on || bar?.isConnected)) return;
         if (window.modalInstance?.isOpen?.() || document.querySelector('.nav-menu.active')) return;
-        leave();
+        if (on) leave(); else close();
     }, true);
 
     document.addEventListener('pointermove', (e) => {

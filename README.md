@@ -62,7 +62,7 @@ This portfolio represents the unique journey of Christopher Wilson - a CNC machi
 - **Navigation**: Fixed navigation with smooth transitions between pages
 - **The spark** (`js/spark.js`, `css/spark.css`, `assets/spark.svg`): one small ball of static electricity, drawn for this site. It rests in the header by the name and runs down the page's margin to the heading being read. On About a large one (`js/name-spark.js`) can be played with. It holds still under reduced motion, and the footer turns it off. Where it comes from: [the About page](https://drasticstatic.github.io/resume/pages/about.html#the-name)
 - **Power-user mode** (`js/power.js`, `css/power.css`): an arc of about three minutes the reader chooses, by the spark in the header or the button on About. A few quiet seconds, then it comes quickly, sways hard at its height, and takes its time subsiding by itself; Escape leaves at once. It never starts by itself, its light has a ceiling so nothing can flash, and it is one still figure under reduced motion. `scripts/check-power-arc.mjs` measures the whole arc
-- **A light version for phones** (`js/light.js`, `css/light.css`): everything that is only decoration waits until the page is loaded and idle, and does not start on a small touch screen, under reduced motion or data-saver, or with 4 GB of memory or less. The footer offers the moving version for that one page; the choice is not kept. While the moving version runs, frames are counted: slow stretches first soften it, then end it. `scripts/measure-phone.mjs` prints what a page asks of a phone; `scripts/check-modals.mjs` closes every window every way
+- **A light version for phones** (`js/light.js`, `css/light.css`): everything that is only decoration waits until the page is loaded and idle, and does not start on a small touch screen, under reduced motion or data-saver, or with 4 GB of memory or less. A small notice, once a visit, and the footer offer the moving version for that one page; the choice is not kept. While the moving version runs, frames are counted: slow stretches first soften it, then end it. `scripts/check-light.mjs` checks the notice; `scripts/measure-phone.mjs` prints what a page asks of a phone; `scripts/check-modals.mjs` closes every window every way
 - **One file for the sixteen homes** (`data/homes.json`): after a change, `node scripts/build-homes.mjs` writes the homepage's reel, `dossier.txt` and `llms.txt`; `--check` only looks
 - **Sacred Technology Focus**: Unique perspective on blockchain and spiritual innovation
 
@@ -96,10 +96,10 @@ Privacy-preserving governance built on Aleo with:
 - DAO-triggered key rotation
 
 ### DEX Arbitrage Scanner & Treasury Agent
-Automated treasury management featuring:
-- Cross-DEX arbitrage detection
-- Real-time profit optimization
-- Treasury auto-compounding
+Looks for one token at two prices on two exchanges:
+- The aim: profitable trades after every cost, and a treasury that grows by compounding
+- Today: it watches live prices, works out what a trade would have left, and writes it down
+- Not yet: it has made no trade on a live market, and the treasury agent is a design
 
 ### Mycelium Agent — Oracle of Fruit
 LLM-powered ritual intelligence system providing:

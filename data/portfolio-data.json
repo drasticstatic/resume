@@ -75,17 +75,13 @@
       "role": "Developer",
       "year": "2024",
       "featured": true,
-      "shortDescription": "Automated arbitrage engine for Uniswap/PancakeSwap and treasury auto-compounding logic.",
-      "fullDescription": "Automated treasury management system with cross-DEX arbitrage capabilities and real-time profit optimization. Scans multiple decentralized exchanges for price discrepancies and executes profitable trades while managing treasury assets through auto-compounding strategies.",
+      "shortDescription": "Looks for one token at two prices on Uniswap and PancakeSwap. The aim: trades that pay after every cost, and a treasury that compounds. So far, a study.",
+      "fullDescription": "Looks for the same token at two prices on two exchanges. The aim is profitable trades after fees, slippage and gas, and a treasury that reinvests them. So far it watches live prices and records them; it has made no trade on a live market, and the treasury agent is a design. Trading carries risk of loss.",
       "features": [
-        "Cross-DEX arbitrage detection",
-        "Real-time profit optimization",
-        "Treasury auto-compounding",
-        "Multi-chain support",
-        "Gas optimization strategies",
-        "Risk management protocols",
-        "Automated trade execution",
-        "Performance analytics dashboard"
+        "Cross-DEX price watching",
+        "Round trips worked out after fees, slippage and gas",
+        "A trading contract, run on a local test chain only",
+        "A design for a treasury that compounds"
       ],
       "techStack": ["Solidity", "JavaScript", "Ethers.js", "Uniswap SDK", "PancakeSwap SDK", "Web3.js", "Node.js"],
       "tags": ["DeFi", "Arbitrage", "Solidity", "JavaScript", "Treasury Management"],

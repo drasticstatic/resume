@@ -7,6 +7,20 @@ workspace/spec framework, and how the two parallel git worktrees (`dappu/resume`
 this Intent workspace clone) were reconciled back into one, see the summary at the bottom of this
 file.
 
+## 2026-12-28
+
+- **The light version says so.** When a page goes light, because of the device or because frames came slowly, one small
+  notice at the foot of the window says which, and offers the moving version there as well as in the footer. Once a visit;
+  it waits until it covers none of the page's first words. After slow frames the button loads the page again, because the
+  decorations had been taken away and the old button brought back only part of them. The guard itself is unchanged.
+- **A word for phones** above the homepage's title: "The fuller experience is on a computer".
+- **People, in rows of three,** after the open homes: Courtney Rose, Douglas P Nelson, Eric Osborne, Erkan, Rhebe and TMade
+  Alex. The last three stay among the thirteen homes too. Courtney Rose's photograph was missing in Safari, where its box
+  had no height; it has one now.
+- **When power-user mode has passed by itself,** one line points to ORG's power-user mode and quiet room.
+- **The DEX arbitrage scanner:** the aim stands beside what it does today and what it has not done.
+- `scripts/check-light.mjs` checks the notice, the word for phones, the line at the end and the row's pictures.
+
 ## 2026-12-24
 
 - **A light version for phones.** The page crashed on a phone. Everything that only decorates now waits until the page is idle,
