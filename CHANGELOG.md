@@ -16,6 +16,8 @@ file.
   one here. The page has the word for phones, and in a narrow window its title no longer hides under the header.
 - `404.html` is made from `pages/404.html`: edit that one, then `node scripts/check-lost.mjs --write`. The same script asks
   for wrong addresses the way GitHub Pages would answer them.
+- **People, on the portfolio page too:** Erkan, Rhebe and TMade Alex stand beside Courtney Rose, Eric Osborne and
+  Douglas P Nelson, in two rows of three. TMade Alex's home is called unofficial everywhere on that page.
 - The links to the glossary inside the glossary windows work on every page, not only on the homepage.
 
 ## 2026-12-28
