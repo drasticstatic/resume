@@ -47,6 +47,7 @@
 .homes-group { margin: 48px 0 24px; font-size: 26px; font-weight: 600; color: #fff; }
 .person-card > picture { position: relative; display: block; width: 168px; height: 168px; margin: 0 auto 20px; overflow: clip; border-radius: 50%; }
 .person-card > picture:not(.person-close) img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.person-card > .person-round--mark { margin: 0 auto 20px; }
 .person-card--banner > img { display: block; width: 100%; height: 168px; margin: 0 0 20px; object-fit: contain; }
 .person-card .person-credit { font-size: 14px; }
 /* a face keeps its own colours: the site's card pulse turns hues */

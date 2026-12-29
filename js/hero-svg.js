@@ -288,7 +288,7 @@ const HeroSVG = {
     },
 
     detectPage() {
-        const path = window.location.pathname.toLowerCase();
+        const path = new URL(document.baseURI).pathname.toLowerCase(); // the Lost page names itself in <base>, whatever address was asked for
         if (path.includes('portfolio')) return 'portfolio';
         if (path.includes('resources')) return 'resources';
         if (path.includes('contact')) return 'contact';

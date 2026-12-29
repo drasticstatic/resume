@@ -118,7 +118,7 @@
         index: [2, 5, 3, 7], about: [3, 5, 1, 6], portfolio: [4, 7, 2, 5], blog: [1, 6, 3, 4], resources: [3, 8, 2, 6],
         contact: [2, 3, 1, 4], glossary: [5, 8, 3, 7], give: [1, 4, 2, 5], 'for-your-agent': [2, 7, 4, 5], 404: [3, 7, 5, 6],
     };
-    const page = (location.pathname.split('/').pop() || 'index').replace('.html', '');
+    const page = (new URL(document.baseURI).pathname.split('/').pop() || 'index').replace('.html', '');
     const tones = TONES[page] || TONES.index;
 
     // how much of the screen's own pixels is drawn, and how often a second

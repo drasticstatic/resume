@@ -218,7 +218,6 @@ class Web3Simulator {
             padding: 8px 12px;
             font-size: 10px;
             color: #ff6b6b;
-            backdrop-filter: blur(10px);
             box-shadow: 0 0 15px rgba(255, 100, 100, 0.2);
             transition: all 0.3s ease;
             text-align: center;
@@ -295,7 +294,6 @@ class Web3Simulator {
             font-size: 11px;
             color: var(--neon-green);
             z-index: 1000;
-            backdrop-filter: blur(10px);
             animation: slide-in-right 0.5s ease-out;
         `;
         document.body.appendChild(notification);
@@ -1167,7 +1165,6 @@ style.textContent = `
         font-size: 7px;
         color: rgba(255, 255, 255, 0.7);
         font-family: 'Courier New', monospace;
-        backdrop-filter: blur(5px);
         text-align: center;
         padding: 2px;
     }
