@@ -73,11 +73,10 @@ section:not(:first-of-type) {
     75% { transform: translateY(-15px) rotate(0.5deg); }
 }
 
-/* Liquid Glass Effect */
+/* Liquid Glass Effect. No panel on this site blurs what moves behind it (it cost a third of the frames, measured 2026-12-29):
+   each has a ground nearly solid instead. */
 .liquid-glass {
-    background: rgba(255, 255, 255, 0.05);
-    backdrop-filter: blur(20px);
-    -webkit-backdrop-filter: blur(20px);
+    background: rgba(22, 21, 28, 0.97);
     border: 1px solid rgba(255, 255, 255, 0.1);
     box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
     position: relative;
