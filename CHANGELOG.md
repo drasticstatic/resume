@@ -10,7 +10,7 @@ file.
 ## 2026-12-29
 
 - **A Lost page of this site's own, everywhere it was meant to be.** "Lost?" in the corner, the menu and the footer opens
-  `pages/404.html` again; since December 28 it had led to the teaching page at drasticstatic.github.io, which stays that
+  `pages/404.html` again; since the night of December 27 it had led to the teaching page at drasticstatic.github.io, which stays that
   site's own (About still points to it, where the name is told). And a wrong address under `/resume/` now lands on the same
   page, where GitHub's plain one stood: GitHub Pages looks for `404.html` only at the top of a site, and there had never been
   one here. The page has the word for phones, and in a narrow window its title no longer hides under the header.
@@ -18,6 +18,8 @@ file.
   for wrong addresses the way GitHub Pages would answer them.
 - **People, on the portfolio page too:** Erkan, Rhebe and TMade Alex stand beside Courtney Rose, Eric Osborne and
   Douglas P Nelson, in two rows of three. TMade Alex's home is called unofficial everywhere on that page.
+- **No panel blurs what moves behind it any more.** On the iMac's window size the homepage drew about 41 frames a second with
+  that blur and 60 without. The panels have a nearly solid ground instead. It is one commit, so one revert brings the blur back.
 - The links to the glossary inside the glossary windows work on every page, not only on the homepage.
 
 ## 2026-12-28
