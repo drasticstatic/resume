@@ -42,7 +42,7 @@ function openGlossary(term) {
                 <h3>${termData.title}</h3>
                 <p>${termData.desc}</p>
                 <div class="glossary-actions">
-                    <a href="pages/resources.html#glossary" class="glossary-link">
+                    <a href="${document.baseURI.includes('/pages/') ? '' : 'pages/'}resources.html#glossary" class="glossary-link">
                         📚 Jump to Full Glossary
                     </a>
                 </div>
@@ -52,8 +52,9 @@ function openGlossary(term) {
     }
 }
 
-// "Lost?" goes to the teaching page at the root of this address. It takes this page's own path along (and nothing else),
-// so "Return to the Path" there can lead back here.
+// The "Lost?" in the menu and the footer is this site's own page (pages/404.html). A link marked data-lost goes to the
+// teaching page at the root of this address instead (About has one). It takes this page's own path along (and nothing
+// else), so "Return to the Path" there can lead back here.
 document.addEventListener('click', (e) => {
     const link = e.target.closest?.('a[data-lost]');
     if (link) link.href = `https://drasticstatic.github.io/404?teach&from=${encodeURIComponent(location.pathname + location.hash)}`;

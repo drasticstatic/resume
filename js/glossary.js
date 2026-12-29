@@ -236,7 +236,7 @@ function openGlossary(term) {
     };
     
     const termData = terms[term];
-    const isSubPage = window.location.pathname.includes('/pages/');
+    const isSubPage = document.baseURI.includes('/pages/');
     const glossaryPath = isSubPage ? 'glossary.html' : 'pages/glossary.html';
     
     if (window.modalInstance && termData) {

@@ -7,6 +7,17 @@ workspace/spec framework, and how the two parallel git worktrees (`dappu/resume`
 this Intent workspace clone) were reconciled back into one, see the summary at the bottom of this
 file.
 
+## 2026-12-29
+
+- **A Lost page of this site's own, everywhere it was meant to be.** "Lost?" in the corner, the menu and the footer opens
+  `pages/404.html` again; since December 28 it had led to the teaching page at drasticstatic.github.io, which stays that
+  site's own (About still points to it, where the name is told). And a wrong address under `/resume/` now lands on the same
+  page, where GitHub's plain one stood: GitHub Pages looks for `404.html` only at the top of a site, and there had never been
+  one here. The page has the word for phones, and in a narrow window its title no longer hides under the header.
+- `404.html` is made from `pages/404.html`: edit that one, then `node scripts/check-lost.mjs --write`. The same script asks
+  for wrong addresses the way GitHub Pages would answer them.
+- The links to the glossary inside the glossary windows work on every page, not only on the homepage.
+
 ## 2026-12-28
 
 - **The light version says so.** When a page goes light, because of the device or because frames came slowly, one small

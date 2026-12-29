@@ -64,7 +64,7 @@ function scrollToForm() {
             if (nameInput) nameInput.focus();
         }, 500);
     } else {
-        const contactPath = window.location.pathname.includes('/pages/') ? 'contact.html' : 'pages/contact.html';
+        const contactPath = document.baseURI.includes('/pages/') ? 'contact.html' : 'pages/contact.html';
         window.location.href = `${contactPath}#contactForm`;
     }
 }

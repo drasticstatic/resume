@@ -1118,7 +1118,7 @@ function openNextHomeModal(opener) {
     // Safari does not focus a button on click; focus it so close() can bring the reader back here
     opener?.focus({ preventScroll: true });
 
-    const contactPath = window.location.pathname.includes('/pages/') ? 'contact.html' : 'pages/contact.html';
+    const contactPath = document.baseURI.includes('/pages/') ? 'contact.html' : 'pages/contact.html';
 
     window.modalInstance.open(`
         <div class="next-home-modal">
@@ -1142,7 +1142,7 @@ function openNextHomeModal(opener) {
 
 function openContactModal() {
     // Determine correct path based on current page location
-    const contactPath = window.location.pathname.includes('/pages/') ? 'contact.html' : 'pages/contact.html';
+    const contactPath = document.baseURI.includes('/pages/') ? 'contact.html' : 'pages/contact.html';
     const onContactPage = window.location.pathname.endsWith('contact.html');
 
     const greetings = [
@@ -1434,7 +1434,7 @@ function scrollToForm() {
             if (nameInput) nameInput.focus();
         }, 500);
     } else {
-        const contactPath = window.location.pathname.includes('/pages/') ? 'contact.html' : 'pages/contact.html';
+        const contactPath = document.baseURI.includes('/pages/') ? 'contact.html' : 'pages/contact.html';
         window.location.href = `${contactPath}#contactForm`;
     }
 }
@@ -1486,7 +1486,7 @@ function openGlossaryModal() {
                 <div class="term-item" onclick="openTermModal('ritual')" style="cursor: pointer; padding: 10px; border-radius: 8px; margin: 5px 0; transition: background 0.3s; border: 1px solid rgba(255,255,255,0.1);" onmouseover="this.style.background='rgba(255,0,128,0.1)'" onmouseout="this.style.background='transparent'"><strong>Ritual Intelligence:</strong> Click to learn more</div>
             </div>
             <div class="glossary-actions">
-                <a href="pages/glossary.html" class="glossary-link btn-primary" style="display: inline-block; padding: 10px 20px; background: linear-gradient(135deg, rgba(255, 0, 128, 0.2), rgba(0, 255, 255, 0.2)); border: 2px solid rgba(0, 255, 255, 0.5); border-radius: 8px; color: #00ffff; text-decoration: none; transition: all 0.3s ease;">📖 View Full Glossary</a>
+                <a href="${document.baseURI.includes('/pages/') ? '' : 'pages/'}glossary.html" class="glossary-link btn-primary" style="display: inline-block; padding: 10px 20px; background: linear-gradient(135deg, rgba(255, 0, 128, 0.2), rgba(0, 255, 255, 0.2)); border: 2px solid rgba(0, 255, 255, 0.5); border-radius: 8px; color: #00ffff; text-decoration: none; transition: all 0.3s ease;">📖 View Full Glossary</a>
             </div>
         </div>
     `;
@@ -1612,7 +1612,7 @@ function openTermModal(termId) {
                 <p>${term.content}</p>
                 <div class="modal-actions">
                     <button onclick="openGlossaryModal()" class="btn-secondary">← Back to Glossary</button>
-                    <a href="pages/glossary.html" class="btn-primary" style="margin-left: 10px; display: inline-block; padding: 10px 20px; background: linear-gradient(135deg, rgba(255, 0, 128, 0.2), rgba(0, 255, 255, 0.2)); border: 2px solid rgba(0, 255, 255, 0.5); border-radius: 8px; color: #00ffff; text-decoration: none; transition: all 0.3s ease;">📖 View Full Glossary</a>
+                    <a href="${document.baseURI.includes('/pages/') ? '' : 'pages/'}glossary.html" class="btn-primary" style="margin-left: 10px; display: inline-block; padding: 10px 20px; background: linear-gradient(135deg, rgba(255, 0, 128, 0.2), rgba(0, 255, 255, 0.2)); border: 2px solid rgba(0, 255, 255, 0.5); border-radius: 8px; color: #00ffff; text-decoration: none; transition: all 0.3s ease;">📖 View Full Glossary</a>
                 </div>
             </div>
         `;
@@ -1808,7 +1808,7 @@ function openGuidedMeditationModal() {
             </div>
 
             <div style="text-align: center; margin-top: 20px;">
-                <button onclick="window.location.href='${window.location.pathname.includes('/pages/') ? '' : 'pages/'}resources.html#contemplative'" class="magnetize-btn" style="padding: 12px 24px; border-radius: 12px; background: linear-gradient(135deg, rgba(255, 0, 128, 0.2), rgba(0, 255, 255, 0.2)); border: 2px solid rgba(0, 255, 255, 0.5); color: #00ffff; font-size: 1rem; cursor: pointer;">
+                <button onclick="window.location.href='${document.baseURI.includes('/pages/') ? '' : 'pages/'}resources.html#contemplative'" class="magnetize-btn" style="padding: 12px 24px; border-radius: 12px; background: linear-gradient(135deg, rgba(255, 0, 128, 0.2), rgba(0, 255, 255, 0.2)); border: 2px solid rgba(0, 255, 255, 0.5); color: #00ffff; font-size: 1rem; cursor: pointer;">
                     <i class="fas fa-book-open"></i> More Contemplative Resources
                 </button>
             </div>
@@ -1871,7 +1871,7 @@ function openManifestoModalFull() {
                 </div>
 
                 <div style="text-align: center; margin-top: 20px;">
-                    <button onclick="window.location.href='${window.location.pathname.includes('/pages/') ? '' : 'pages/'}resources.html#contemplative'" class="magnetize-btn" style="padding: 12px 24px; border-radius: 12px; background: linear-gradient(135deg, rgba(255, 0, 128, 0.2), rgba(0, 255, 255, 0.2)); border: 2px solid rgba(0, 255, 255, 0.5); color: #00ffff; font-size: 1rem; cursor: pointer;">
+                    <button onclick="window.location.href='${document.baseURI.includes('/pages/') ? '' : 'pages/'}resources.html#contemplative'" class="magnetize-btn" style="padding: 12px 24px; border-radius: 12px; background: linear-gradient(135deg, rgba(255, 0, 128, 0.2), rgba(0, 255, 255, 0.2)); border: 2px solid rgba(0, 255, 255, 0.5); color: #00ffff; font-size: 1rem; cursor: pointer;">
                         <i class="fas fa-book-open"></i> More Contemplative Resources
                     </button>
                 </div>

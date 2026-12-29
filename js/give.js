@@ -1,7 +1,7 @@
 // The small "Ways to give" window. The footer's link goes to give.html; with JavaScript it opens this window instead.
 // The ways are the ones already on the site's Donate window, each with its own page.
 (function () {
-    const inPages = location.pathname.includes('/pages/');
+    const inPages = document.baseURI.includes('/pages/');
 
     const content = (page) => `
         <div class="give-window">

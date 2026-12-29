@@ -27,7 +27,7 @@
         <button class="action-btn donate-btn-top" onclick="openDonateModal()">
             <i class="fas fa-heart"></i>
         </button>
-        <a class="action-btn lost-btn-top" href="https://drasticstatic.github.io/404?teach" data-lost aria-label="Lost?">
+        <a class="action-btn lost-btn-top" href="404.html" aria-label="Lost?">
             <i class="fas fa-compass" aria-hidden="true"></i>
         </a>
     </div>
@@ -59,7 +59,7 @@
                 <li><a href="resources.html" class="nav-link heartbeat"><i class="fas fa-book heartbeat"></i> Resources</a></li>
                 <li><a href="contact.html" class="nav-link heartbeat"><i class="fas fa-envelope heartbeat"></i> Contact</a></li>
                 <li class="mobile-hamburger-only"><button class="nav-link heartbeat" onclick="openDonateModal()" style="background: none; border: none; cursor: pointer;"><i class="fas fa-heart heartbeat" style="color: #ff0080;"></i> Donate</button></li>
-                <li class="mobile-hamburger-only"><a href="https://drasticstatic.github.io/404?teach" data-lost class="nav-link heartbeat"><i class="fas fa-compass heartbeat" style="color: #8a2be2;"></i> Lost?</a></li>
+                <li class="mobile-hamburger-only"><a href="404.html" class="nav-link heartbeat"><i class="fas fa-compass heartbeat" style="color: #8a2be2;"></i> Lost?</a></li>
             </ul>
             <div class="nav-social">
                 <a href="../index.html" class="social-link mobile-only breathing-glow heartbeat" title="Home">
@@ -88,6 +88,7 @@
         <div class="pulse-beams"></div>
         <div class="solidity-rain-container"></div>
         <div class="hero-content">
+            <p class="phone-word"><i class="fas fa-desktop" aria-hidden="true"></i> The fuller experience is on a computer</p>
             <div class="lost-container">
                 <h1 class="lost-title">404</h1>
                 <p class="lost-message">Lost in the Mycelial Network?</p>
@@ -138,7 +139,7 @@
                     <a class="donate-btn" href="../give.html" data-give-window>
                         <i class="fas fa-heart" aria-hidden="true"></i> Ways to give
                     </a>
-                    <a class="lost-btn" href="https://drasticstatic.github.io/404?teach" data-lost>
+                    <a class="lost-btn" href="404.html">
                         <i class="fas fa-compass" aria-hidden="true"></i> Lost?
                     </a>
                 </div>
@@ -218,6 +219,11 @@
             margin: 0 auto;
         }
         
+        /* the header is two rows tall in a narrow window; on phones the line above the title already keeps clear of it */
+        @media (max-width: 768px) and (pointer: fine) {
+            .lost-container { padding-top: 70px; }
+        }
+
         .lost-title {
             font-size: 8rem;
             background: var(--rainbow-gradient);
